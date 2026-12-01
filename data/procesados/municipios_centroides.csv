@@ -1,0 +1,2470 @@
+cvegeo,cve_ent,cve_mun,entidad_inegi,municipio_inegi,lat,lon,metodo
+01001,01,001,Aguascalientes,Aguascalientes,21.81144,-102.2958,centroide
+01002,01,002,Aguascalientes,Asientos,22.12651,-102.04564,centroide
+01003,01,003,Aguascalientes,Calvillo,21.90069,-102.7049,centroide
+01004,01,004,Aguascalientes,Cosío,22.36063,-102.29704,centroide
+01005,01,005,Aguascalientes,Jesús María,21.93212,-102.44565,centroide
+01006,01,006,Aguascalientes,Pabellón de Arteaga,22.10454,-102.30168,centroide
+01007,01,007,Aguascalientes,Rincón de Romos,22.26741,-102.34073,centroide
+01008,01,008,Aguascalientes,San José de Gracia,22.14663,-102.52584,centroide
+01009,01,009,Aguascalientes,Tepezalá,22.23697,-102.19213,centroide
+01010,01,010,Aguascalientes,El Llano,21.92152,-102.0354,centroide
+01011,01,011,Aguascalientes,San Francisco de los Romo,22.03307,-102.22902,centroide
+03001,03,001,Baja California Sur,Comondú,25.49135,-111.82008,centroide
+03002,03,002,Baja California Sur,Mulegé,27.2861,-113.23063,centroide
+03003,03,003,Baja California Sur,La Paz,24.19047,-110.66331,centroide
+03008,03,008,Baja California Sur,Los Cabos,23.27661,-109.75328,centroide
+03009,03,009,Baja California Sur,Loreto,25.95317,-111.44848,centroide
+02001,02,001,Baja California,Ensenada,30.83644,-115.13346,punto_interior
+02002,02,002,Baja California,Mexicali,31.90151,-115.28335,centroide
+02003,02,003,Baja California,Tecate,32.43476,-116.29094,centroide
+02004,02,004,Baja California,Tijuana,32.41209,-116.84727,centroide
+02005,02,005,Baja California,Playas de Rosarito,32.25162,-116.8891,centroide
+02006,02,006,Baja California,San Quintín,29.38318,-114.51746,centroide
+04001,04,001,Campeche,Calkiní,20.3838,-90.21739,centroide
+04002,04,002,Campeche,Campeche,19.6164,-90.26503,centroide
+04003,04,003,Campeche,Carmen,18.52371,-91.48258,centroide
+04004,04,004,Campeche,Champotón,19.11563,-90.49382,centroide
+04005,04,005,Campeche,Hecelchakán,20.12444,-90.1354,centroide
+04006,04,006,Campeche,Hopelchén,19.47407,-89.60964,centroide
+04007,04,007,Campeche,Palizada,18.2736,-91.97387,centroide
+04008,04,008,Campeche,Tenabo,19.96962,-90.23298,centroide
+04009,04,009,Campeche,Escárcega,18.5506,-90.47435,centroide
+04010,04,010,Campeche,Calakmul,18.40283,-89.66157,centroide
+04011,04,011,Campeche,Candelaria,18.09904,-90.71656,centroide
+04012,04,012,Campeche,Seybaplaya,19.60439,-90.6384,centroide
+07001,07,001,Chiapas,Acacoyagua,15.41414,-92.68169,centroide
+07002,07,002,Chiapas,Acala,16.5516,-92.81466,centroide
+07003,07,003,Chiapas,Acapetahua,15.23141,-92.77402,centroide
+07004,07,004,Chiapas,Altamirano,16.66188,-91.86257,centroide
+07005,07,005,Chiapas,Amatán,17.38559,-92.85734,centroide
+07006,07,006,Chiapas,Amatenango de la Frontera,15.55684,-92.09716,centroide
+07007,07,007,Chiapas,Amatenango del Valle,16.51529,-92.39543,centroide
+07008,07,008,Chiapas,Ángel Albino Corzo,15.75828,-92.68064,centroide
+07009,07,009,Chiapas,Arriaga,16.24888,-93.93736,centroide
+07010,07,010,Chiapas,Bejucal de Ocampo,15.49176,-92.16129,centroide
+07068,07,068,Chiapas,Pichucalco,17.53058,-93.19914,centroide
+07069,07,069,Chiapas,Pijijiapan,15.66956,-93.1924,centroide
+07011,07,011,Chiapas,Bella Vista,15.61958,-92.24242,centroide
+07012,07,012,Chiapas,Berriozábal,16.86661,-93.31907,centroide
+07013,07,013,Chiapas,Bochil,17.01412,-92.95879,centroide
+07014,07,014,Chiapas,El Bosque,17.03175,-92.74129,centroide
+07015,07,015,Chiapas,Cacahoatán,15.08624,-92.16413,centroide
+07016,07,016,Chiapas,Catazajá,17.77987,-91.9976,centroide
+07017,07,017,Chiapas,Cintalapa,16.71296,-93.86747,centroide
+07018,07,018,Chiapas,Coapilla,17.12057,-93.12608,centroide
+07019,07,019,Chiapas,Comitán de Domínguez,16.29688,-92.17897,centroide
+07020,07,020,Chiapas,La Concordia,15.96089,-92.77124,centroide
+07021,07,021,Chiapas,Copainalá,17.09417,-93.25286,centroide
+07022,07,022,Chiapas,Chalchihuitán,17.02127,-92.6118,centroide
+07023,07,023,Chiapas,Chamula,16.81937,-92.68017,centroide
+07024,07,024,Chiapas,Chanal,16.61153,-92.21697,centroide
+07025,07,025,Chiapas,Chapultenango,17.3268,-93.13154,centroide
+07026,07,026,Chiapas,Chenalhó,16.95016,-92.57044,centroide
+07027,07,027,Chiapas,Chiapa de Corzo,16.60664,-92.97605,centroide
+07028,07,028,Chiapas,Chiapilla,16.55397,-92.72594,centroide
+07029,07,029,Chiapas,Chicoasén,16.99533,-93.11152,centroide
+07030,07,030,Chiapas,Chicomuselo,15.79909,-92.39126,centroide
+07031,07,031,Chiapas,Chilón,17.1093,-92.03513,centroide
+07032,07,032,Chiapas,Escuintla,15.36443,-92.55817,centroide
+07033,07,033,Chiapas,Francisco León,17.29407,-93.27619,centroide
+07034,07,034,Chiapas,Frontera Comalapa,15.76265,-92.08777,centroide
+07035,07,035,Chiapas,Frontera Hidalgo,14.75001,-92.2132,centroide
+07036,07,036,Chiapas,La Grandeza,15.513,-92.2184,centroide
+07037,07,037,Chiapas,Huehuetán,15.0094,-92.42377,centroide
+07038,07,038,Chiapas,Huixtán,16.69428,-92.39963,centroide
+07039,07,039,Chiapas,Huitiupán,17.24317,-92.69493,centroide
+07040,07,040,Chiapas,Huixtla,15.09699,-92.54685,centroide
+07041,07,041,Chiapas,La Independencia,16.2047,-91.79579,centroide
+07042,07,042,Chiapas,Ixhuatán,17.29853,-92.97863,centroide
+07043,07,043,Chiapas,Ixtacomitán,17.4214,-93.09902,centroide
+07044,07,044,Chiapas,Ixtapa,16.81795,-92.897,centroide
+07045,07,045,Chiapas,Ixtapangajoya,17.46687,-92.97559,centroide
+07046,07,046,Chiapas,Jiquipilas,16.52274,-93.67208,centroide
+07047,07,047,Chiapas,Jitotol,17.08951,-92.87431,centroide
+07048,07,048,Chiapas,Juárez,17.69945,-93.19334,centroide
+07049,07,049,Chiapas,Larráinzar,16.92438,-92.77668,centroide
+07050,07,050,Chiapas,La Libertad,17.60664,-91.75107,centroide
+07051,07,051,Chiapas,Mapastepec,15.46101,-92.89163,centroide
+07052,07,052,Chiapas,Las Margaritas,16.3856,-91.74028,centroide
+07070,07,070,Chiapas,El Porvenir,15.43255,-92.26393,centroide
+07053,07,053,Chiapas,Mazapa de Madero,15.37277,-92.18576,centroide
+07054,07,054,Chiapas,Mazatán,14.8806,-92.49755,centroide
+07071,07,071,Chiapas,Villa Comaltitlán,15.16542,-92.61957,centroide
+07072,07,072,Chiapas,Pueblo Nuevo Solistahuacán,17.21803,-92.86174,centroide
+07055,07,055,Chiapas,Metapa,14.82166,-92.2016,centroide
+07056,07,056,Chiapas,Mitontic,16.87481,-92.5631,centroide
+07057,07,057,Chiapas,Motozintla,15.31383,-92.33146,centroide
+07058,07,058,Chiapas,Nicolás Ruíz,16.4382,-92.61005,centroide
+07059,07,059,Chiapas,Ocosingo,16.70209,-91.3375,centroide
+07060,07,060,Chiapas,Ocotepec,17.2208,-93.17388,centroide
+07061,07,061,Chiapas,Ocozocoautla de Espinosa,16.82629,-93.49095,centroide
+07062,07,062,Chiapas,Ostuacán,17.43242,-93.39957,centroide
+07063,07,063,Chiapas,Osumacinta,16.89523,-93.0838,centroide
+07064,07,064,Chiapas,Oxchuc,16.781,-92.27479,centroide
+07065,07,065,Chiapas,Palenque,17.44408,-91.81266,centroide
+07066,07,066,Chiapas,Pantelhó,17.0601,-92.46407,centroide
+07067,07,067,Chiapas,Pantepec,17.18919,-93.0569,centroide
+07073,07,073,Chiapas,Rayón,17.19138,-92.99827,centroide
+07074,07,074,Chiapas,Reforma,17.86422,-93.22938,centroide
+07075,07,075,Chiapas,Las Rosas,16.36531,-92.36473,centroide
+07076,07,076,Chiapas,Sabanilla,17.31983,-92.61076,centroide
+07077,07,077,Chiapas,Salto de Agua,17.4368,-92.18653,centroide
+07078,07,078,Chiapas,San Cristóbal de las Casas,16.6783,-92.58995,centroide
+07079,07,079,Chiapas,San Fernando,16.91313,-93.20968,centroide
+07080,07,080,Chiapas,Siltepec,15.53237,-92.35724,centroide
+07081,07,081,Chiapas,Simojovel,17.13892,-92.62502,centroide
+07082,07,082,Chiapas,Sitalá,17.03727,-92.34829,centroide
+07083,07,083,Chiapas,Socoltenango,16.10643,-92.37595,centroide
+07084,07,084,Chiapas,Solosuchiapa,17.38699,-93.00479,centroide
+07085,07,085,Chiapas,Soyaló,16.92597,-92.98867,centroide
+07086,07,086,Chiapas,Suchiapa,16.58555,-93.13633,centroide
+07087,07,087,Chiapas,Suchiate,14.63938,-92.22712,centroide
+07088,07,088,Chiapas,Sunuapa,17.48886,-93.25159,centroide
+07089,07,089,Chiapas,Tapachula,14.93397,-92.3048,centroide
+07090,07,090,Chiapas,Tapalapa,17.22011,-93.11231,centroide
+07120,07,120,Chiapas,Capitán Luis Ángel Vidal,15.54919,-92.61467,centroide
+07091,07,091,Chiapas,Tapilula,17.25397,-93.00345,centroide
+07092,07,092,Chiapas,Tecpatán,17.17295,-93.39546,centroide
+07093,07,093,Chiapas,Tenejapa,16.83319,-92.47201,centroide
+07094,07,094,Chiapas,Teopisca,16.5611,-92.50881,centroide
+07096,07,096,Chiapas,Tila,17.37919,-92.48583,centroide
+07097,07,097,Chiapas,Tonalá,15.99699,-93.69053,centroide
+07098,07,098,Chiapas,Totolapa,16.51516,-92.65996,centroide
+07099,07,099,Chiapas,La Trinitaria,16.02444,-91.8994,centroide
+07100,07,100,Chiapas,Tumbalá,17.30079,-92.26963,centroide
+07101,07,101,Chiapas,Tuxtla Gutiérrez,16.73945,-93.13728,centroide
+07102,07,102,Chiapas,Tuxtla Chico,14.89411,-92.19868,centroide
+07103,07,103,Chiapas,Tuzantán,15.14044,-92.41156,centroide
+07104,07,104,Chiapas,Tzimol,16.12408,-92.24644,centroide
+07105,07,105,Chiapas,Unión Juárez,15.05995,-92.10255,centroide
+07106,07,106,Chiapas,Venustiano Carranza,16.31731,-92.6079,centroide
+07107,07,107,Chiapas,Villa Corzo,16.07735,-93.23025,centroide
+07108,07,108,Chiapas,Villaflores,16.3462,-93.37551,centroide
+07109,07,109,Chiapas,Yajalón,17.18556,-92.32585,centroide
+07110,07,110,Chiapas,San Lucas,16.62247,-92.72378,centroide
+07111,07,111,Chiapas,Zinacantán,16.72192,-92.78198,centroide
+07112,07,112,Chiapas,San Juan Cancuc,16.93016,-92.39167,centroide
+07113,07,113,Chiapas,Aldama,16.92183,-92.69018,centroide
+07114,07,114,Chiapas,Benemérito de las Américas,16.33946,-90.50187,punto_interior
+07115,07,115,Chiapas,Maravilla Tenejapa,16.19919,-91.24859,centroide
+07116,07,116,Chiapas,Marqués de Comillas,16.24635,-90.74342,centroide
+07117,07,117,Chiapas,Montecristo de Guerrero,15.67168,-92.66439,centroide
+07118,07,118,Chiapas,San Andrés Duraznal,17.15401,-92.80309,centroide
+07119,07,119,Chiapas,Santiago el Pinar,16.94936,-92.72155,centroide
+07121,07,121,Chiapas,Rincón Chamula San Pedro,17.2177,-92.93323,centroide
+07122,07,122,Chiapas,El Parral,16.33743,-92.98655,centroide
+07123,07,123,Chiapas,Emiliano Zapata,16.49891,-92.88269,centroide
+07124,07,124,Chiapas,Mezcalapa,17.21479,-93.63239,centroide
+07125,07,125,Chiapas,Honduras de la Sierra,15.56763,-92.46511,centroide
+08001,08,001,Chihuahua,Ahumada,30.44924,-106.38069,centroide
+08002,08,002,Chihuahua,Aldama,29.07329,-105.58857,centroide
+08003,08,003,Chihuahua,Allende,27.09495,-105.30549,centroide
+08004,08,004,Chihuahua,Aquiles Serdán,28.58222,-105.82354,centroide
+08005,08,005,Chihuahua,Ascensión,31.33197,-107.51986,centroide
+08006,08,006,Chihuahua,Bachíniva,28.858,-107.29164,centroide
+08007,08,007,Chihuahua,Balleza,26.75306,-106.54294,centroide
+08008,08,008,Chihuahua,Batopilas de Manuel Gómez Morín,26.94545,-107.6933,centroide
+08009,08,009,Chihuahua,Bocoyna,27.80784,-107.58012,centroide
+08010,08,010,Chihuahua,Buenaventura,30.05814,-107.1214,centroide
+08011,08,011,Chihuahua,Camargo,28.0337,-104.42366,centroide
+08012,08,012,Chihuahua,Carichí,27.81015,-107.06325,centroide
+08013,08,013,Chihuahua,Casas Grandes,30.19392,-108.20229,centroide
+08014,08,014,Chihuahua,Coronado,26.63394,-105.06996,centroide
+08015,08,015,Chihuahua,Coyame del Sotol,29.75704,-105.20778,centroide
+08016,08,016,Chihuahua,La Cruz,27.89765,-105.04486,centroide
+08017,08,017,Chihuahua,Cuauhtémoc,28.72347,-106.94869,centroide
+08018,08,018,Chihuahua,Cusihuiriachi,28.21163,-106.89693,centroide
+08019,08,019,Chihuahua,Chihuahua,29.00055,-106.23253,centroide
+08020,08,020,Chihuahua,Chínipas,27.45596,-108.51637,centroide
+08021,08,021,Chihuahua,Delicias,28.11949,-105.49186,centroide
+08022,08,022,Chihuahua,Dr. Belisario Domínguez,27.99997,-106.46115,centroide
+08023,08,023,Chihuahua,Galeana,30.16075,-107.64464,centroide
+08024,08,024,Chihuahua,Santa Isabel,28.3212,-106.34955,centroide
+08025,08,025,Chihuahua,Gómez Farías,29.33656,-107.73732,centroide
+08026,08,026,Chihuahua,Gran Morelos,28.29879,-106.56942,centroide
+08027,08,027,Chihuahua,Guachochi,27.15044,-107.24776,centroide
+08028,08,028,Chihuahua,Guadalupe,30.82727,-105.64051,centroide
+08029,08,029,Chihuahua,Guadalupe y Calvo,26.16798,-107.03394,centroide
+08030,08,030,Chihuahua,Guazapares,27.39095,-108.27406,centroide
+08031,08,031,Chihuahua,Guerrero,28.3851,-107.55805,centroide
+08032,08,032,Chihuahua,Hidalgo del Parral,27.12904,-105.69704,centroide
+08033,08,033,Chihuahua,Huejotitán,27.06932,-106.06794,centroide
+08034,08,034,Chihuahua,Ignacio Zaragoza,29.72209,-107.72354,centroide
+08035,08,035,Chihuahua,Janos,30.84935,-108.45022,centroide
+08036,08,036,Chihuahua,Jiménez,27.08211,-104.3907,centroide
+08037,08,037,Chihuahua,Juárez,31.44967,-106.56411,centroide
+08038,08,038,Chihuahua,Julimes,28.54101,-105.0545,centroide
+08039,08,039,Chihuahua,López,26.92622,-105.01098,centroide
+08040,08,040,Chihuahua,Madera,29.32693,-108.32932,centroide
+08041,08,041,Chihuahua,Maguarichi,27.8363,-107.9733,centroide
+08042,08,042,Chihuahua,Manuel Benavides,28.9289,-103.82463,centroide
+08043,08,043,Chihuahua,Matachí,28.8241,-107.72063,centroide
+08044,08,044,Chihuahua,Matamoros,26.72506,-105.52292,centroide
+08045,08,045,Chihuahua,Meoqui,28.35062,-105.50146,centroide
+08046,08,046,Chihuahua,Morelos,26.57153,-107.72813,centroide
+08047,08,047,Chihuahua,Moris,28.15275,-108.73725,centroide
+08048,08,048,Chihuahua,Namiquipa,29.29526,-107.14038,centroide
+08049,08,049,Chihuahua,Nonoava,27.42458,-106.68425,centroide
+08050,08,050,Chihuahua,Nuevo Casas Grandes,30.53285,-107.72906,centroide
+08051,08,051,Chihuahua,Ocampo,28.15363,-108.2048,centroide
+08052,08,052,Chihuahua,Ojinaga,29.36422,-104.5253,centroide
+08053,08,053,Chihuahua,Praxedis G. Guerrero,31.23816,-105.92588,centroide
+08054,08,054,Chihuahua,Riva Palacio,28.8063,-106.61705,centroide
+08055,08,055,Chihuahua,Rosales,28.20505,-105.74782,centroide
+08056,08,056,Chihuahua,Rosario,27.2689,-106.31469,centroide
+08057,08,057,Chihuahua,San Francisco de Borja,27.8925,-106.73519,centroide
+08058,08,058,Chihuahua,San Francisco de Conchos,27.58213,-105.36226,centroide
+08059,08,059,Chihuahua,San Francisco del Oro,26.88525,-105.94624,centroide
+08060,08,060,Chihuahua,Santa Bárbara,26.80392,-105.78292,centroide
+08061,08,061,Chihuahua,Satevó,27.77862,-106.19309,centroide
+08062,08,062,Chihuahua,Saucillo,28.00109,-105.34303,centroide
+08063,08,063,Chihuahua,Temósachic,28.71477,-108.08483,centroide
+08064,08,064,Chihuahua,El Tule,27.0451,-106.29744,centroide
+08065,08,065,Chihuahua,Urique,27.2263,-107.97641,centroide
+08066,08,066,Chihuahua,Uruachi,27.86164,-108.50656,centroide
+08067,08,067,Chihuahua,Valle de Zaragoza,27.48705,-105.80833,centroide
+09002,09,002,Ciudad de México,Azcapotzalco,19.48533,-99.18211,centroide
+09003,09,003,Ciudad de México,Coyoacán,19.32667,-99.15038,centroide
+09004,09,004,Ciudad de México,Cuajimalpa de Morelos,19.32432,-99.31093,centroide
+09005,09,005,Ciudad de México,Gustavo A. Madero,19.50407,-99.11586,centroide
+09006,09,006,Ciudad de México,Iztacalco,19.39691,-99.09433,centroide
+09007,09,007,Ciudad de México,Iztapalapa,19.34917,-99.0568,centroide
+09008,09,008,Ciudad de México,La Magdalena Contreras,19.26898,-99.26841,centroide
+09009,09,009,Ciudad de México,Milpa Alta,19.13946,-99.0511,centroide
+09010,09,010,Ciudad de México,Álvaro Obregón,19.33618,-99.24682,centroide
+09011,09,011,Ciudad de México,Tláhuac,19.277,-99.00282,centroide
+09012,09,012,Ciudad de México,Tlalpan,19.19834,-99.20622,centroide
+09013,09,013,Ciudad de México,Xochimilco,19.24515,-99.09036,centroide
+09014,09,014,Ciudad de México,Benito Juárez,19.38064,-99.16113,centroide
+09015,09,015,Ciudad de México,Cuauhtémoc,19.43137,-99.14906,centroide
+09016,09,016,Ciudad de México,Miguel Hidalgo,19.42807,-99.20458,centroide
+09017,09,017,Ciudad de México,Venustiano Carranza,19.4305,-99.09311,centroide
+05001,05,001,Coahuila de Zaragoza,Abasolo,27.12239,-101.24578,centroide
+05002,05,002,Coahuila de Zaragoza,Acuña,29.4326,-102.01003,centroide
+05003,05,003,Coahuila de Zaragoza,Allende,28.27835,-100.916,centroide
+05004,05,004,Coahuila de Zaragoza,Arteaga,25.34136,-100.64237,centroide
+05005,05,005,Coahuila de Zaragoza,Candela,26.85245,-100.79925,centroide
+05006,05,006,Coahuila de Zaragoza,Castaños,26.58624,-101.38693,centroide
+05019,05,019,Coahuila de Zaragoza,Morelos,28.32775,-101.08335,centroide
+05020,05,020,Coahuila de Zaragoza,Múzquiz,28.40302,-101.90047,centroide
+05007,05,007,Coahuila de Zaragoza,Cuatro Ciénegas,26.6991,-102.29898,centroide
+05008,05,008,Coahuila de Zaragoza,Escobedo,27.30607,-101.27959,centroide
+05009,05,009,Coahuila de Zaragoza,Francisco I. Madero,26.32015,-103.18086,centroide
+05021,05,021,Coahuila de Zaragoza,Nadadores,27.22773,-101.76543,centroide
+05010,05,010,Coahuila de Zaragoza,Frontera,26.9477,-101.52827,centroide
+05011,05,011,Coahuila de Zaragoza,General Cepeda,25.52169,-101.55104,centroide
+05012,05,012,Coahuila de Zaragoza,Guerrero,28.09741,-100.39379,centroide
+05029,05,029,Coahuila de Zaragoza,Sacramento,26.93983,-101.75649,centroide
+05030,05,030,Coahuila de Zaragoza,Saltillo,25.02915,-101.12511,centroide
+05031,05,031,Coahuila de Zaragoza,San Buenaventura,27.84013,-101.96888,centroide
+05032,05,032,Coahuila de Zaragoza,San Juan de Sabinas,28.06396,-101.38976,centroide
+05033,05,033,Coahuila de Zaragoza,San Pedro,26.08404,-102.718,centroide
+05013,05,013,Coahuila de Zaragoza,Hidalgo,27.83932,-100.0505,centroide
+05014,05,014,Coahuila de Zaragoza,Jiménez,29.0027,-100.95126,centroide
+05015,05,015,Coahuila de Zaragoza,Juárez,27.65655,-100.69338,centroide
+05016,05,016,Coahuila de Zaragoza,Lamadrid,27.15055,-101.91372,centroide
+05017,05,017,Coahuila de Zaragoza,Matamoros,25.55982,-103.21506,centroide
+05018,05,018,Coahuila de Zaragoza,Monclova,26.89686,-101.19439,centroide
+05022,05,022,Coahuila de Zaragoza,Nava,28.49644,-100.62049,centroide
+05023,05,023,Coahuila de Zaragoza,Ocampo,27.96562,-102.89289,centroide
+05024,05,024,Coahuila de Zaragoza,Parras,25.50387,-102.11467,centroide
+05025,05,025,Coahuila de Zaragoza,Piedras Negras,28.77982,-100.61447,centroide
+05026,05,026,Coahuila de Zaragoza,Progreso,27.42142,-101.02148,centroide
+05027,05,027,Coahuila de Zaragoza,Ramos Arizpe,25.91375,-101.28207,centroide
+05028,05,028,Coahuila de Zaragoza,Sabinas,27.92287,-101.143,centroide
+05034,05,034,Coahuila de Zaragoza,Sierra Mojada,27.48177,-103.61011,centroide
+05035,05,035,Coahuila de Zaragoza,Torreón,25.17008,-103.24892,centroide
+05036,05,036,Coahuila de Zaragoza,Viesca,25.22187,-102.92497,centroide
+05037,05,037,Coahuila de Zaragoza,Villa Unión,28.09739,-100.78031,centroide
+05038,05,038,Coahuila de Zaragoza,Zaragoza,28.81197,-101.39501,centroide
+06001,06,001,Colima,Armería,19.00925,-103.99842,centroide
+06002,06,002,Colima,Colima,19.1161,-103.63267,centroide
+06003,06,003,Colima,Comala,19.39344,-103.76999,centroide
+06004,06,004,Colima,Coquimatlán,19.18813,-103.92075,centroide
+06005,06,005,Colima,Cuauhtémoc,19.32684,-103.5955,centroide
+06006,06,006,Colima,Ixtlahuacán,18.96761,-103.68135,centroide
+06007,06,007,Colima,Manzanillo,19.1495,-104.2998,centroide
+06008,06,008,Colima,Minatitlán,19.37209,-104.03106,centroide
+06009,06,009,Colima,Tecomán,18.90312,-103.84627,punto_interior
+06010,06,010,Colima,Villa de Álvarez,19.3096,-103.84443,centroide
+10001,10,001,Durango,Canatlán,24.51112,-104.93589,centroide
+10002,10,002,Durango,Canelas,25.07272,-106.45111,centroide
+10003,10,003,Durango,Coneto de Comonfort,25.03398,-104.78374,centroide
+10004,10,004,Durango,Cuencamé,24.69481,-103.70029,centroide
+10005,10,005,Durango,Durango,23.97048,-104.8437,centroide
+10006,10,006,Durango,General Simón Bolívar,24.76151,-103.21208,centroide
+10007,10,007,Durango,Gómez Palacio,25.72798,-103.49063,centroide
+10008,10,008,Durango,Guadalupe Victoria,24.41267,-104.07328,centroide
+10009,10,009,Durango,Guanaceví,25.99632,-106.06722,centroide
+10010,10,010,Durango,Hidalgo,26.09034,-104.81708,centroide
+10011,10,011,Durango,Indé,25.72623,-104.99554,centroide
+10012,10,012,Durango,Lerdo,25.47765,-103.68583,centroide
+10013,10,013,Durango,Mapimí,26.146,-104.13133,centroide
+10014,10,014,Durango,Mezquital,23.00211,-104.55069,centroide
+10015,10,015,Durango,Nazas,25.2471,-104.07769,centroide
+10016,10,016,Durango,Nombre de Dios,23.81386,-104.21111,centroide
+10017,10,017,Durango,Ocampo,26.48187,-105.67669,centroide
+10018,10,018,Durango,El Oro,25.54902,-105.21585,centroide
+10019,10,019,Durango,Otáez,24.70145,-105.93643,centroide
+10020,10,020,Durango,Pánuco de Coronado,24.49486,-104.35404,centroide
+10021,10,021,Durango,Peñón Blanco,24.78599,-104.08232,centroide
+10022,10,022,Durango,Poanas,24.00356,-104.02195,centroide
+10023,10,023,Durango,Pueblo Nuevo,23.41274,-105.31559,centroide
+10024,10,024,Durango,Rodeo,25.1953,-104.56162,centroide
+10025,10,025,Durango,San Bernardo,26.18411,-105.67245,centroide
+10026,10,026,Durango,San Dimas,24.23037,-105.74245,centroide
+10027,10,027,Durango,San Juan de Guadalupe,24.64753,-102.71804,centroide
+10028,10,028,Durango,San Juan del Río,24.80735,-104.4704,centroide
+10033,10,033,Durango,Súchil,23.43688,-104.14963,centroide
+10034,10,034,Durango,Tamazula,24.94676,-106.71199,centroide
+10035,10,035,Durango,Tepehuanes,25.45024,-106.06163,centroide
+10029,10,029,Durango,San Luis del Cordero,25.3761,-104.30649,centroide
+10030,10,030,Durango,San Pedro del Gallo,25.6219,-104.39825,centroide
+10031,10,031,Durango,Santa Clara,24.49776,-103.41378,centroide
+10032,10,032,Durango,Santiago Papasquiaro,24.98416,-105.69042,centroide
+10036,10,036,Durango,Tlahualilo,26.34496,-103.62548,centroide
+10037,10,037,Durango,Topia,25.25676,-106.58974,centroide
+10038,10,038,Durango,Vicente Guerrero,23.73334,-103.95105,centroide
+10039,10,039,Durango,Nuevo Ideal,24.84669,-105.03803,centroide
+11001,11,001,Guanajuato,Abasolo,20.53323,-101.53601,centroide
+11002,11,002,Guanajuato,Acámbaro,20.05247,-100.75197,centroide
+11003,11,003,Guanajuato,San Miguel de Allende,20.92525,-100.73773,centroide
+11004,11,004,Guanajuato,Apaseo el Alto,20.42184,-100.57352,centroide
+11005,11,005,Guanajuato,Apaseo el Grande,20.57551,-100.62174,centroide
+11006,11,006,Guanajuato,Atarjea,21.2652,-99.80444,centroide
+11007,11,007,Guanajuato,Celaya,20.53757,-100.78786,centroide
+11008,11,008,Guanajuato,Manuel Doblado,20.71295,-101.87978,centroide
+11009,11,009,Guanajuato,Comonfort,20.74127,-100.79112,centroide
+11010,11,010,Guanajuato,Coroneo,20.217,-100.3836,centroide
+11011,11,011,Guanajuato,Cortazar,20.42911,-100.93837,centroide
+11012,11,012,Guanajuato,Cuerámaro,20.61523,-101.66801,centroide
+11013,11,013,Guanajuato,Doctor Mora,21.1416,-100.35963,centroide
+11014,11,014,Guanajuato,Dolores Hidalgo Cuna de la Independencia Nacional,21.14702,-100.93478,centroide
+11015,11,015,Guanajuato,Guanajuato,21.01845,-101.23733,centroide
+11016,11,016,Guanajuato,Huanímaro,20.36737,-101.499,centroide
+11017,11,017,Guanajuato,Irapuato,20.69981,-101.36832,centroide
+11018,11,018,Guanajuato,Jaral del Progreso,20.3588,-101.05209,centroide
+11019,11,019,Guanajuato,Jerécuaro,20.19711,-100.50788,centroide
+11020,11,020,Guanajuato,León,21.12475,-101.6224,centroide
+11021,11,021,Guanajuato,Moroleón,20.08432,-101.24469,centroide
+11022,11,022,Guanajuato,Ocampo,21.57957,-101.473,centroide
+11023,11,023,Guanajuato,Pénjamo,20.40162,-101.81585,centroide
+11024,11,024,Guanajuato,Pueblo Nuevo,20.54993,-101.36126,centroide
+11025,11,025,Guanajuato,Purísima del Rincón,20.92752,-101.92856,centroide
+11026,11,026,Guanajuato,Romita,20.82579,-101.59513,centroide
+11027,11,027,Guanajuato,Salamanca,20.62511,-101.1651,centroide
+11028,11,028,Guanajuato,Salvatierra,20.20756,-100.91513,centroide
+11029,11,029,Guanajuato,San Diego de la Unión,21.44217,-100.84641,centroide
+11030,11,030,Guanajuato,San Felipe,21.5032,-101.2337,centroide
+11031,11,031,Guanajuato,San Francisco del Rincón,20.91912,-101.78852,centroide
+11032,11,032,Guanajuato,San José Iturbide,21.00232,-100.38859,centroide
+11033,11,033,Guanajuato,San Luis de la Paz,21.39937,-100.47625,centroide
+11034,11,034,Guanajuato,Santa Catarina,21.15068,-100.0719,centroide
+11035,11,035,Guanajuato,Santa Cruz de Juventino Rosas,20.6741,-100.99408,centroide
+11036,11,036,Guanajuato,Santiago Maravatío,20.15823,-100.99036,centroide
+11037,11,037,Guanajuato,Silao de la Victoria,20.96312,-101.43778,centroide
+11038,11,038,Guanajuato,Tarandacuao,20.00448,-100.52891,centroide
+11039,11,039,Guanajuato,Tarimoro,20.29674,-100.7415,centroide
+11040,11,040,Guanajuato,Tierra Blanca,21.03229,-100.15601,centroide
+11041,11,041,Guanajuato,Uriangato,20.11969,-101.15262,centroide
+11042,11,042,Guanajuato,Valle de Santiago,20.37833,-101.27056,centroide
+11043,11,043,Guanajuato,Victoria,21.36596,-100.21461,centroide
+11044,11,044,Guanajuato,Villagrán,20.54196,-100.99251,centroide
+11045,11,045,Guanajuato,Xichú,21.35676,-99.97852,centroide
+11046,11,046,Guanajuato,Yuriria,20.18315,-101.22553,centroide
+12001,12,001,Guerrero,Acapulco de Juárez,16.9572,-99.71431,centroide
+12002,12,002,Guerrero,Ahuacuotzingo,17.75227,-98.95137,centroide
+12003,12,003,Guerrero,Ajuchitlán del Progreso,17.91902,-100.60773,centroide
+12004,12,004,Guerrero,Alcozauca de Guerrero,17.3759,-98.36611,centroide
+12005,12,005,Guerrero,Alpoyeca,17.64224,-98.51057,centroide
+12006,12,006,Guerrero,Apaxtla,18.09123,-99.9809,centroide
+12007,12,007,Guerrero,Arcelia,18.25262,-100.19879,centroide
+12008,12,008,Guerrero,Atenango del Río,18.14438,-99.06996,centroide
+12009,12,009,Guerrero,Atlamajalcingo del Monte,17.27024,-98.58269,centroide
+12010,12,010,Guerrero,Atlixtac,17.51434,-98.90305,centroide
+12011,12,011,Guerrero,Atoyac de Álvarez,17.33282,-100.34207,centroide
+12012,12,012,Guerrero,Ayutla de los Libres,16.95727,-99.06754,centroide
+12013,12,013,Guerrero,Azoyú,16.6836,-98.5724,centroide
+12014,12,014,Guerrero,Benito Juárez,17.09654,-100.42712,centroide
+12015,12,015,Guerrero,Buenavista de Cuéllar,18.46157,-99.42073,centroide
+12016,12,016,Guerrero,Coahuayutla de José María Izazaga,18.28303,-101.64944,centroide
+12017,12,017,Guerrero,Cocula,18.1323,-99.71366,centroide
+12018,12,018,Guerrero,Copala,16.60803,-98.9306,centroide
+12019,12,019,Guerrero,Copalillo,17.98214,-99.05204,centroide
+12020,12,020,Guerrero,Copanatoyac,17.43262,-98.7019,centroide
+12021,12,021,Guerrero,Coyuca de Benítez,17.14255,-100.05897,centroide
+12022,12,022,Guerrero,Coyuca de Catalán,18.08179,-100.92991,centroide
+12023,12,023,Guerrero,Cuajinicuilapa,16.46197,-98.51767,centroide
+12052,12,052,Guerrero,San Luis Acatlán,16.87683,-98.75067,centroide
+12053,12,053,Guerrero,San Marcos,16.80869,-99.40904,centroide
+12054,12,054,Guerrero,San Miguel Totolapan,17.83981,-100.31825,centroide
+12055,12,055,Guerrero,Taxco de Alarcón,18.52004,-99.59744,centroide
+12056,12,056,Guerrero,Tecoanapa,16.98045,-99.29489,centroide
+12057,12,057,Guerrero,Técpan de Galeana,17.40594,-100.74436,centroide
+12058,12,058,Guerrero,Teloloapan,18.35826,-99.91407,centroide
+12059,12,059,Guerrero,Tepecoacuilco de Trujano,18.101,-99.46939,centroide
+12060,12,060,Guerrero,Tetipac,18.64884,-99.67176,centroide
+12061,12,061,Guerrero,Tixtla de Guerrero,17.59935,-99.36747,centroide
+12062,12,062,Guerrero,Tlacoachistlahuaca,16.93906,-98.27713,centroide
+12063,12,063,Guerrero,Tlacoapa,17.23001,-98.78615,centroide
+12064,12,064,Guerrero,Tlalchapa,18.42802,-100.43503,centroide
+12066,12,066,Guerrero,Tlapa de Comonfort,17.56217,-98.61554,centroide
+12067,12,067,Guerrero,Tlapehuala,18.28029,-100.45333,centroide
+12068,12,068,Guerrero,La Unión de Isidoro Montes de Oca,18.01666,-101.85495,centroide
+12069,12,069,Guerrero,Xalpatláhuac,17.42856,-98.48245,punto_interior
+12070,12,070,Guerrero,Xochihuehuetlán,17.89254,-98.47864,punto_interior
+12071,12,071,Guerrero,Xochistlahuaca,16.88169,-98.11623,punto_interior
+12072,12,072,Guerrero,Zapotitlán Tablas,17.32455,-98.82952,centroide
+12073,12,073,Guerrero,Zirándaro,18.34493,-101.21823,centroide
+12074,12,074,Guerrero,Zitlala,17.74958,-99.18511,centroide
+12075,12,075,Guerrero,Eduardo Neri,17.80149,-99.60977,centroide
+12076,12,076,Guerrero,Acatepec,17.17482,-98.97603,centroide
+12024,12,024,Guerrero,Cualác,17.73829,-98.67126,centroide
+12025,12,025,Guerrero,Cuautepec,16.71854,-98.96371,centroide
+12026,12,026,Guerrero,Cuetzala del Progreso,18.12476,-99.8147,centroide
+12027,12,027,Guerrero,Cutzamala de Pinzón,18.65982,-100.61792,centroide
+12028,12,028,Guerrero,Chilapa de Álvarez,17.52369,-99.11236,centroide
+12029,12,029,Guerrero,Chilpancingo de los Bravo,17.39083,-99.69745,centroide
+12030,12,030,Guerrero,Florencio Villarreal,16.69293,-99.13422,centroide
+12031,12,031,Guerrero,General Canuto A. Neri,18.44113,-100.10417,centroide
+12032,12,032,Guerrero,General Heliodoro Castillo,17.7338,-100.02694,centroide
+12033,12,033,Guerrero,Huamuxtitlán,17.81216,-98.54709,centroide
+12034,12,034,Guerrero,Huitzuco de los Figueroa,18.22977,-99.25342,centroide
+12035,12,035,Guerrero,Iguala de la Independencia,18.19232,-99.60237,punto_interior
+12036,12,036,Guerrero,Igualapa,16.80174,-98.49328,centroide
+12037,12,037,Guerrero,Ixcateopan de Cuauhtémoc,18.46345,-99.76559,centroide
+12038,12,038,Guerrero,Zihuatanejo de Azueta,17.8201,-101.43418,centroide
+12039,12,039,Guerrero,Juan R. Escudero,17.14213,-99.47293,centroide
+12040,12,040,Guerrero,Leonardo Bravo,17.63194,-99.79579,centroide
+12041,12,041,Guerrero,Malinaltepec,17.14606,-98.70461,centroide
+12042,12,042,Guerrero,Mártir de Cuilapan,17.8325,-99.35757,centroide
+12043,12,043,Guerrero,Metlatónoc,17.12396,-98.55817,punto_interior
+12044,12,044,Guerrero,Mochitlán,17.33684,-99.3706,centroide
+12045,12,045,Guerrero,Olinalá,17.89656,-98.78389,centroide
+12046,12,046,Guerrero,Ometepec,16.66156,-98.35282,centroide
+12047,12,047,Guerrero,Pedro Ascencio Alquisiras,18.54466,-99.86922,centroide
+12048,12,048,Guerrero,Petatlán,17.6201,-101.16033,centroide
+12049,12,049,Guerrero,Pilcaya,18.70423,-99.60783,centroide
+12050,12,050,Guerrero,Pungarabato,18.34562,-100.61147,centroide
+12051,12,051,Guerrero,Quechultenango,17.31282,-99.18522,centroide
+12065,12,065,Guerrero,Tlalixtaquilla de Maldonado,17.57165,-98.4092,centroide
+12077,12,077,Guerrero,Marquelia,16.62383,-98.80066,punto_interior
+12078,12,078,Guerrero,Cochoapa el Grande,17.09784,-98.42144,centroide
+12079,12,079,Guerrero,José Joaquín de Herrera,17.44263,-98.99594,centroide
+12080,12,080,Guerrero,Juchitán,16.59398,-98.67764,centroide
+12081,12,081,Guerrero,Iliatenco,17.04823,-98.63759,centroide
+13001,13,001,Hidalgo,Acatlán,20.20642,-98.44035,centroide
+13002,13,002,Hidalgo,Acaxochitlán,20.15985,-98.1984,centroide
+13003,13,003,Hidalgo,Actopan,20.31455,-98.88969,centroide
+13004,13,004,Hidalgo,Agua Blanca de Iturbide,20.36157,-98.36938,centroide
+13005,13,005,Hidalgo,Ajacuba,20.11983,-99.07803,centroide
+13006,13,006,Hidalgo,Alfajayucan,20.40709,-99.4054,centroide
+13007,13,007,Hidalgo,Almoloya,19.74162,-98.32707,centroide
+13008,13,008,Hidalgo,Apan,19.7229,-98.447,centroide
+13009,13,009,Hidalgo,El Arenal,20.21715,-98.88258,centroide
+13010,13,010,Hidalgo,Atitalaquia,20.05475,-99.22137,centroide
+13011,13,011,Hidalgo,Atlapexco,21.02731,-98.36355,centroide
+13012,13,012,Hidalgo,Atotonilco el Grande,20.35484,-98.67649,centroide
+13013,13,013,Hidalgo,Atotonilco de Tula,19.97345,-99.23138,centroide
+13014,13,014,Hidalgo,Calnali,20.90606,-98.54849,centroide
+13015,13,015,Hidalgo,Cardonal,20.59917,-99.0602,centroide
+13016,13,016,Hidalgo,Cuautepec de Hinojosa,19.98431,-98.28167,centroide
+13017,13,017,Hidalgo,Chapantongo,20.26369,-99.47165,centroide
+13018,13,018,Hidalgo,Chapulhuacán,21.12844,-98.94967,centroide
+13019,13,019,Hidalgo,Chilcuautla,20.32432,-99.25513,centroide
+13020,13,020,Hidalgo,Eloxochitlán,20.74141,-98.88033,centroide
+13021,13,021,Hidalgo,Emiliano Zapata,19.6593,-98.60027,centroide
+13022,13,022,Hidalgo,Epazoyucan,20.03214,-98.64393,centroide
+13023,13,023,Hidalgo,Francisco I. Madero,20.23528,-99.08028,centroide
+13024,13,024,Hidalgo,Huasca de Ocampo,20.22591,-98.54313,centroide
+13025,13,025,Hidalgo,Huautla,21.03826,-98.24714,centroide
+13026,13,026,Hidalgo,Huazalingo,20.9975,-98.48913,centroide
+13027,13,027,Hidalgo,Huehuetla,20.53185,-98.03336,punto_interior
+13028,13,028,Hidalgo,Huejutla de Reyes,21.12724,-98.45172,centroide
+13029,13,029,Hidalgo,Huichapan,20.38382,-99.68073,centroide
+13030,13,030,Hidalgo,Ixmiquilpan,20.53252,-99.20132,centroide
+13031,13,031,Hidalgo,Jacala de Ledezma,20.96996,-99.14722,centroide
+13032,13,032,Hidalgo,Jaltocán,21.14848,-98.52757,centroide
+13033,13,033,Hidalgo,Juárez Hidalgo,20.83158,-98.83575,centroide
+13034,13,034,Hidalgo,Lolotla,20.96215,-98.72331,centroide
+13035,13,035,Hidalgo,Metepec,20.25781,-98.34292,centroide
+13036,13,036,Hidalgo,San Agustín Metzquititlán,20.52379,-98.60529,centroide
+13037,13,037,Hidalgo,Metztitlán,20.56545,-98.80965,centroide
+13038,13,038,Hidalgo,Mineral del Chico,20.22304,-98.75356,centroide
+13039,13,039,Hidalgo,Mineral del Monte,20.14036,-98.65883,centroide
+13040,13,040,Hidalgo,La Misión,21.07096,-99.07051,centroide
+13041,13,041,Hidalgo,Mixquiahuala de Juárez,20.22385,-99.18073,centroide
+13042,13,042,Hidalgo,Molango de Escamilla,20.86439,-98.77642,centroide
+13043,13,043,Hidalgo,Nicolás Flores,20.78647,-99.17541,centroide
+13044,13,044,Hidalgo,Nopala de Villagrán,20.23299,-99.67268,centroide
+13045,13,045,Hidalgo,Omitlán de Juárez,20.17375,-98.62196,centroide
+13046,13,046,Hidalgo,San Felipe Orizatlán,21.26033,-98.58168,centroide
+13047,13,047,Hidalgo,Pacula,20.99976,-99.31541,centroide
+13048,13,048,Hidalgo,Pachuca de Soto,20.10209,-98.78224,centroide
+13049,13,049,Hidalgo,Pisaflores,21.23449,-98.98883,centroide
+13050,13,050,Hidalgo,Progreso de Obregón,20.31433,-99.17815,centroide
+13051,13,051,Hidalgo,Mineral de la Reforma,20.05867,-98.72018,centroide
+13052,13,052,Hidalgo,San Agustín Tlaxiaca,20.09557,-98.94004,centroide
+13053,13,053,Hidalgo,San Bartolo Tutotepec,20.46852,-98.19105,centroide
+13054,13,054,Hidalgo,San Salvador,20.30475,-99.04786,centroide
+13055,13,055,Hidalgo,Santiago de Anaya,20.41237,-98.98285,centroide
+13056,13,056,Hidalgo,Santiago Tulantepec de Lugo Guerrero,20.03565,-98.39278,centroide
+13057,13,057,Hidalgo,Singuilucan,19.9876,-98.49546,centroide
+13058,13,058,Hidalgo,Tasquillo,20.54234,-99.37583,centroide
+13059,13,059,Hidalgo,Tecozautla,20.53926,-99.63243,centroide
+13060,13,060,Hidalgo,Tenango de Doria,20.34336,-98.21083,centroide
+13061,13,061,Hidalgo,Tepeapulco,19.81554,-98.49479,centroide
+13062,13,062,Hidalgo,Tepehuacán de Guerrero,21.06143,-98.83294,centroide
+13063,13,063,Hidalgo,Tepeji del Río de Ocampo,19.90267,-99.3635,centroide
+13064,13,064,Hidalgo,Tepetitlán,20.19422,-99.3987,centroide
+13083,13,083,Hidalgo,Zempoala,19.92313,-98.67234,centroide
+13084,13,084,Hidalgo,Zimapán,20.75288,-99.36573,centroide
+13065,13,065,Hidalgo,Tetepango,20.11441,-99.15183,centroide
+13066,13,066,Hidalgo,Villa de Tezontepec,19.91282,-98.80336,centroide
+13067,13,067,Hidalgo,Tezontepec de Aldama,20.17887,-99.29328,centroide
+13068,13,068,Hidalgo,Tianguistengo,20.77879,-98.54419,centroide
+13069,13,069,Hidalgo,Tizayuca,19.85253,-98.96118,centroide
+13070,13,070,Hidalgo,Tlahuelilpan,20.13155,-99.21908,centroide
+13071,13,071,Hidalgo,Tlahuiltepa,20.86659,-98.97239,centroide
+13072,13,072,Hidalgo,Tlanalapa,19.8352,-98.58693,centroide
+13073,13,073,Hidalgo,Tlanchinol,21.03183,-98.64818,centroide
+13074,13,074,Hidalgo,Tlaxcoapan,20.09621,-99.23098,centroide
+13075,13,075,Hidalgo,Tolcayuca,19.95496,-98.92335,centroide
+13076,13,076,Hidalgo,Tula de Allende,20.06413,-99.37674,centroide
+13077,13,077,Hidalgo,Tulancingo de Bravo,20.1236,-98.35094,centroide
+13078,13,078,Hidalgo,Xochiatipan,20.85786,-98.28809,centroide
+13079,13,079,Hidalgo,Xochicoatlán,20.7949,-98.63958,centroide
+13080,13,080,Hidalgo,Yahualica,20.91625,-98.38352,centroide
+13081,13,081,Hidalgo,Zacualtipán de Ángeles,20.65075,-98.58673,centroide
+13082,13,082,Hidalgo,Zapotlán de Juárez,19.99261,-98.8553,centroide
+14001,14,001,Jalisco,Acatic,20.77005,-102.90916,centroide
+14002,14,002,Jalisco,Acatlán de Juárez,20.42519,-103.60846,centroide
+14003,14,003,Jalisco,Ahualulco de Mercado,20.71147,-103.93536,centroide
+14004,14,004,Jalisco,Amacueca,19.99995,-103.62258,centroide
+14005,14,005,Jalisco,Amatitán,20.84999,-103.71725,centroide
+14006,14,006,Jalisco,Ameca,20.54166,-104.08054,centroide
+14007,14,007,Jalisco,San Juanito de Escobedo,20.8091,-104.00678,centroide
+14008,14,008,Jalisco,Arandas,20.76644,-102.30062,centroide
+14009,14,009,Jalisco,El Arenal,20.75497,-103.67901,centroide
+14010,14,010,Jalisco,Atemajac de Brizuela,20.17295,-103.73165,centroide
+14011,14,011,Jalisco,Atengo,20.31808,-104.27392,centroide
+14012,14,012,Jalisco,Atenguillo,20.33673,-104.55067,centroide
+14013,14,013,Jalisco,Atotonilco el Alto,20.54757,-102.53961,centroide
+14014,14,014,Jalisco,Atoyac,19.99644,-103.47047,centroide
+14015,14,015,Jalisco,Autlán de Navarro,19.74347,-104.31216,centroide
+14016,14,016,Jalisco,Ayotlán,20.48882,-102.34293,centroide
+14017,14,017,Jalisco,Ayutla,20.05026,-104.43482,centroide
+14018,14,018,Jalisco,La Barca,20.36383,-102.5233,centroide
+14019,14,019,Jalisco,Bolaños,21.87465,-103.92048,centroide
+14020,14,020,Jalisco,Cabo Corrientes,20.3424,-105.40657,centroide
+14021,14,021,Jalisco,Casimiro Castillo,19.60295,-104.47016,centroide
+14022,14,022,Jalisco,Cihuatlán,19.27738,-104.61495,centroide
+14023,14,023,Jalisco,Zapotlán el Grande,19.71077,-103.51034,centroide
+14024,14,024,Jalisco,Cocula,20.39035,-103.82446,centroide
+14025,14,025,Jalisco,Colotlán,22.09171,-103.2872,centroide
+14026,14,026,Jalisco,Concepción de Buenos Aires,19.98242,-103.23643,centroide
+14027,14,027,Jalisco,Cuautitlán de García Barragán,19.43563,-104.31105,centroide
+14028,14,028,Jalisco,Cuautla,20.193,-104.50986,centroide
+14029,14,029,Jalisco,Cuquío,20.9524,-103.02872,centroide
+14030,14,030,Jalisco,Chapala,20.25986,-103.18791,centroide
+14031,14,031,Jalisco,Chimaltitán,21.72992,-103.65995,centroide
+14032,14,032,Jalisco,Chiquilistlán,20.08228,-103.88018,centroide
+14033,14,033,Jalisco,Degollado,20.44789,-102.16779,centroide
+14034,14,034,Jalisco,Ejutla,19.91242,-104.08162,centroide
+14035,14,035,Jalisco,Encarnación de Díaz,21.55571,-102.19148,centroide
+14036,14,036,Jalisco,Etzatlán,20.74361,-104.12377,centroide
+14037,14,037,Jalisco,El Grullo,19.80106,-104.19512,centroide
+14038,14,038,Jalisco,Guachinango,20.67891,-104.42156,centroide
+14039,14,039,Jalisco,Guadalajara,20.67623,-103.33574,centroide
+14040,14,040,Jalisco,Hostotipaquillo,21.05746,-104.07541,centroide
+14041,14,041,Jalisco,Huejúcar,22.31855,-103.23399,centroide
+14042,14,042,Jalisco,Huejuquilla el Alto,22.5837,-103.91621,centroide
+14043,14,043,Jalisco,La Huerta,19.51473,-104.86309,centroide
+14044,14,044,Jalisco,Ixtlahuacán de los Membrillos,20.39164,-103.20738,centroide
+14045,14,045,Jalisco,Ixtlahuacán del Río,20.89856,-103.22781,centroide
+14046,14,046,Jalisco,Jalostotitlán,21.19167,-102.48934,centroide
+14047,14,047,Jalisco,Jamay,20.28013,-102.68567,centroide
+14048,14,048,Jalisco,Jesús María,20.63547,-102.11987,centroide
+14049,14,049,Jalisco,Jilotlán de los Dolores,19.32952,-102.88109,centroide
+14050,14,050,Jalisco,Jocotepec,20.31451,-103.41718,centroide
+14051,14,051,Jalisco,Juanacatlán,20.48172,-103.13521,centroide
+14052,14,052,Jalisco,Juchitlán,20.05424,-104.03666,centroide
+14053,14,053,Jalisco,Lagos de Moreno,21.49401,-101.87966,centroide
+14054,14,054,Jalisco,El Limón,19.84079,-104.10032,centroide
+14055,14,055,Jalisco,Magdalena,20.90825,-104.03077,centroide
+14056,14,056,Jalisco,Santa María del Oro,19.52919,-102.83866,centroide
+14057,14,057,Jalisco,La Manzanilla de la Paz,20.02151,-103.10784,centroide
+14058,14,058,Jalisco,Mascota,20.57895,-104.81406,centroide
+14059,14,059,Jalisco,Mazamitla,19.89424,-103.07253,centroide
+14060,14,060,Jalisco,Mexticacán,21.26385,-102.75353,centroide
+14061,14,061,Jalisco,Mezquitic,22.22244,-103.99443,centroide
+14062,14,062,Jalisco,Mixtlán,20.50891,-104.45292,centroide
+14063,14,063,Jalisco,Ocotlán,20.39744,-102.72405,centroide
+14064,14,064,Jalisco,Ojuelos de Jalisco,21.81083,-101.71512,centroide
+14065,14,065,Jalisco,Pihuamo,19.14655,-103.38186,centroide
+14066,14,066,Jalisco,Poncitlán,20.27022,-102.89471,centroide
+14067,14,067,Jalisco,Puerto Vallarta,20.69786,-105.14915,centroide
+14068,14,068,Jalisco,Villa Purificación,19.80719,-104.72284,centroide
+14069,14,069,Jalisco,Quitupan,19.80454,-102.86824,centroide
+14070,14,070,Jalisco,El Salto,20.53903,-103.24546,centroide
+14071,14,071,Jalisco,San Cristóbal de la Barranca,21.04788,-103.50015,centroide
+14072,14,072,Jalisco,San Diego de Alejandría,20.97012,-102.02346,centroide
+14073,14,073,Jalisco,San Juan de los Lagos,21.2697,-102.29435,centroide
+14074,14,074,Jalisco,San Julián,20.99766,-102.16348,centroide
+14075,14,075,Jalisco,San Marcos,20.82469,-104.23205,centroide
+14076,14,076,Jalisco,San Martín de Bolaños,21.59589,-103.78501,centroide
+14077,14,077,Jalisco,San Martín Hidalgo,20.44992,-103.90514,centroide
+14078,14,078,Jalisco,San Miguel el Alto,20.99259,-102.37964,centroide
+14079,14,079,Jalisco,Gómez Farías,19.85646,-103.41719,centroide
+14080,14,080,Jalisco,San Sebastián del Oeste,20.85245,-104.82612,centroide
+14081,14,081,Jalisco,Santa María de los Ángeles,22.19331,-103.18128,centroide
+14082,14,082,Jalisco,Sayula,19.86176,-103.59464,centroide
+14083,14,083,Jalisco,Tala,20.60742,-103.68219,centroide
+14084,14,084,Jalisco,Talpa de Allende,20.29944,-104.95348,centroide
+14085,14,085,Jalisco,Tamazula de Gordiano,19.68747,-103.17929,centroide
+14086,14,086,Jalisco,Tapalpa,19.94824,-103.76547,centroide
+14087,14,087,Jalisco,Tecalitlán,19.2253,-103.19253,centroide
+14088,14,088,Jalisco,Tecolotlán,20.25922,-104.02418,centroide
+14089,14,089,Jalisco,Techaluta de Montenegro,20.09243,-103.57526,centroide
+14090,14,090,Jalisco,Tenamaxtlán,20.14689,-104.16553,centroide
+14091,14,091,Jalisco,Teocaltiche,21.48036,-102.55448,centroide
+14092,14,092,Jalisco,Teocuitatlán de Corona,20.10871,-103.34715,centroide
+14093,14,093,Jalisco,Tepatitlán de Morelos,20.81484,-102.72084,centroide
+14094,14,094,Jalisco,Tequila,21.11246,-103.78096,centroide
+14095,14,095,Jalisco,Teuchitlán,20.67926,-103.83239,centroide
+14096,14,096,Jalisco,Tizapán el Alto,20.11962,-103.07107,centroide
+14097,14,097,Jalisco,Tlajomulco de Zúñiga,20.47824,-103.41702,centroide
+14098,14,098,Jalisco,San Pedro Tlaquepaque,20.59148,-103.34785,centroide
+14099,14,099,Jalisco,Tolimán,19.55289,-103.93057,centroide
+14100,14,100,Jalisco,Tomatlán,19.97952,-105.16475,centroide
+14101,14,101,Jalisco,Tonalá,20.62005,-103.21434,centroide
+14102,14,102,Jalisco,Tonaya,19.8479,-103.95018,centroide
+14103,14,103,Jalisco,Tonila,19.4321,-103.53509,centroide
+14104,14,104,Jalisco,Totatiche,21.95891,-103.47857,centroide
+14105,14,105,Jalisco,Tototlán,20.54873,-102.74872,centroide
+14106,14,106,Jalisco,Tuxcacuesco,19.68122,-104.03316,centroide
+14107,14,107,Jalisco,Tuxcueca,20.13938,-103.18939,punto_interior
+14108,14,108,Jalisco,Tuxpan,19.47903,-103.45726,centroide
+14109,14,109,Jalisco,Unión de San Antonio,21.15468,-101.99718,centroide
+14110,14,110,Jalisco,Unión de Tula,19.99287,-104.25572,centroide
+14111,14,111,Jalisco,Valle de Guadalupe,21.04652,-102.65096,centroide
+14112,14,112,Jalisco,Valle de Juárez,19.81469,-102.98363,punto_interior
+14113,14,113,Jalisco,San Gabriel,19.70991,-103.73891,centroide
+14114,14,114,Jalisco,Villa Corona,20.38965,-103.70886,centroide
+14115,14,115,Jalisco,Villa Guerrero,22.02878,-103.68666,centroide
+14116,14,116,Jalisco,Villa Hidalgo,21.66772,-102.59359,centroide
+14117,14,117,Jalisco,Cañadas de Obregón,21.15982,-102.70123,centroide
+14118,14,118,Jalisco,Yahualica de González Gallo,21.13794,-102.93366,centroide
+14119,14,119,Jalisco,Zacoalco de Torres,20.23391,-103.56761,centroide
+14120,14,120,Jalisco,Zapopan,20.79447,-103.49424,centroide
+14121,14,121,Jalisco,Zapotiltic,19.62161,-103.34578,centroide
+14122,14,122,Jalisco,Zapotitlán de Vadillo,19.51557,-103.75834,centroide
+14123,14,123,Jalisco,Zapotlán del Rey,20.46089,-102.925,centroide
+14124,14,124,Jalisco,Zapotlanejo,20.63605,-103.04884,centroide
+14125,14,125,Jalisco,San Ignacio Cerro Gordo,20.76461,-102.5064,centroide
+16001,16,001,Michoacán de Ocampo,Acuitzio,19.46583,-101.34,centroide
+16002,16,002,Michoacán de Ocampo,Aguililla,18.77774,-102.76109,centroide
+16003,16,003,Michoacán de Ocampo,Álvaro Obregón,19.87354,-101.02176,centroide
+16004,16,004,Michoacán de Ocampo,Angamacutiro,20.13891,-101.72776,centroide
+16005,16,005,Michoacán de Ocampo,Angangueo,19.62923,-100.29853,centroide
+16006,16,006,Michoacán de Ocampo,Apatzingán,18.93817,-102.42332,centroide
+16007,16,007,Michoacán de Ocampo,Aporo,19.66198,-100.39543,centroide
+16008,16,008,Michoacán de Ocampo,Aquila,18.37424,-103.23584,centroide
+16009,16,009,Michoacán de Ocampo,Ario,19.15631,-101.70667,centroide
+16010,16,010,Michoacán de Ocampo,Arteaga,18.36407,-102.27068,centroide
+16011,16,011,Michoacán de Ocampo,Briseñas,20.23754,-102.5898,centroide
+16012,16,012,Michoacán de Ocampo,Buenavista,19.20388,-102.58387,centroide
+16013,16,013,Michoacán de Ocampo,Carácuaro,18.96883,-101.03631,centroide
+16014,16,014,Michoacán de Ocampo,Coahuayana,18.74281,-103.61538,centroide
+16015,16,015,Michoacán de Ocampo,Coalcomán de Vázquez Pallares,18.67965,-103.08597,centroide
+16016,16,016,Michoacán de Ocampo,Coeneo,19.79529,-101.62725,centroide
+16017,16,017,Michoacán de Ocampo,Contepec,19.95931,-100.20759,centroide
+16018,16,018,Michoacán de Ocampo,Copándaro,19.91628,-101.2214,centroide
+16019,16,019,Michoacán de Ocampo,Cotija,19.75908,-102.69996,centroide
+16020,16,020,Michoacán de Ocampo,Cuitzeo,19.98059,-101.11182,centroide
+16021,16,021,Michoacán de Ocampo,Charapan,19.69242,-102.22797,centroide
+16022,16,022,Michoacán de Ocampo,Charo,19.66891,-101.01331,centroide
+16031,16,031,Michoacán de Ocampo,Epitacio Huerta,20.14734,-100.28934,centroide
+16032,16,032,Michoacán de Ocampo,Erongarícuaro,19.61979,-101.72521,centroide
+16033,16,033,Michoacán de Ocampo,Gabriel Zamora,19.15882,-102.00714,centroide
+16034,16,034,Michoacán de Ocampo,Hidalgo,19.6126,-100.6779,centroide
+16035,16,035,Michoacán de Ocampo,La Huacana,18.84196,-101.92116,centroide
+16036,16,036,Michoacán de Ocampo,Huandacareo,19.99613,-101.27777,centroide
+16037,16,037,Michoacán de Ocampo,Huaniqueo,19.89195,-101.49648,centroide
+16038,16,038,Michoacán de Ocampo,Huetamo,18.65387,-101.10506,centroide
+16039,16,039,Michoacán de Ocampo,Huiramba,19.52154,-101.45706,centroide
+16040,16,040,Michoacán de Ocampo,Indaparapeo,19.76602,-100.94216,centroide
+16041,16,041,Michoacán de Ocampo,Irimbo,19.7168,-100.468,centroide
+16042,16,042,Michoacán de Ocampo,Ixtlán,20.15136,-102.40572,centroide
+16043,16,043,Michoacán de Ocampo,Jacona,19.93494,-102.316,centroide
+16044,16,044,Michoacán de Ocampo,Jiménez,19.92683,-101.70439,centroide
+16045,16,045,Michoacán de Ocampo,Jiquilpan,19.9775,-102.75341,centroide
+16046,16,046,Michoacán de Ocampo,Juárez,19.29282,-100.46018,centroide
+16047,16,047,Michoacán de Ocampo,Jungapeo,19.43334,-100.51869,centroide
+16048,16,048,Michoacán de Ocampo,Lagunillas,19.578,-101.41119,centroide
+16049,16,049,Michoacán de Ocampo,Madero,19.34247,-101.17022,centroide
+16050,16,050,Michoacán de Ocampo,Maravatío,19.88944,-100.42895,centroide
+16051,16,051,Michoacán de Ocampo,Marcos Castellanos,20.04482,-102.96783,centroide
+16052,16,052,Michoacán de Ocampo,Lázaro Cárdenas,18.08854,-102.37511,centroide
+16053,16,053,Michoacán de Ocampo,Morelia,19.66659,-101.27911,centroide
+16056,16,056,Michoacán de Ocampo,Nahuatzen,19.64518,-101.87955,centroide
+16057,16,057,Michoacán de Ocampo,Nocupétaro,19.09349,-101.21593,centroide
+16058,16,058,Michoacán de Ocampo,Nuevo Parangaricutiro,19.40824,-102.19573,centroide
+16059,16,059,Michoacán de Ocampo,Nuevo Urecho,19.15912,-101.86368,centroide
+16060,16,060,Michoacán de Ocampo,Numarán,20.25068,-101.95975,centroide
+16061,16,061,Michoacán de Ocampo,Ocampo,19.57718,-100.33277,centroide
+16062,16,062,Michoacán de Ocampo,Pajacuarán,20.14516,-102.52574,centroide
+16063,16,063,Michoacán de Ocampo,Panindícuaro,20.00174,-101.78165,centroide
+16064,16,064,Michoacán de Ocampo,Parácuaro,19.06206,-102.21229,centroide
+16065,16,065,Michoacán de Ocampo,Paracho,19.65413,-102.07105,centroide
+16066,16,066,Michoacán de Ocampo,Pátzcuaro,19.4945,-101.59902,centroide
+16067,16,067,Michoacán de Ocampo,Penjamillo,20.10384,-101.89561,centroide
+16068,16,068,Michoacán de Ocampo,Peribán,19.49529,-102.45261,centroide
+16069,16,069,Michoacán de Ocampo,La Piedad,20.30558,-102.07231,centroide
+16070,16,070,Michoacán de Ocampo,Purépero,19.91072,-101.99201,centroide
+16071,16,071,Michoacán de Ocampo,Puruándiro,20.11571,-101.52803,centroide
+16072,16,072,Michoacán de Ocampo,Queréndaro,19.72648,-100.84677,centroide
+16073,16,073,Michoacán de Ocampo,Quiroga,19.69518,-101.53867,centroide
+16074,16,074,Michoacán de Ocampo,Cojumatlán de Régules,20.11195,-102.87923,centroide
+16075,16,075,Michoacán de Ocampo,Los Reyes,19.65284,-102.39534,centroide
+16076,16,076,Michoacán de Ocampo,Sahuayo,20.05514,-102.7663,centroide
+16077,16,077,Michoacán de Ocampo,San Lucas,18.58804,-100.79846,punto_interior
+16078,16,078,Michoacán de Ocampo,Santa Ana Maya,20.03925,-101.03889,centroide
+16079,16,079,Michoacán de Ocampo,Salvador Escalante,19.38121,-101.68808,centroide
+16080,16,080,Michoacán de Ocampo,Senguio,19.74618,-100.34233,centroide
+16081,16,081,Michoacán de Ocampo,Susupuato,19.1912,-100.40687,centroide
+16082,16,082,Michoacán de Ocampo,Tacámbaro,19.25484,-101.45202,centroide
+16083,16,083,Michoacán de Ocampo,Tancítaro,19.33114,-102.34701,centroide
+16084,16,084,Michoacán de Ocampo,Tangamandapio,19.89025,-102.45365,centroide
+16085,16,085,Michoacán de Ocampo,Tangancícuaro,19.8726,-102.24868,centroide
+16086,16,086,Michoacán de Ocampo,Tanhuato,20.25925,-102.34178,centroide
+16023,16,023,Michoacán de Ocampo,Chavinda,20.04403,-102.44671,centroide
+16024,16,024,Michoacán de Ocampo,Cherán,19.73462,-101.98974,centroide
+16025,16,025,Michoacán de Ocampo,Chilchota,19.81335,-102.10117,centroide
+16026,16,026,Michoacán de Ocampo,Chinicuila,18.7639,-103.40894,centroide
+16027,16,027,Michoacán de Ocampo,Chucándiro,19.89695,-101.36219,centroide
+16028,16,028,Michoacán de Ocampo,Churintzio,20.12889,-102.07803,centroide
+16029,16,029,Michoacán de Ocampo,Churumuco,18.68924,-101.61623,centroide
+16030,16,030,Michoacán de Ocampo,Ecuandureo,20.15556,-102.24342,centroide
+16054,16,054,Michoacán de Ocampo,Morelos,19.98983,-101.443,centroide
+16055,16,055,Michoacán de Ocampo,Múgica,18.9711,-102.1238,centroide
+16087,16,087,Michoacán de Ocampo,Taretan,19.32931,-101.89511,centroide
+16088,16,088,Michoacán de Ocampo,Tarímbaro,19.81649,-101.1575,centroide
+16089,16,089,Michoacán de Ocampo,Tepalcatepec,19.06823,-102.85833,centroide
+16090,16,090,Michoacán de Ocampo,Tingambato,19.51389,-101.85065,centroide
+16091,16,091,Michoacán de Ocampo,Tingüindín,19.78673,-102.50042,centroide
+16092,16,092,Michoacán de Ocampo,Tiquicheo de Nicolás Romero,19.05718,-100.79538,centroide
+16093,16,093,Michoacán de Ocampo,Tlalpujahua,19.77989,-100.20658,centroide
+16094,16,094,Michoacán de Ocampo,Tlazazalca,20.00592,-102.06088,centroide
+16095,16,095,Michoacán de Ocampo,Tocumbo,19.6464,-102.5937,centroide
+16096,16,096,Michoacán de Ocampo,Tumbiscatío,18.55026,-102.51003,centroide
+16097,16,097,Michoacán de Ocampo,Turicato,18.93208,-101.42212,centroide
+16098,16,098,Michoacán de Ocampo,Tuxpan,19.56833,-100.48788,centroide
+16099,16,099,Michoacán de Ocampo,Tuzantla,19.2218,-100.61795,centroide
+16100,16,100,Michoacán de Ocampo,Tzintzuntzan,19.60995,-101.54953,centroide
+16101,16,101,Michoacán de Ocampo,Tzitzio,19.43162,-100.91401,centroide
+16102,16,102,Michoacán de Ocampo,Uruapan,19.44364,-102.10565,centroide
+16103,16,103,Michoacán de Ocampo,Venustiano Carranza,20.14306,-102.6662,centroide
+16104,16,104,Michoacán de Ocampo,Villamar,19.99376,-102.5864,centroide
+16105,16,105,Michoacán de Ocampo,Vista Hermosa,20.26622,-102.46983,centroide
+16106,16,106,Michoacán de Ocampo,Yurécuaro,20.29927,-102.21951,centroide
+16107,16,107,Michoacán de Ocampo,Zacapu,19.82414,-101.82787,centroide
+16108,16,108,Michoacán de Ocampo,Zamora,20.03298,-102.26407,centroide
+16109,16,109,Michoacán de Ocampo,Zináparo,20.18248,-102.01155,centroide
+16110,16,110,Michoacán de Ocampo,Zinapécuaro,19.87071,-100.76929,centroide
+16111,16,111,Michoacán de Ocampo,Ziracuaretiro,19.42853,-101.90904,centroide
+16112,16,112,Michoacán de Ocampo,Zitácuaro,19.43823,-100.33795,centroide
+16113,16,113,Michoacán de Ocampo,José Sixto Verduzco,20.25692,-101.56693,centroide
+17001,17,001,Morelos,Amacuzac,18.59,-99.38668,centroide
+17002,17,002,Morelos,Atlatlahucan,18.93505,-98.8945,centroide
+17003,17,003,Morelos,Axochiapan,18.52524,-98.75211,centroide
+17004,17,004,Morelos,Ayala,18.71622,-98.97897,centroide
+17005,17,005,Morelos,Coatlán del Río,18.73183,-99.44578,centroide
+17006,17,006,Morelos,Cuautla,18.82706,-98.9618,centroide
+17007,17,007,Morelos,Cuernavaca,18.93888,-99.26303,centroide
+17008,17,008,Morelos,Emiliano Zapata,18.81373,-99.1809,centroide
+17009,17,009,Morelos,Huitzilac,19.05759,-99.23663,centroide
+17010,17,010,Morelos,Jantetelco,18.68541,-98.76471,centroide
+17011,17,011,Morelos,Jiutepec,18.88516,-99.16645,centroide
+17012,17,012,Morelos,Jojutla,18.58455,-99.22253,centroide
+17013,17,013,Morelos,Jonacatepec de Leandro Valle,18.66376,-98.80941,centroide
+17014,17,014,Morelos,Mazatepec,18.68591,-99.36542,centroide
+17015,17,015,Morelos,Miacatlán,18.82531,-99.36948,centroide
+17016,17,016,Morelos,Ocuituco,18.88157,-98.78096,centroide
+17017,17,017,Morelos,Puente de Ixtla,18.55101,-99.29576,centroide
+17018,17,018,Morelos,Temixco,18.84253,-99.27224,centroide
+17019,17,019,Morelos,Tepalcingo,18.57478,-98.89425,centroide
+17020,17,020,Morelos,Tepoztlán,18.9813,-99.10519,centroide
+17021,17,021,Morelos,Tetecala,18.69274,-99.41239,centroide
+17022,17,022,Morelos,Tetela del Volcán,18.91265,-98.71198,centroide
+17023,17,023,Morelos,Tlalnepantla,19.03871,-98.99024,centroide
+17024,17,024,Morelos,Tlaltizapán de Zapata,18.70495,-99.10825,centroide
+17025,17,025,Morelos,Tlaquiltenango,18.49913,-99.07473,centroide
+17026,17,026,Morelos,Tlayacapan,18.95403,-98.97503,centroide
+17027,17,027,Morelos,Totolapan,19.00044,-98.91803,centroide
+17028,17,028,Morelos,Xochitepec,18.7619,-99.23527,centroide
+17029,17,029,Morelos,Yautepec,18.87224,-99.05235,centroide
+17030,17,030,Morelos,Yecapixtla,18.8527,-98.85681,centroide
+17031,17,031,Morelos,Zacatepec,18.65565,-99.20271,centroide
+17032,17,032,Morelos,Zacualpan de Amilpas,18.80688,-98.7538,centroide
+17033,17,033,Morelos,Temoac,18.75924,-98.79049,centroide
+17034,17,034,Morelos,Coatetelco,18.73494,-99.31183,centroide
+17035,17,035,Morelos,Xoxocotla,18.68335,-99.24685,centroide
+17036,17,036,Morelos,Hueyapan,18.87609,-98.6926,centroide
+15001,15,001,México,Acambay de Ruíz Castañeda,19.97294,-99.87153,centroide
+15002,15,002,México,Acolman,19.63377,-98.91986,centroide
+15003,15,003,México,Aculco,20.11568,-99.83335,centroide
+15004,15,004,México,Almoloya de Alquisiras,18.83296,-99.8668,centroide
+15005,15,005,México,Almoloya de Juárez,19.40541,-99.82941,centroide
+15006,15,006,México,Almoloya del Río,19.15878,-99.49187,centroide
+15007,15,007,México,Amanalco,19.25093,-99.98839,centroide
+15008,15,008,México,Amatepec,18.70299,-100.2668,centroide
+15009,15,009,México,Amecameca,19.12489,-98.71656,centroide
+15010,15,010,México,Apaxco,19.98451,-99.1479,centroide
+15011,15,011,México,Atenco,19.54543,-98.96213,centroide
+15012,15,012,México,Atizapán,19.17555,-99.49998,centroide
+15013,15,013,México,Atizapán de Zaragoza,19.56481,-99.27404,centroide
+15014,15,014,México,Atlacomulco,19.80985,-99.84582,centroide
+15015,15,015,México,Atlautla,19.03111,-98.71706,centroide
+15016,15,016,México,Axapusco,19.76622,-98.79816,punto_interior
+15017,15,017,México,Ayapango,19.12429,-98.81636,centroide
+15018,15,018,México,Calimaya,19.16553,-99.64326,centroide
+15019,15,019,México,Capulhuac,19.20983,-99.46055,centroide
+15020,15,020,México,Coacalco de Berriozábal,19.62629,-99.1024,centroide
+15021,15,021,México,Coatepec Harinas,18.94554,-99.79937,centroide
+15022,15,022,México,Cocotitlán,19.22603,-98.85889,centroide
+15023,15,023,México,Coyotepec,19.78998,-99.22221,centroide
+15024,15,024,México,Cuautitlán,19.70821,-99.15945,centroide
+15025,15,025,México,Chalco,19.2536,-98.83169,centroide
+15026,15,026,México,Chapa de Mota,19.82576,-99.55094,centroide
+15027,15,027,México,Chapultepec,19.20649,-99.55011,centroide
+15028,15,028,México,Chiautla,19.57303,-98.88387,centroide
+15029,15,029,México,Chicoloapan,19.40629,-98.87757,centroide
+15030,15,030,México,Chiconcuac,19.55628,-98.8967,centroide
+15031,15,031,México,Chimalhuacán,19.41608,-98.94724,centroide
+15032,15,032,México,Donato Guerra,19.31883,-100.1226,punto_interior
+15033,15,033,México,Ecatepec de Morelos,19.57278,-99.04321,centroide
+15034,15,034,México,Ecatzingo,18.96802,-98.73665,centroide
+15035,15,035,México,Huehuetoca,19.82263,-99.25503,centroide
+15036,15,036,México,Hueypoxtla,19.95241,-99.02801,centroide
+15037,15,037,México,Huixquilucan,19.38313,-99.33936,centroide
+15038,15,038,México,Isidro Fabela,19.55424,-99.44038,centroide
+15039,15,039,México,Ixtapaluca,19.3428,-98.77906,centroide
+15040,15,040,México,Ixtapan de la Sal,18.8507,-99.69084,centroide
+15041,15,041,México,Ixtapan del Oro,19.25743,-100.27785,centroide
+15042,15,042,México,Ixtlahuaca,19.5896,-99.80703,centroide
+15043,15,043,México,Xalatlaco,19.16525,-99.35927,centroide
+15044,15,044,México,Jaltenco,19.75413,-99.09293,punto_interior
+15045,15,045,México,Jilotepec,20.0191,-99.59657,centroide
+15046,15,046,México,Jilotzingo,19.50605,-99.39044,centroide
+15047,15,047,México,Jiquipilco,19.58608,-99.64162,centroide
+15048,15,048,México,Jocotitlán,19.71719,-99.82361,centroide
+15049,15,049,México,Joquicingo,19.06757,-99.51448,centroide
+15050,15,050,México,Juchitepec,19.09359,-98.90408,centroide
+15051,15,051,México,Lerma,19.34508,-99.47486,centroide
+15052,15,052,México,Malinalco,18.88192,-99.48564,centroide
+15069,15,069,México,Papalotla,19.55988,-98.85786,centroide
+15070,15,070,México,La Paz,19.36076,-98.94663,centroide
+15071,15,071,México,Polotitlán,20.22408,-99.83168,centroide
+15072,15,072,México,Rayón,19.13888,-99.56707,centroide
+15073,15,073,México,San Antonio la Isla,19.16888,-99.55128,centroide
+15074,15,074,México,San Felipe del Progreso,19.65322,-99.98252,centroide
+15075,15,075,México,San Martín de las Pirámides,19.71977,-98.83219,centroide
+15053,15,053,México,Melchor Ocampo,19.70965,-99.13355,centroide
+15054,15,054,México,Metepec,19.24739,-99.58826,centroide
+15091,15,091,México,Teoloyucan,19.76221,-99.16818,centroide
+15092,15,092,México,Teotihuacán,19.68632,-98.87067,centroide
+15093,15,093,México,Tepetlaoxtoc,19.56941,-98.7657,centroide
+15094,15,094,México,Tepetlixpa,19.00994,-98.84128,centroide
+15095,15,095,México,Tepotzotlán,19.72521,-99.30619,centroide
+15096,15,096,México,Tequixquiac,19.90465,-99.14959,centroide
+15097,15,097,México,Texcaltitlán,18.94001,-99.94074,centroide
+15055,15,055,México,Mexicaltzingo,19.21109,-99.58313,centroide
+15056,15,056,México,Morelos,19.74347,-99.64176,centroide
+15057,15,057,México,Naucalpan de Juárez,19.47126,-99.29262,centroide
+15058,15,058,México,Nezahualcóyotl,19.42258,-99.0227,centroide
+15059,15,059,México,Nextlalpan,19.72994,-99.07452,centroide
+15060,15,060,México,Nicolás Romero,19.62497,-99.39175,centroide
+15061,15,061,México,Nopaltepec,19.81231,-98.71709,centroide
+15062,15,062,México,Ocoyoacac,19.25952,-99.40628,centroide
+15063,15,063,México,Ocuilan,19.00923,-99.39642,centroide
+15064,15,064,México,El Oro,19.79515,-100.07915,centroide
+15065,15,065,México,Otumba,19.65602,-98.73839,centroide
+15066,15,066,México,Otzoloapan,19.10735,-100.32031,centroide
+15067,15,067,México,Otzolotepec,19.45024,-99.52994,centroide
+15068,15,068,México,Ozumba,19.01599,-98.79513,punto_interior
+15102,15,102,México,Timilpan,19.89635,-99.71804,centroide
+15103,15,103,México,Tlalmanalco,19.2089,-98.73197,centroide
+15104,15,104,México,Tlalnepantla de Baz,19.54275,-99.17015,centroide
+15105,15,105,México,Tlatlaya,18.54448,-100.25708,centroide
+15106,15,106,México,Toluca,19.29626,-99.667,centroide
+15107,15,107,México,Tonatico,18.7809,-99.63756,centroide
+15108,15,108,México,Tultepec,19.67931,-99.11965,centroide
+15109,15,109,México,Tultitlán,19.62621,-99.14529,centroide
+15110,15,110,México,Valle de Bravo,19.17779,-100.1219,centroide
+15111,15,111,México,Villa de Allende,19.38724,-100.13756,centroide
+15112,15,112,México,Villa del Carbón,19.72106,-99.47839,centroide
+15113,15,113,México,Villa Guerrero,18.97309,-99.68729,centroide
+15114,15,114,México,Villa Victoria,19.44275,-99.99213,centroide
+15115,15,115,México,Xonacatlán,19.43695,-99.4676,centroide
+15116,15,116,México,Zacazonapan,19.06082,-100.25612,centroide
+15117,15,117,México,Zacualpan,18.71582,-99.81281,centroide
+15118,15,118,México,Zinacantepec,19.21502,-99.79782,centroide
+15119,15,119,México,Zumpahuacán,18.80012,-99.55409,centroide
+15120,15,120,México,Zumpango,19.80911,-99.07182,centroide
+15121,15,121,México,Cuautitlán Izcalli,19.65454,-99.22523,centroide
+15076,15,076,México,San Mateo Atenco,19.26895,-99.54225,centroide
+15077,15,077,México,San Simón de Guerrero,18.98005,-100.03687,centroide
+15078,15,078,México,Santo Tomás,19.17834,-100.29823,centroide
+15079,15,079,México,Soyaniquilpan de Juárez,20.05181,-99.51387,centroide
+15080,15,080,México,Sultepec,18.73462,-99.9892,centroide
+15081,15,081,México,Tecámac,19.70584,-98.98651,centroide
+15082,15,082,México,Tejupilco,18.8738,-100.21309,centroide
+15122,15,122,México,Valle de Chalco Solidaridad,19.27641,-98.94832,centroide
+15123,15,123,México,Luvianos,18.94082,-100.40648,centroide
+15124,15,124,México,San José del Rincón,19.61713,-100.14561,centroide
+15083,15,083,México,Temamatla,19.18893,-98.88378,centroide
+15084,15,084,México,Temascalapa,19.81912,-98.88107,centroide
+15085,15,085,México,Temascalcingo,19.92126,-100.037,centroide
+15086,15,086,México,Temascaltepec,19.08136,-99.99658,centroide
+15087,15,087,México,Temoaya,19.48573,-99.60232,centroide
+15088,15,088,México,Tenancingo,18.96702,-99.56922,centroide
+15089,15,089,México,Tenango del Aire,19.15164,-98.87015,centroide
+15090,15,090,México,Tenango del Valle,19.08135,-99.63029,centroide
+15098,15,098,México,Texcalyacac,19.12964,-99.50643,centroide
+15099,15,099,México,Texcoco,19.47168,-98.82769,centroide
+15100,15,100,México,Tezoyuca,19.59692,-98.93141,centroide
+15101,15,101,México,Tianguistenco,19.16224,-99.4617,punto_interior
+15125,15,125,México,Tonanitla,19.68182,-99.05836,centroide
+18001,18,001,Nayarit,Acaponeta,22.46484,-105.25896,centroide
+18002,18,002,Nayarit,Ahuacatlán,21.04111,-104.57634,centroide
+18003,18,003,Nayarit,Amatlán de Cañas,20.84847,-104.40145,centroide
+18004,18,004,Nayarit,Compostela,21.13137,-105.05675,centroide
+18005,18,005,Nayarit,Huajicori,22.78854,-105.24422,centroide
+18006,18,006,Nayarit,Ixtlán del Río,21.03343,-104.30696,centroide
+18007,18,007,Nayarit,Jala,21.18407,-104.39932,centroide
+18008,18,008,Nayarit,Xalisco,21.39374,-104.95401,centroide
+18009,18,009,Nayarit,Del Nayar,22.12907,-104.65711,centroide
+18010,18,010,Nayarit,Rosamorada,22.11771,-105.21454,centroide
+18011,18,011,Nayarit,Ruíz,22.01636,-104.87679,punto_interior
+18012,18,012,Nayarit,San Blas,21.53814,-105.18388,punto_interior
+18013,18,013,Nayarit,San Pedro Lagunillas,21.16107,-104.7488,centroide
+18014,18,014,Nayarit,Santa María del Oro,21.35649,-104.59033,centroide
+18015,18,015,Nayarit,Santiago Ixcuintla,21.85403,-105.32218,centroide
+18016,18,016,Nayarit,Tecuala,22.33702,-105.51945,centroide
+18017,18,017,Nayarit,Tepic,21.62532,-104.84061,centroide
+18018,18,018,Nayarit,Tuxpan,21.96156,-105.37442,centroide
+18019,18,019,Nayarit,La Yesca,21.54282,-104.15089,centroide
+18020,18,020,Nayarit,Bahía de Banderas,20.84635,-105.2711,centroide
+19001,19,001,Nuevo León,Abasolo,25.94054,-100.40594,centroide
+19002,19,002,Nuevo León,Agualeguas,26.29871,-99.70308,centroide
+19003,19,003,Nuevo León,Los Aldamas,26.09151,-99.27348,centroide
+19004,19,004,Nuevo León,Allende,25.30143,-100.02952,centroide
+19005,19,005,Nuevo León,Anáhuac,27.34215,-100.02535,centroide
+19006,19,006,Nuevo León,Apodaca,25.79254,-100.18738,centroide
+19020,19,020,Nuevo León,General Bravo,25.80331,-98.84842,centroide
+19021,19,021,Nuevo León,General Escobedo,25.82187,-100.35558,centroide
+19022,19,022,Nuevo León,General Terán,25.27587,-99.41302,centroide
+19023,19,023,Nuevo León,General Treviño,26.21265,-99.44597,centroide
+19024,19,024,Nuevo León,General Zaragoza,23.90103,-99.74017,centroide
+19025,19,025,Nuevo León,General Zuazua,25.91139,-100.13482,centroide
+19026,19,026,Nuevo León,Guadalupe,25.67286,-100.20559,centroide
+19027,19,027,Nuevo León,Los Herreras,25.91608,-99.41424,centroide
+19028,19,028,Nuevo León,Higueras,26.03317,-99.99751,centroide
+19007,19,007,Nuevo León,Aramberri,24.22512,-99.88651,centroide
+19008,19,008,Nuevo León,Bustamante,26.57171,-100.56179,centroide
+19009,19,009,Nuevo León,Cadereyta Jiménez,25.52459,-99.91419,centroide
+19010,19,010,Nuevo León,El Carmen,25.90077,-100.35688,centroide
+19011,19,011,Nuevo León,Cerralvo,26.07232,-99.70537,centroide
+19012,19,012,Nuevo León,Ciénega de Flores,25.97746,-100.18544,centroide
+19013,19,013,Nuevo León,China,25.48016,-98.97241,centroide
+19014,19,014,Nuevo León,Doctor Arroyo,23.86011,-100.30627,centroide
+19015,19,015,Nuevo León,Doctor Coss,25.96409,-99.03087,centroide
+19016,19,016,Nuevo León,Doctor González,25.84925,-99.80498,centroide
+19017,19,017,Nuevo León,Galeana,24.76051,-100.39229,centroide
+19018,19,018,Nuevo León,García,25.80901,-100.65978,centroide
+19019,19,019,Nuevo León,San Pedro Garza García,25.6446,-100.37476,centroide
+19029,19,029,Nuevo León,Hualahuises,24.88379,-99.6781,centroide
+19030,19,030,Nuevo León,Iturbide,24.63842,-99.84872,centroide
+19031,19,031,Nuevo León,Juárez,25.61409,-100.12148,centroide
+19032,19,032,Nuevo León,Lampazos de Naranjo,27.05084,-100.41822,centroide
+19033,19,033,Nuevo León,Linares,24.85177,-99.52922,centroide
+19034,19,034,Nuevo León,Marín,25.88614,-100.02332,punto_interior
+19035,19,035,Nuevo León,Melchor Ocampo,26.04893,-99.49352,centroide
+19036,19,036,Nuevo León,Mier y Noriega,23.41792,-100.16041,centroide
+19037,19,037,Nuevo León,Mina,26.28558,-100.78628,centroide
+19038,19,038,Nuevo León,Montemorelos,25.12631,-99.80838,centroide
+19039,19,039,Nuevo León,Monterrey,25.64464,-100.31095,centroide
+19040,19,040,Nuevo León,Parás,26.58304,-99.60155,centroide
+19041,19,041,Nuevo León,Pesquería,25.73677,-99.97713,centroide
+19042,19,042,Nuevo León,Los Ramones,25.65331,-99.58767,centroide
+19043,19,043,Nuevo León,Rayones,25.06582,-100.12773,centroide
+19044,19,044,Nuevo León,Sabinas Hidalgo,26.5751,-100.14929,centroide
+19045,19,045,Nuevo León,Salinas Victoria,26.16105,-100.27039,centroide
+19046,19,046,Nuevo León,San Nicolás de los Garza,25.73608,-100.27069,centroide
+19047,19,047,Nuevo León,Hidalgo,25.9994,-100.45319,centroide
+19048,19,048,Nuevo León,Santa Catarina,25.57461,-100.48386,centroide
+19049,19,049,Nuevo León,Santiago,25.3849,-100.23732,centroide
+19050,19,050,Nuevo León,Vallecillo,26.64811,-99.88476,centroide
+19051,19,051,Nuevo León,Villaldama,26.4697,-100.34807,centroide
+20001,20,001,Oaxaca,Abejones,17.49015,-96.63384,centroide
+20002,20,002,Oaxaca,Acatlán de Pérez Figueroa,18.45215,-96.53957,centroide
+20380,20,380,Oaxaca,Santa Cruz Papalutla,16.95251,-96.58383,centroide
+20003,20,003,Oaxaca,Asunción Cacalotepec,17.03383,-95.92691,centroide
+20004,20,004,Oaxaca,Asunción Cuyotepeji,17.9295,-97.65271,centroide
+20005,20,005,Oaxaca,Asunción Ixtaltepec,16.66198,-94.95645,centroide
+20006,20,006,Oaxaca,Asunción Nochixtlán,17.44802,-97.16779,centroide
+20007,20,007,Oaxaca,Asunción Ocotlán,16.76289,-96.72576,centroide
+20008,20,008,Oaxaca,Asunción Tlacolulita,16.22612,-95.7662,centroide
+20009,20,009,Oaxaca,Ayotzintepec,17.71464,-96.1668,centroide
+20010,20,010,Oaxaca,El Barrio de la Soledad,16.78828,-95.04304,centroide
+20011,20,011,Oaxaca,Calihualá,17.54573,-98.25386,centroide
+20012,20,012,Oaxaca,Candelaria Loxicha,15.89777,-96.52777,centroide
+20014,20,014,Oaxaca,Ciudad Ixtepec,16.62339,-95.08933,centroide
+20015,20,015,Oaxaca,Coatecas Altas,16.51405,-96.63581,centroide
+20016,20,016,Oaxaca,Coicoyán de las Flores,17.21594,-98.18371,punto_interior
+20013,20,013,Oaxaca,Ciénega de Zimatlán,16.89378,-96.76637,centroide
+20021,20,021,Oaxaca,Cosolapa,18.57987,-96.66188,centroide
+20017,20,017,Oaxaca,La Compañía,16.5798,-96.85146,centroide
+20018,20,018,Oaxaca,Concepción Buenavista,17.9903,-97.4428,centroide
+20096,20,096,Oaxaca,San Andrés Sinaxtla,17.48541,-97.27335,punto_interior
+20019,20,019,Oaxaca,Concepción Pápalo,17.86769,-96.85392,centroide
+20020,20,020,Oaxaca,Constancia del Rosario,17.06146,-98.01049,centroide
+20022,20,022,Oaxaca,Cosoltepec,18.13804,-97.80167,centroide
+20023,20,023,Oaxaca,Cuilápam de Guerrero,17.00696,-96.80143,centroide
+20097,20,097,Oaxaca,San Andrés Solaga,17.27677,-96.2233,centroide
+20098,20,098,Oaxaca,San Andrés Teotilálpam,17.94476,-96.59952,centroide
+20024,20,024,Oaxaca,Cuyamecalco Villa de Zaragoza,17.96613,-96.85731,centroide
+20025,20,025,Oaxaca,Chahuites,16.2739,-94.20465,centroide
+20026,20,026,Oaxaca,Chalcatongo de Hidalgo,16.98683,-97.56233,centroide
+20027,20,027,Oaxaca,Chiquihuitlán de Benito Juárez,17.99247,-96.74874,centroide
+20028,20,028,Oaxaca,Heroica Ciudad de Ejutla de Crespo,16.59767,-96.66083,punto_interior
+20030,20,030,Oaxaca,El Espinal,16.46717,-95.03954,centroide
+20031,20,031,Oaxaca,Tamazulápam del Espíritu Santo,17.03726,-96.02216,centroide
+20099,20,099,Oaxaca,San Andrés Tepetlapa,17.65937,-98.38643,centroide
+20029,20,029,Oaxaca,Eloxochitlán de Flores Magón,18.19465,-96.86927,centroide
+20032,20,032,Oaxaca,Fresnillo de Trujano,17.92988,-98.12917,centroide
+20049,20,049,Oaxaca,Magdalena Ocotlán,16.70859,-96.71497,centroide
+20033,20,033,Oaxaca,Guadalupe Etla,17.17716,-96.80208,centroide
+20050,20,050,Oaxaca,Magdalena Peñasco,17.24046,-97.55388,centroide
+20034,20,034,Oaxaca,Guadalupe de Ramírez,17.75445,-98.1643,centroide
+20035,20,035,Oaxaca,Guelatao de Juárez,17.31468,-96.49911,centroide
+20036,20,036,Oaxaca,Guevea de Humboldt,16.83877,-95.38939,centroide
+20051,20,051,Oaxaca,Magdalena Teitipac,16.89017,-96.55749,centroide
+20052,20,052,Oaxaca,Magdalena Tequisistlán,16.34777,-95.65531,centroide
+20037,20,037,Oaxaca,Mesones Hidalgo,16.92233,-98.00992,centroide
+20106,20,106,Oaxaca,San Antonio Acutla,17.74289,-97.4956,centroide
+20038,20,038,Oaxaca,Villa Hidalgo,17.18117,-96.16018,centroide
+20039,20,039,Oaxaca,Heroica Ciudad de Huajuapan de León,17.8473,-97.87754,punto_interior
+20040,20,040,Oaxaca,Huautepec,18.07266,-96.78393,centroide
+20041,20,041,Oaxaca,Huautla de Jiménez,18.14458,-96.79998,centroide
+20042,20,042,Oaxaca,Ixtlán de Juárez,17.49464,-96.33935,centroide
+20043,20,043,Oaxaca,Juchitán de Zaragoza,16.3816,-94.93109,centroide
+20044,20,044,Oaxaca,Loma Bonita,18.00083,-95.89104,centroide
+20045,20,045,Oaxaca,Magdalena Apasco,17.24715,-96.81524,centroide
+20046,20,046,Oaxaca,Magdalena Jaltepec,17.26116,-97.24206,centroide
+20047,20,047,Oaxaca,Santa Magdalena Jicotlán,17.80661,-97.48179,centroide
+20053,20,053,Oaxaca,Magdalena Tlacotepec,16.51084,-95.25267,centroide
+20054,20,054,Oaxaca,Magdalena Zahuatlán,17.39044,-97.22491,centroide
+20055,20,055,Oaxaca,Mariscala de Juárez,17.82753,-98.12365,centroide
+20508,20,508,Oaxaca,Santo Domingo Chihuitán,16.62998,-95.17369,centroide
+20048,20,048,Oaxaca,Magdalena Mixtepec,16.89634,-96.90875,centroide
+20509,20,509,Oaxaca,Santo Domingo de Morelos,15.83355,-96.63441,centroide
+20056,20,056,Oaxaca,Mártires de Tacubaya,16.54212,-98.2368,centroide
+20057,20,057,Oaxaca,Matías Romero Avendaño,17.1556,-94.99097,centroide
+20058,20,058,Oaxaca,Mazatlán Villa de Flores,18.02936,-96.91095,centroide
+20059,20,059,Oaxaca,Miahuatlán de Porfirio Díaz,16.36109,-96.58505,punto_interior
+20062,20,062,Oaxaca,Natividad,17.30173,-96.42625,centroide
+20060,20,060,Oaxaca,Mixistlán de la Reforma,17.16539,-96.10405,centroide
+20061,20,061,Oaxaca,Monjas,16.37316,-96.63098,centroide
+20070,20,070,Oaxaca,Pinotepa de Don Luis,16.40368,-97.96607,centroide
+20063,20,063,Oaxaca,Nazareno Etla,17.18118,-96.82935,centroide
+20064,20,064,Oaxaca,Nejapa de Madero,16.56317,-95.99305,punto_interior
+20069,20,069,Oaxaca,La Pe,16.6235,-96.79389,centroide
+20071,20,071,Oaxaca,Pluma Hidalgo,15.91937,-96.42789,centroide
+20065,20,065,Oaxaca,Ixpantepec Nieves,17.50416,-98.01436,centroide
+20066,20,066,Oaxaca,Santiago Niltepec,16.51982,-94.58807,centroide
+20067,20,067,Oaxaca,Oaxaca de Juárez,17.10211,-96.72412,centroide
+20068,20,068,Oaxaca,Ocotlán de Morelos,16.76179,-96.7034,centroide
+20072,20,072,Oaxaca,San José del Progreso,16.67208,-96.66507,centroide
+20073,20,073,Oaxaca,Putla Villa de Guerrero,16.99831,-97.89361,centroide
+20074,20,074,Oaxaca,Santa Catarina Quioquitani,16.30918,-96.27026,centroide
+20075,20,075,Oaxaca,Reforma de Pineda,16.39253,-94.44581,centroide
+20076,20,076,Oaxaca,La Reforma,16.64765,-97.86337,centroide
+20521,20,521,Oaxaca,Santo Domingo Tonaltepec,17.60727,-97.35339,centroide
+20077,20,077,Oaxaca,Reyes Etla,17.20994,-96.81907,centroide
+20078,20,078,Oaxaca,Rojas de Cuauhtémoc,17.00241,-96.63615,centroide
+20081,20,081,Oaxaca,San Agustín Atenango,17.58917,-97.99341,centroide
+20079,20,079,Oaxaca,Salina Cruz,16.19338,-95.21955,centroide
+20561,20,561,Oaxaca,Yaxe,16.70865,-96.448,centroide
+20080,20,080,Oaxaca,San Agustín Amatengo,16.51379,-96.8138,centroide
+20084,20,084,Oaxaca,San Agustín Etla,17.20126,-96.71826,centroide
+20085,20,085,Oaxaca,San Agustín Loxicha,15.97618,-96.62082,centroide
+20082,20,082,Oaxaca,San Agustín Chayuco,16.44971,-97.80468,centroide
+20086,20,086,Oaxaca,San Agustín Tlacotepec,17.19827,-97.51574,centroide
+20562,20,562,Oaxaca,Magdalena Yodocono de Porfirio Díaz,17.37853,-97.39501,centroide
+20083,20,083,Oaxaca,San Agustín de las Juntas,16.99197,-96.68559,centroide
+20568,20,568,Oaxaca,Zapotitlán Palmas,17.88251,-97.83489,centroide
+20087,20,087,Oaxaca,San Agustín Yatareni,17.0807,-96.67946,centroide
+20088,20,088,Oaxaca,San Andrés Cabecera Nueva,16.84744,-97.79208,centroide
+20089,20,089,Oaxaca,San Andrés Dinicuiti,17.69853,-97.68874,centroide
+20090,20,090,Oaxaca,San Andrés Huaxpaltepec,16.34478,-97.91751,centroide
+20091,20,091,Oaxaca,San Andrés Huayápam,17.12746,-96.66729,centroide
+20092,20,092,Oaxaca,San Andrés Ixtlahuaca,17.05878,-96.86492,centroide
+20093,20,093,Oaxaca,San Andrés Lagunas,17.58947,-97.52934,centroide
+20094,20,094,Oaxaca,San Andrés Nuxiño,17.23396,-97.06316,centroide
+20095,20,095,Oaxaca,San Andrés Paxtlán,16.21169,-96.52495,centroide
+20100,20,100,Oaxaca,San Andrés Yaá,17.29031,-96.13239,centroide
+20101,20,101,Oaxaca,San Andrés Zabache,16.60105,-96.86063,centroide
+20112,20,112,Oaxaca,San Baltazar Chichicápam,16.76633,-96.50737,centroide
+20113,20,113,Oaxaca,San Baltazar Loxicha,16.03601,-96.79618,centroide
+20102,20,102,Oaxaca,San Andrés Zautla,17.1842,-96.90298,centroide
+20131,20,131,Oaxaca,San Dionisio Ocotepec,16.78092,-96.30206,centroide
+20103,20,103,Oaxaca,San Antonino Castillo Velasco,16.81394,-96.69254,centroide
+20104,20,104,Oaxaca,San Antonino el Alto,16.83406,-97.04504,centroide
+20105,20,105,Oaxaca,San Antonino Monte Verde,17.51848,-97.74397,centroide
+20107,20,107,Oaxaca,San Antonio de la Cal,17.02411,-96.69182,centroide
+20108,20,108,Oaxaca,San Antonio Huitepec,16.92059,-97.14296,centroide
+20109,20,109,Oaxaca,San Antonio Nanahuatípam,18.14615,-97.16451,centroide
+20110,20,110,Oaxaca,San Antonio Sinicahua,17.15316,-97.57366,centroide
+20111,20,111,Oaxaca,San Antonio Tepetlapa,16.5407,-98.04783,centroide
+20114,20,114,Oaxaca,San Baltazar Yatzachi el Bajo,17.22041,-96.21061,centroide
+20115,20,115,Oaxaca,San Bartolo Coyotepec,16.94114,-96.69562,centroide
+20116,20,116,Oaxaca,San Bartolomé Ayautla,18.05008,-96.67552,centroide
+20117,20,117,Oaxaca,San Bartolomé Loxicha,15.94385,-96.75482,centroide
+20118,20,118,Oaxaca,San Bartolomé Quialana,16.89673,-96.50006,centroide
+20119,20,119,Oaxaca,San Bartolomé Yucuañe,17.22398,-97.45258,centroide
+20120,20,120,Oaxaca,San Bartolomé Zoogocho,17.24528,-96.24324,centroide
+20121,20,121,Oaxaca,San Bartolo Soyaltepec,17.58442,-97.31416,centroide
+20122,20,122,Oaxaca,San Bartolo Yautepec,16.4255,-95.92803,centroide
+20123,20,123,Oaxaca,San Bernardo Mixtepec,16.84442,-96.91718,centroide
+20124,20,124,Oaxaca,San Blas Atempa,16.35789,-95.14618,centroide
+20125,20,125,Oaxaca,San Carlos Yautepec,16.4223,-96.09065,punto_interior
+20199,20,199,Oaxaca,San Juan Ihualtepec,17.76435,-98.29025,centroide
+20126,20,126,Oaxaca,San Cristóbal Amatlán,16.30732,-96.38301,centroide
+20127,20,127,Oaxaca,San Cristóbal Amoltepec,17.28238,-97.58108,centroide
+20204,20,204,Oaxaca,San Juan Lajarcia,16.51142,-95.91791,centroide
+20205,20,205,Oaxaca,San Juan Lalana,17.4933,-95.79131,centroide
+20128,20,128,Oaxaca,San Cristóbal Lachirioag,17.35144,-96.17495,centroide
+20129,20,129,Oaxaca,San Cristóbal Suchixtlahuaca,17.72542,-97.38362,centroide
+20130,20,130,Oaxaca,San Dionisio del Mar,16.33757,-94.74048,centroide
+20132,20,132,Oaxaca,San Dionisio Ocotlán,16.74991,-96.66418,centroide
+20133,20,133,Oaxaca,San Esteban Atatlahuca,17.07693,-97.69198,centroide
+20134,20,134,Oaxaca,San Felipe Jalapa de Díaz,18.06965,-96.5351,centroide
+20135,20,135,Oaxaca,San Felipe Tejalápam,17.0929,-96.88523,centroide
+20136,20,136,Oaxaca,San Felipe Usila,17.82029,-96.5071,centroide
+20137,20,137,Oaxaca,San Francisco Cahuacuá,16.85808,-97.36768,centroide
+20138,20,138,Oaxaca,San Francisco Cajonos,17.18086,-96.26465,centroide
+20139,20,139,Oaxaca,San Francisco Chapulapa,17.91272,-96.71965,punto_interior
+20142,20,142,Oaxaca,San Francisco Huehuetlán,18.19524,-96.93618,centroide
+20143,20,143,Oaxaca,San Francisco Ixhuatán,16.3362,-94.47557,punto_interior
+20140,20,140,Oaxaca,San Francisco Chindúa,17.41701,-97.31436,centroide
+20141,20,141,Oaxaca,San Francisco del Mar,16.20736,-94.55264,punto_interior
+20144,20,144,Oaxaca,San Francisco Jaltepetongo,17.34649,-97.27508,centroide
+20145,20,145,Oaxaca,San Francisco Lachigoló,17.02635,-96.59582,centroide
+20152,20,152,Oaxaca,San Francisco Tlapancingo,17.47637,-98.26333,centroide
+20153,20,153,Oaxaca,San Gabriel Mixtepec,16.05062,-97.04526,centroide
+20154,20,154,Oaxaca,San Ildefonso Amatlán,16.28939,-96.45374,centroide
+20155,20,155,Oaxaca,San Ildefonso Sola,16.59193,-96.95604,centroide
+20156,20,156,Oaxaca,San Ildefonso Villa Alta,17.37385,-96.137,centroide
+20146,20,146,Oaxaca,San Francisco Logueche,16.37343,-96.38013,centroide
+20147,20,147,Oaxaca,San Francisco Nuxaño,17.36333,-97.33403,centroide
+20148,20,148,Oaxaca,San Francisco Ozolotepec,16.09336,-96.20195,centroide
+20149,20,149,Oaxaca,San Francisco Sola,16.51416,-96.90585,centroide
+20150,20,150,Oaxaca,San Francisco Telixtlahuaca,17.37211,-96.92812,centroide
+20151,20,151,Oaxaca,San Francisco Teopan,17.89041,-97.54353,centroide
+20157,20,157,Oaxaca,San Jacinto Amilpas,17.09537,-96.75743,centroide
+20160,20,160,Oaxaca,San Jerónimo Silacayoapilla,17.80673,-97.86887,centroide
+20161,20,161,Oaxaca,San Jerónimo Sosola,17.39055,-97.03578,centroide
+20158,20,158,Oaxaca,San Jacinto Tlacotepec,16.50327,-97.36596,centroide
+20159,20,159,Oaxaca,San Jerónimo Coatlán,16.20445,-96.96964,centroide
+20162,20,162,Oaxaca,San Jerónimo Taviche,16.70405,-96.57139,centroide
+20163,20,163,Oaxaca,San Jerónimo Tecóatl,18.1538,-96.92903,centroide
+20164,20,164,Oaxaca,San Jorge Nuchita,17.68914,-98.09158,centroide
+20172,20,172,Oaxaca,San Juan Achiutla,17.35001,-97.50055,centroide
+20165,20,165,Oaxaca,San José Ayuquila,17.95442,-97.97218,centroide
+20166,20,166,Oaxaca,San José Chiltepec,17.91468,-96.12365,centroide
+20167,20,167,Oaxaca,San José del Peñasco,16.28058,-96.49329,centroide
+20168,20,168,Oaxaca,San José Estancia Grande,16.37784,-98.25632,centroide
+20169,20,169,Oaxaca,San José Independencia,18.25763,-96.64249,centroide
+20170,20,170,Oaxaca,San José Lachiguiri,16.40157,-96.33497,centroide
+20171,20,171,Oaxaca,San José Tenango,18.16085,-96.66804,centroide
+20173,20,173,Oaxaca,San Juan Atepec,17.46411,-96.48837,centroide
+20174,20,174,Oaxaca,Ánimas Trujano,16.98732,-96.7162,centroide
+20175,20,175,Oaxaca,San Juan Bautista Atatlahuca,17.5889,-96.76857,centroide
+20187,20,187,Oaxaca,San Juan Coatzóspam,18.05834,-96.72867,centroide
+20176,20,176,Oaxaca,San Juan Bautista Coixtlahuaca,17.72061,-97.26241,centroide
+20177,20,177,Oaxaca,San Juan Bautista Cuicatlán,17.7255,-96.92219,punto_interior
+20188,20,188,Oaxaca,San Juan Colorado,16.49515,-97.91067,centroide
+20178,20,178,Oaxaca,San Juan Bautista Guelache,17.23799,-96.75915,centroide
+20179,20,179,Oaxaca,San Juan Bautista Jayacatlán,17.43918,-96.80748,centroide
+20180,20,180,Oaxaca,San Juan Bautista Lo de Soto,16.51487,-98.34379,centroide
+20191,20,191,Oaxaca,San Juan Chicomezúchil,17.27922,-96.50734,centroide
+20181,20,181,Oaxaca,San Juan Bautista Suchitepec,18.00001,-97.64328,centroide
+20196,20,196,Oaxaca,San Juan Evangelista Analco,17.40091,-96.53932,centroide
+20182,20,182,Oaxaca,San Juan Bautista Tlacoatzintepec,17.87301,-96.59242,centroide
+20197,20,197,Oaxaca,San Juan Guelavía,16.95391,-96.54153,centroide
+20198,20,198,Oaxaca,San Juan Guichicovi,17.05407,-95.11217,centroide
+20183,20,183,Oaxaca,San Juan Bautista Tlachichilco,17.58557,-98.35128,punto_interior
+20184,20,184,Oaxaca,San Juan Bautista Tuxtepec,18.02856,-96.09254,centroide
+20185,20,185,Oaxaca,San Juan Cacahuatepec,16.64172,-98.16342,centroide
+20186,20,186,Oaxaca,San Juan Cieneguilla,17.87496,-98.31036,punto_interior
+20189,20,189,Oaxaca,San Juan Comaltepec,17.32899,-95.95656,centroide
+20190,20,190,Oaxaca,San Juan Cotzocón,17.31835,-95.49678,centroide
+20192,20,192,Oaxaca,San Juan Chilateca,16.82826,-96.67165,centroide
+20193,20,193,Oaxaca,San Juan del Estado,17.32944,-96.77925,centroide
+20480,20,480,Oaxaca,Santiago Nundiche,17.33507,-97.7013,centroide
+20194,20,194,Oaxaca,San Juan del Río,16.89178,-96.16135,centroide
+20195,20,195,Oaxaca,San Juan Diuxi,17.27778,-97.38965,centroide
+20200,20,200,Oaxaca,San Juan Juquila Mixes,16.87466,-95.89104,centroide
+20481,20,481,Oaxaca,Santiago Nuyoó,17.00647,-97.75979,centroide
+20482,20,482,Oaxaca,Santiago Pinotepa Nacional,16.2924,-98.12139,centroide
+20201,20,201,Oaxaca,San Juan Juquila Vijanos,17.32401,-96.30173,centroide
+20202,20,202,Oaxaca,San Juan Lachao,16.20929,-97.11697,centroide
+20203,20,203,Oaxaca,San Juan Lachigalla,16.56843,-96.54578,centroide
+20206,20,206,Oaxaca,San Juan de los Cués,18.04434,-97.03924,centroide
+20207,20,207,Oaxaca,San Juan Mazatlán,17.13203,-95.42077,centroide
+20210,20,210,Oaxaca,San Juan Ñumí,17.42614,-97.75489,centroide
+20211,20,211,Oaxaca,San Juan Ozolotepec,16.09775,-96.26861,punto_interior
+20212,20,212,Oaxaca,San Juan Petlapa,17.48993,-96.04773,centroide
+20213,20,213,Oaxaca,San Juan Quiahije,16.34209,-97.35483,centroide
+20214,20,214,Oaxaca,San Juan Quiotepec,17.66273,-96.62625,centroide
+20208,20,208,Oaxaca,San Juan Mixtepec,17.3377,-97.85588,centroide
+20209,20,209,Oaxaca,San Juan Mixtepec,16.24669,-96.31318,centroide
+20493,20,493,Oaxaca,Santiago Tillo,17.4677,-97.31488,centroide
+20215,20,215,Oaxaca,San Juan Sayultepec,17.4483,-97.29179,centroide
+20218,20,218,Oaxaca,San Juan Teita,17.07741,-97.43002,centroide
+20284,20,284,Oaxaca,San Miguel Tilquiápam,16.77563,-96.56436,centroide
+20216,20,216,Oaxaca,San Juan Tabaá,17.31861,-96.21851,centroide
+20217,20,217,Oaxaca,San Juan Tamazola,17.11641,-97.17102,centroide
+20219,20,219,Oaxaca,San Juan Teitipac,16.89454,-96.59774,centroide
+20220,20,220,Oaxaca,San Juan Tepeuxila,17.73966,-96.76249,centroide
+20221,20,221,Oaxaca,San Juan Teposcolula,17.58726,-97.41576,centroide
+20222,20,222,Oaxaca,San Juan Yaeé,17.44199,-96.27995,centroide
+20223,20,223,Oaxaca,San Juan Yatzona,17.41051,-96.18215,centroide
+20233,20,233,Oaxaca,San Lucas Quiaviní,16.8793,-96.4535,centroide
+20224,20,224,Oaxaca,San Juan Yucuita,17.52343,-97.26898,centroide
+20238,20,238,Oaxaca,San Martín de los Cansecos,16.65605,-96.72607,centroide
+20497,20,497,Oaxaca,Santiago Yaitepec,16.20856,-97.23789,centroide
+20498,20,498,Oaxaca,Santiago Yaveo,17.49927,-95.49063,centroide
+20225,20,225,Oaxaca,San Lorenzo,16.41123,-97.87786,centroide
+20248,20,248,Oaxaca,San Mateo del Mar,16.2093,-95.04561,centroide
+20226,20,226,Oaxaca,San Lorenzo Albarradas,16.89102,-96.23848,centroide
+20227,20,227,Oaxaca,San Lorenzo Cacaotepec,17.12904,-96.80356,centroide
+20228,20,228,Oaxaca,San Lorenzo Cuaunecuiltitla,18.21635,-96.91728,centroide
+20229,20,229,Oaxaca,San Lorenzo Texmelúcan,16.52687,-97.18647,centroide
+20230,20,230,Oaxaca,San Lorenzo Victoria,17.6319,-98.12383,centroide
+20231,20,231,Oaxaca,San Lucas Camotlán,16.93781,-95.68977,centroide
+20232,20,232,Oaxaca,San Lucas Ojitlán,18.03424,-96.36252,centroide
+20234,20,234,Oaxaca,San Lucas Zoquiápam,18.11234,-96.91589,centroide
+20235,20,235,Oaxaca,San Luis Amatlán,16.45327,-96.47893,centroide
+20236,20,236,Oaxaca,San Marcial Ozolotepec,16.04058,-96.40399,centroide
+20237,20,237,Oaxaca,San Marcos Arteaga,17.73751,-97.9038,centroide
+20239,20,239,Oaxaca,San Martín Huamelúlpam,17.3963,-97.60896,centroide
+20249,20,249,Oaxaca,San Mateo Yoloxochitlán,18.14118,-96.86895,centroide
+20240,20,240,Oaxaca,San Martín Itunyoso,17.21736,-97.85578,centroide
+20241,20,241,Oaxaca,San Martín Lachilá,16.61638,-96.85418,centroide
+20242,20,242,Oaxaca,San Martín Peras,17.36169,-98.24503,centroide
+20243,20,243,Oaxaca,San Martín Tilcajete,16.87575,-96.69192,centroide
+20244,20,244,Oaxaca,San Martín Toxpalan,18.1074,-97.0309,centroide
+20260,20,260,Oaxaca,San Miguel Aloápam,17.4339,-96.70427,centroide
+20261,20,261,Oaxaca,San Miguel Amatitlán,17.88672,-98.01944,centroide
+20262,20,262,Oaxaca,San Miguel Amatlán,17.20015,-96.45641,centroide
+20245,20,245,Oaxaca,San Martín Zacatepec,17.81655,-98.07095,centroide
+20246,20,246,Oaxaca,San Mateo Cajonos,17.15297,-96.19697,centroide
+20263,20,263,Oaxaca,San Miguel Coatlán,16.16663,-96.68014,centroide
+20247,20,247,Oaxaca,Capulálpam de Méndez,17.31805,-96.42088,centroide
+20264,20,264,Oaxaca,San Miguel Chicahua,17.62681,-97.19822,centroide
+20250,20,250,Oaxaca,San Mateo Etlatongo,17.42259,-97.26291,centroide
+20251,20,251,Oaxaca,San Mateo Nejápam,17.64689,-98.42139,centroide
+20265,20,265,Oaxaca,San Miguel Chimalapa,16.65253,-94.40986,centroide
+20266,20,266,Oaxaca,San Miguel del Puerto,15.94518,-96.09623,centroide
+20267,20,267,Oaxaca,San Miguel del Río,17.32747,-96.57439,centroide
+20252,20,252,Oaxaca,San Mateo Peñasco,17.14499,-97.49478,centroide
+20253,20,253,Oaxaca,San Mateo Piñas,15.97173,-96.33879,centroide
+20254,20,254,Oaxaca,San Mateo Río Hondo,16.12131,-96.52523,centroide
+20255,20,255,Oaxaca,San Mateo Sindihui,17.00395,-97.37111,centroide
+20256,20,256,Oaxaca,San Mateo Tlapiltepec,17.80505,-97.42951,centroide
+20276,20,276,Oaxaca,San Miguel Santa Flor,17.91987,-96.79768,centroide
+20277,20,277,Oaxaca,Villa Sola de Vega,16.51321,-97.05818,centroide
+20257,20,257,Oaxaca,San Melchor Betaza,17.24589,-96.15076,centroide
+20278,20,278,Oaxaca,San Miguel Soyaltepec,18.25252,-96.43907,centroide
+20279,20,279,Oaxaca,San Miguel Suchixtepec,16.08017,-96.45843,centroide
+20258,20,258,Oaxaca,San Miguel Achiutla,17.30661,-97.47352,centroide
+20259,20,259,Oaxaca,San Miguel Ahuehuetitlán,17.68289,-98.33213,centroide
+20268,20,268,Oaxaca,San Miguel Ejutla,16.59619,-96.73661,centroide
+20281,20,281,Oaxaca,San Miguel Tecomatlán,17.37886,-97.29105,centroide
+20269,20,269,Oaxaca,San Miguel el Grande,17.07855,-97.61587,centroide
+20270,20,270,Oaxaca,San Miguel Huautla,17.75444,-97.14618,centroide
+20271,20,271,Oaxaca,San Miguel Mixtepec,16.75755,-96.94786,centroide
+20272,20,272,Oaxaca,San Miguel Panixtlahuaca,16.23866,-97.40049,centroide
+20273,20,273,Oaxaca,San Miguel Peras,16.92857,-97.01208,centroide
+20274,20,274,Oaxaca,San Miguel Piedras,16.98106,-97.21636,centroide
+20275,20,275,Oaxaca,San Miguel Quetzaltepec,16.97567,-95.78022,centroide
+20280,20,280,Oaxaca,Villa Talea de Castro,17.36739,-96.23184,centroide
+20282,20,282,Oaxaca,San Miguel Tenango,16.23193,-95.54782,centroide
+20283,20,283,Oaxaca,San Miguel Tequixtepec,17.82419,-97.31488,centroide
+20285,20,285,Oaxaca,San Miguel Tlacamama,16.44046,-98.10827,centroide
+20502,20,502,Oaxaca,Santiago Zacatepec,17.19425,-95.88493,centroide
+20286,20,286,Oaxaca,San Miguel Tlacotepec,17.44226,-98.0107,centroide
+20287,20,287,Oaxaca,San Miguel Tulancingo,17.75369,-97.44601,centroide
+20288,20,288,Oaxaca,San Miguel Yotao,17.34811,-96.35341,centroide
+20503,20,503,Oaxaca,Santiago Zoochila,17.21686,-96.25157,centroide
+20289,20,289,Oaxaca,San Nicolás,16.43096,-96.74466,centroide
+20290,20,290,Oaxaca,San Nicolás Hidalgo,17.77433,-98.12216,punto_interior
+20291,20,291,Oaxaca,San Pablo Coatlán,16.17026,-96.79001,centroide
+20292,20,292,Oaxaca,San Pablo Cuatro Venados,16.98205,-96.89023,centroide
+20293,20,293,Oaxaca,San Pablo Etla,17.16366,-96.73375,centroide
+20294,20,294,Oaxaca,San Pablo Huitzo,17.30975,-96.8736,centroide
+20295,20,295,Oaxaca,San Pablo Huixtepec,16.81801,-96.8066,centroide
+20299,20,299,Oaxaca,San Pablo Yaganiza,17.12509,-96.21716,centroide
+20296,20,296,Oaxaca,San Pablo Macuiltianguis,17.52171,-96.52162,centroide
+20297,20,297,Oaxaca,San Pablo Tijaltepec,17.00754,-97.47129,centroide
+20298,20,298,Oaxaca,San Pablo Villa de Mitla,16.9688,-96.29489,centroide
+20304,20,304,Oaxaca,San Pedro Coxcaltepec Cántaros,17.52117,-97.10983,centroide
+20300,20,300,Oaxaca,San Pedro Amuzgos,16.67749,-98.08367,centroide
+20311,20,311,Oaxaca,San Pedro Jaltepetongo,17.68676,-97.02658,centroide
+20301,20,301,Oaxaca,San Pedro Apóstol,16.74127,-96.73403,centroide
+20323,20,323,Oaxaca,San Pedro Ocotepec,16.97177,-95.84079,centroide
+20324,20,324,Oaxaca,San Pedro Pochutla,15.78921,-96.41287,centroide
+20302,20,302,Oaxaca,San Pedro Atoyac,16.51881,-97.96946,centroide
+20303,20,303,Oaxaca,San Pedro Cajonos,17.16344,-96.26206,centroide
+20305,20,305,Oaxaca,San Pedro Comitancillo,16.46362,-95.16654,centroide
+20306,20,306,Oaxaca,San Pedro el Alto,16.01582,-96.47169,centroide
+20331,20,331,Oaxaca,San Pedro Tidaá,17.33735,-97.3913,centroide
+20332,20,332,Oaxaca,San Pedro Topiltepec,17.45525,-97.35744,centroide
+20307,20,307,Oaxaca,San Pedro Huamelula,15.97422,-95.7823,centroide
+20308,20,308,Oaxaca,San Pedro Huilotepec,16.24286,-95.14752,centroide
+20309,20,309,Oaxaca,San Pedro Ixcatlán,18.15914,-96.55145,centroide
+20310,20,310,Oaxaca,San Pedro Ixtlahuaca,17.0527,-96.82695,centroide
+20312,20,312,Oaxaca,San Pedro Jicayán,16.4695,-98.0421,centroide
+20313,20,313,Oaxaca,San Pedro Jocotipac,17.75925,-97.0715,centroide
+20314,20,314,Oaxaca,San Pedro Juchatengo,16.31916,-97.10907,centroide
+20333,20,333,Oaxaca,San Pedro Totolápam,16.66284,-96.22921,centroide
+20334,20,334,Oaxaca,Villa de Tututepec,16.07768,-97.53748,centroide
+20315,20,315,Oaxaca,San Pedro Mártir,16.74831,-96.70425,centroide
+20316,20,316,Oaxaca,San Pedro Mártir Quiechapa,16.44216,-96.25359,centroide
+20317,20,317,Oaxaca,San Pedro Mártir Yucuxaco,17.45009,-97.64381,centroide
+20318,20,318,Oaxaca,San Pedro Mixtepec,15.94965,-97.06958,centroide
+20408,20,408,Oaxaca,Santa María del Rosario,17.34369,-97.60512,centroide
+20319,20,319,Oaxaca,San Pedro Mixtepec,16.21879,-96.20958,centroide
+20320,20,320,Oaxaca,San Pedro Molinos,17.10392,-97.55184,centroide
+20321,20,321,Oaxaca,San Pedro Nopala,17.8105,-97.57686,centroide
+20322,20,322,Oaxaca,San Pedro Ocopetatillo,18.18336,-96.91129,centroide
+20418,20,418,Oaxaca,Santa María Jalapa del Marqués,16.51582,-95.47423,centroide
+20325,20,325,Oaxaca,San Pedro Quiatoni,16.76727,-96.03445,centroide
+20360,20,360,Oaxaca,Santa Ana Zegache,16.8364,-96.73193,centroide
+20326,20,326,Oaxaca,San Pedro Sochiápam,17.81952,-96.6409,centroide
+20327,20,327,Oaxaca,San Pedro Tapanatepec,16.30373,-94.28523,punto_interior
+20328,20,328,Oaxaca,San Pedro Taviche,16.64391,-96.53397,centroide
+20329,20,329,Oaxaca,San Pedro Teozacoalco,17.00295,-97.30253,punto_interior
+20330,20,330,Oaxaca,San Pedro Teutila,17.99028,-96.62867,centroide
+20335,20,335,Oaxaca,San Pedro Yaneri,17.42313,-96.38067,centroide
+20419,20,419,Oaxaca,Santa María Jaltianguis,17.36274,-96.54173,centroide
+20336,20,336,Oaxaca,San Pedro Yólox,17.63339,-96.47947,centroide
+20337,20,337,Oaxaca,San Pedro y San Pablo Ayutla,17.02174,-96.13498,centroide
+20338,20,338,Oaxaca,Villa de Etla,17.19516,-96.79318,centroide
+20339,20,339,Oaxaca,San Pedro y San Pablo Teposcolula,17.50787,-97.50641,centroide
+20340,20,340,Oaxaca,San Pedro y San Pablo Tequixtepec,18.08849,-97.70629,centroide
+20341,20,341,Oaxaca,San Pedro Yucunama,17.57723,-97.48085,centroide
+20342,20,342,Oaxaca,San Raymundo Jalpan,16.982,-96.75475,centroide
+20343,20,343,Oaxaca,San Sebastián Abasolo,16.98641,-96.63912,punto_interior
+20344,20,344,Oaxaca,San Sebastián Coatlán,16.08851,-96.87125,centroide
+20346,20,346,Oaxaca,San Sebastián Nicananduta,17.51996,-97.67439,centroide
+20345,20,345,Oaxaca,San Sebastián Ixcapa,16.52593,-98.14954,centroide
+20356,20,356,Oaxaca,Santa Ana del Valle,17.01152,-96.4654,centroide
+20357,20,357,Oaxaca,Santa Ana Tavela,16.60425,-95.88381,centroide
+20347,20,347,Oaxaca,San Sebastián Río Hondo,16.20508,-96.42338,centroide
+20348,20,348,Oaxaca,San Sebastián Tecomaxtlahuaca,17.34524,-98.09364,centroide
+20349,20,349,Oaxaca,San Sebastián Teitipac,16.95177,-96.63342,centroide
+20359,20,359,Oaxaca,Santa Ana Yareni,17.39622,-96.62215,centroide
+20367,20,367,Oaxaca,Santa Catarina Mechoacán,16.33971,-97.83913,centroide
+20350,20,350,Oaxaca,San Sebastián Tutla,17.0453,-96.67971,centroide
+20351,20,351,Oaxaca,San Simón Almolongas,16.4019,-96.72652,centroide
+20368,20,368,Oaxaca,Santa Catarina Minas,16.79147,-96.61269,centroide
+20352,20,352,Oaxaca,San Simón Zahuatlán,17.83536,-97.99814,centroide
+20353,20,353,Oaxaca,Santa Ana,16.33427,-96.73028,centroide
+20354,20,354,Oaxaca,Santa Ana Ateixtlahuaca,18.22475,-96.88847,centroide
+20355,20,355,Oaxaca,Santa Ana Cuauhtémoc,17.98978,-96.80116,centroide
+20358,20,358,Oaxaca,Santa Ana Tlapacoyan,16.74308,-96.86156,centroide
+20361,20,361,Oaxaca,Santa Catalina Quierí,16.32961,-96.24175,centroide
+20362,20,362,Oaxaca,Santa Catarina Cuixtla,16.29492,-96.64821,centroide
+20363,20,363,Oaxaca,Santa Catarina Ixtepeji,17.2138,-96.57709,centroide
+20364,20,364,Oaxaca,Santa Catarina Juquila,16.17734,-97.29619,centroide
+20365,20,365,Oaxaca,Santa Catarina Lachatao,17.18051,-96.49846,centroide
+20366,20,366,Oaxaca,Santa Catarina Loxicha,16.07096,-96.71877,centroide
+20369,20,369,Oaxaca,Santa Catarina Quiané,16.88335,-96.73208,centroide
+20373,20,373,Oaxaca,Santa Catarina Zapoquila,18.02075,-97.55663,centroide
+20370,20,370,Oaxaca,Santa Catarina Tayata,17.33469,-97.55142,centroide
+20371,20,371,Oaxaca,Santa Catarina Ticuá,17.06185,-97.53435,centroide
+20372,20,372,Oaxaca,Santa Catarina Yosonotú,17.00782,-97.67265,centroide
+20374,20,374,Oaxaca,Santa Cruz Acatepec,18.1575,-96.88305,centroide
+20379,20,379,Oaxaca,Santa Cruz Nundaco,17.1549,-97.71832,centroide
+20375,20,375,Oaxaca,Santa Cruz Amilpas,17.04859,-96.68509,centroide
+20376,20,376,Oaxaca,Santa Cruz de Bravo,17.57055,-98.21534,centroide
+20377,20,377,Oaxaca,Santa Cruz Itundujia,16.72821,-97.68136,centroide
+20378,20,378,Oaxaca,Santa Cruz Mixtepec,16.78111,-96.85555,punto_interior
+20381,20,381,Oaxaca,Santa Cruz Tacache de Mina,17.82144,-98.16438,centroide
+20382,20,382,Oaxaca,Santa Cruz Tacahua,16.91813,-97.46236,centroide
+20383,20,383,Oaxaca,Santa Cruz Tayata,17.3767,-97.56795,centroide
+20420,20,420,Oaxaca,Santa María Lachixío,16.73757,-97.04093,centroide
+20384,20,384,Oaxaca,Santa Cruz Xitla,16.33731,-96.67814,centroide
+20385,20,385,Oaxaca,Santa Cruz Xoxocotlán,17.01902,-96.7486,centroide
+20386,20,386,Oaxaca,Santa Cruz Zenzontepec,16.46935,-97.48478,centroide
+20387,20,387,Oaxaca,Santa Gertrudis,16.78172,-96.79318,centroide
+20421,20,421,Oaxaca,Santa María Mixtequilla,16.42469,-95.27547,centroide
+20388,20,388,Oaxaca,Santa Inés del Monte,16.92174,-96.85463,centroide
+20389,20,389,Oaxaca,Santa Inés Yatzeche,16.80582,-96.75894,centroide
+20422,20,422,Oaxaca,Santa María Nativitas,17.64629,-97.33241,centroide
+20423,20,423,Oaxaca,Santa María Nduayaco,17.40771,-97.50136,centroide
+20424,20,424,Oaxaca,Santa María Ozolotepec,16.09912,-96.34927,centroide
+20390,20,390,Oaxaca,Santa Lucía del Camino,17.06498,-96.69111,centroide
+20391,20,391,Oaxaca,Santa Lucía Miahuatlán,16.18082,-96.62066,centroide
+20430,20,430,Oaxaca,Santa María Tataltepec,17.13752,-97.39526,centroide
+20392,20,392,Oaxaca,Santa Lucía Monteverde,16.9432,-97.73215,centroide
+20393,20,393,Oaxaca,Santa Lucía Ocotlán,16.72468,-96.66866,centroide
+20394,20,394,Oaxaca,Santa María Alotepec,17.07918,-95.84652,centroide
+20395,20,395,Oaxaca,Santa María Apazco,17.62471,-97.08021,centroide
+20396,20,396,Oaxaca,Santa María la Asunción,18.10335,-96.81726,centroide
+20397,20,397,Oaxaca,Heroica Ciudad de Tlaxiaco,17.23139,-97.69139,centroide
+20398,20,398,Oaxaca,Ayoquezco de Aldama,16.67746,-96.89208,centroide
+20399,20,399,Oaxaca,Santa María Atzompa,17.0882,-96.78645,centroide
+20400,20,400,Oaxaca,Santa María Camotlán,17.86962,-97.64995,centroide
+20401,20,401,Oaxaca,Santa María Colotepec,15.86199,-96.92215,centroide
+20402,20,402,Oaxaca,Santa María Cortijo,16.42893,-98.31271,centroide
+20432,20,432,Oaxaca,Santa María Temaxcalapa,17.379,-96.1581,centroide
+20403,20,403,Oaxaca,Santa María Coyotepec,16.97062,-96.7102,centroide
+20404,20,404,Oaxaca,Santa María Chachoápam,17.56576,-97.26065,centroide
+20435,20,435,Oaxaca,Santa María Tepantlali,16.95131,-95.98912,centroide
+20436,20,436,Oaxaca,Santa María Texcatitlán,17.72237,-97.05049,centroide
+20437,20,437,Oaxaca,Santa María Tlahuitoltepec,17.11428,-96.05368,centroide
+20405,20,405,Oaxaca,Villa de Chilapa de Díaz,17.59384,-97.63801,centroide
+20406,20,406,Oaxaca,Santa María Chilchotla,18.29307,-96.7462,centroide
+20407,20,407,Oaxaca,Santa María Chimalapa,16.94692,-94.3886,centroide
+20409,20,409,Oaxaca,Santa María del Tule,17.02924,-96.6343,centroide
+20410,20,410,Oaxaca,Santa María Ecatepec,16.23336,-95.86506,centroide
+20411,20,411,Oaxaca,Santa María Guelacé,16.99284,-96.61278,centroide
+20412,20,412,Oaxaca,Santa María Guienagati,16.73667,-95.35195,centroide
+20413,20,413,Oaxaca,Santa María Huatulco,15.79625,-96.22326,centroide
+20414,20,414,Oaxaca,Santa María Huazolotitlán,16.20876,-97.92637,centroide
+20415,20,415,Oaxaca,Santa María Ipalapa,16.61488,-97.99832,centroide
+20416,20,416,Oaxaca,Santa María Ixcatlán,17.85042,-97.15842,centroide
+20417,20,417,Oaxaca,Santa María Jacatepec,17.86795,-96.20398,punto_interior
+20425,20,425,Oaxaca,Santa María Pápalo,17.80729,-96.78378,centroide
+20426,20,426,Oaxaca,Santa María Peñoles,17.04844,-97.03343,centroide
+20427,20,427,Oaxaca,Santa María Petapa,16.88462,-95.07198,centroide
+20428,20,428,Oaxaca,Santa María Quiegolani,16.30455,-96.0519,centroide
+20429,20,429,Oaxaca,Santa María Sola,16.56093,-97.02992,centroide
+20431,20,431,Oaxaca,Santa María Tecomavaca,17.95356,-97.09896,centroide
+20433,20,433,Oaxaca,Santa María Temaxcaltepec,16.16478,-97.18103,centroide
+20442,20,442,Oaxaca,Santa María Yalina,17.27107,-96.29629,centroide
+20434,20,434,Oaxaca,Santa María Teopoxco,18.1742,-96.97159,centroide
+20438,20,438,Oaxaca,Santa María Tlalixtac,17.92137,-96.73712,centroide
+20439,20,439,Oaxaca,Santa María Tonameca,15.77289,-96.68184,centroide
+20440,20,440,Oaxaca,Santa María Totolapilla,16.62293,-95.61527,centroide
+20441,20,441,Oaxaca,Santa María Xadani,16.36346,-95.02634,centroide
+20451,20,451,Oaxaca,Santiago Apoala,17.64969,-97.13619,centroide
+20443,20,443,Oaxaca,Santa María Yavesía,17.20118,-96.41136,centroide
+20456,20,456,Oaxaca,Santiago Cacaloxtepec,17.7311,-97.73445,centroide
+20457,20,457,Oaxaca,Santiago Camotlán,17.52749,-96.16646,centroide
+20444,20,444,Oaxaca,Santa María Yolotepec,16.88221,-97.46031,centroide
+20445,20,445,Oaxaca,Santa María Yosoyúa,17.10744,-97.5,centroide
+20446,20,446,Oaxaca,Santa María Yucuhiti,17.03512,-97.80328,centroide
+20447,20,447,Oaxaca,Santa María Zacatepec,16.77872,-97.97374,centroide
+20448,20,448,Oaxaca,Santa María Zaniza,16.64276,-97.3591,centroide
+20449,20,449,Oaxaca,Santa María Zoquitlán,16.55904,-96.37041,centroide
+20450,20,450,Oaxaca,Santiago Amoltepec,16.63156,-97.52084,centroide
+20452,20,452,Oaxaca,Santiago Apóstol,16.79619,-96.72732,centroide
+20462,20,462,Oaxaca,Santiago Huajolotitlán,17.80345,-97.68911,centroide
+20453,20,453,Oaxaca,Santiago Astata,15.97757,-95.61214,centroide
+20471,20,471,Oaxaca,Santiago Lalopa,17.41453,-96.25065,centroide
+20454,20,454,Oaxaca,Santiago Atitlán,17.09626,-95.92169,centroide
+20455,20,455,Oaxaca,Santiago Ayuquililla,17.9195,-97.97432,centroide
+20458,20,458,Oaxaca,Santiago Comaltepec,17.61592,-96.39464,centroide
+20459,20,459,Oaxaca,Villa de Santiago Chazumba,18.19986,-97.71939,centroide
+20460,20,460,Oaxaca,Santiago Choápam,17.37643,-95.91607,centroide
+20461,20,461,Oaxaca,Santiago del Río,17.43084,-98.10138,centroide
+20463,20,463,Oaxaca,Santiago Huauclilla,17.48626,-97.04697,centroide
+20464,20,464,Oaxaca,Santiago Ihuitlán Plumas,17.88057,-97.43215,punto_interior
+20465,20,465,Oaxaca,Santiago Ixcuintepec,16.92771,-95.58207,centroide
+20466,20,466,Oaxaca,Santiago Ixtayutla,16.53818,-97.69832,centroide
+20467,20,467,Oaxaca,Santiago Jamiltepec,16.20214,-97.78518,centroide
+20468,20,468,Oaxaca,Santiago Jocotepec,17.65574,-95.98259,centroide
+20469,20,469,Oaxaca,Santiago Juxtlahuaca,17.19417,-98.01877,centroide
+20470,20,470,Oaxaca,Santiago Lachiguiri,16.77369,-95.52612,centroide
+20472,20,472,Oaxaca,Santiago Laollaga,16.62311,-95.26114,centroide
+20473,20,473,Oaxaca,Santiago Laxopa,17.20042,-96.32594,centroide
+20474,20,474,Oaxaca,Santiago Llano Grande,16.48537,-98.26082,centroide
+20510,20,510,Oaxaca,Santo Domingo Ixcatlán,16.90909,-97.52395,centroide
+20511,20,511,Oaxaca,Santo Domingo Nuxaá,17.1738,-97.06675,centroide
+20475,20,475,Oaxaca,Santiago Matatlán,16.82978,-96.42275,centroide
+20478,20,478,Oaxaca,Santiago Nacaltepec,17.52329,-96.91203,centroide
+20476,20,476,Oaxaca,Santiago Miltepec,17.98174,-97.71957,centroide
+20477,20,477,Oaxaca,Santiago Minas,16.43954,-97.26635,centroide
+20479,20,479,Oaxaca,Santiago Nejapilla,17.42836,-97.38695,centroide
+20483,20,483,Oaxaca,Santiago Suchilquitongo,17.23132,-96.91039,centroide
+20484,20,484,Oaxaca,Santiago Tamazola,17.73407,-98.2347,centroide
+20485,20,485,Oaxaca,Santiago Tapextla,16.33309,-98.46598,centroide
+20486,20,486,Oaxaca,Villa Tejúpam de la Unión,17.6662,-97.46376,centroide
+20487,20,487,Oaxaca,Santiago Tenango,17.28942,-96.99858,centroide
+20488,20,488,Oaxaca,Santiago Tepetlapa,17.79208,-97.39734,centroide
+20514,20,514,Oaxaca,Santo Domingo Roayaga,17.33222,-96.07091,centroide
+20515,20,515,Oaxaca,Santo Domingo Tehuantepec,16.22171,-95.3916,centroide
+20516,20,516,Oaxaca,Santo Domingo Teojomulco,16.57573,-97.27723,centroide
+20517,20,517,Oaxaca,Santo Domingo Tepuxtepec,16.93255,-96.07778,centroide
+20489,20,489,Oaxaca,Santiago Tetepec,16.34169,-97.67743,centroide
+20490,20,490,Oaxaca,Santiago Texcalcingo,18.21513,-96.97875,centroide
+20491,20,491,Oaxaca,Santiago Textitlán,16.72113,-97.30915,centroide
+20492,20,492,Oaxaca,Santiago Tilantongo,17.21022,-97.35343,centroide
+20494,20,494,Oaxaca,Santiago Tlazoyaltepec,17.02713,-96.97126,centroide
+20495,20,495,Oaxaca,Santiago Xanica,16.00453,-96.21861,centroide
+20496,20,496,Oaxaca,Santiago Xiacuí,17.27238,-96.3938,centroide
+20499,20,499,Oaxaca,Santiago Yolomécatl,17.46982,-97.57444,centroide
+20500,20,500,Oaxaca,Santiago Yosondúa,16.85048,-97.53114,centroide
+20504,20,504,Oaxaca,Nuevo Zoquiápam,17.26107,-96.64658,centroide
+20501,20,501,Oaxaca,Santiago Yucuyachi,17.61436,-98.2206,centroide
+20505,20,505,Oaxaca,Santo Domingo Ingenio,16.57961,-94.73156,centroide
+20506,20,506,Oaxaca,Santo Domingo Albarradas,17.07122,-96.21036,centroide
+20507,20,507,Oaxaca,Santo Domingo Armenta,16.32897,-98.36462,centroide
+20512,20,512,Oaxaca,Santo Domingo Ozolotepec,16.17597,-96.31441,centroide
+20513,20,513,Oaxaca,Santo Domingo Petapa,16.85408,-95.21867,centroide
+20518,20,518,Oaxaca,Santo Domingo Tlatayápam,17.4018,-97.34052,centroide
+20519,20,519,Oaxaca,Santo Domingo Tomaltepec,17.07202,-96.59089,centroide
+20520,20,520,Oaxaca,Santo Domingo Tonalá,17.68135,-97.98596,centroide
+20522,20,522,Oaxaca,Santo Domingo Xagacía,17.12522,-96.29135,centroide
+20523,20,523,Oaxaca,Santo Domingo Yanhuitlán,17.53297,-97.34822,centroide
+20524,20,524,Oaxaca,Santo Domingo Yodohino,17.63446,-97.70073,centroide
+20525,20,525,Oaxaca,Santo Domingo Zanatepec,16.4645,-94.33234,centroide
+20526,20,526,Oaxaca,Santos Reyes Nopala,16.08075,-97.18832,centroide
+20535,20,535,Oaxaca,San Vicente Lachixío,16.65242,-97.03822,centroide
+20527,20,527,Oaxaca,Santos Reyes Pápalo,17.79368,-96.87526,centroide
+20528,20,528,Oaxaca,Santos Reyes Tepejillo,17.42283,-97.95026,centroide
+20529,20,529,Oaxaca,Santos Reyes Yucuná,17.77241,-98.00591,centroide
+20536,20,536,Oaxaca,San Vicente Nuñú,17.43035,-97.4356,centroide
+20537,20,537,Oaxaca,Silacayoápam,17.56075,-98.14392,centroide
+20530,20,530,Oaxaca,Santo Tomás Jalieza,16.86657,-96.63769,centroide
+20531,20,531,Oaxaca,Santo Tomás Mazaltepec,17.14687,-96.91193,centroide
+20532,20,532,Oaxaca,Santo Tomás Ocotepec,17.11442,-97.78217,centroide
+20533,20,533,Oaxaca,Santo Tomás Tamazulapan,16.24183,-96.58044,centroide
+20534,20,534,Oaxaca,San Vicente Coatlán,16.37277,-96.83352,centroide
+20541,20,541,Oaxaca,Tanetze de Zaragoza,17.38414,-96.29401,centroide
+20538,20,538,Oaxaca,Sitio de Xitlapehua,16.36024,-96.53879,centroide
+20544,20,544,Oaxaca,Teococuilco de Marcos Pérez,17.32776,-96.6707,centroide
+20539,20,539,Oaxaca,Soledad Etla,17.16067,-96.8263,centroide
+20540,20,540,Oaxaca,Villa de Tamazulápam del Progreso,17.6903,-97.58023,centroide
+20542,20,542,Oaxaca,Taniche,16.57131,-96.76931,centroide
+20543,20,543,Oaxaca,Tataltepec de Valdés,16.30965,-97.53494,centroide
+20545,20,545,Oaxaca,Teotitlán de Flores Magón,18.11935,-97.0873,punto_interior
+20546,20,546,Oaxaca,Teotitlán del Valle,17.05567,-96.51729,centroide
+20547,20,547,Oaxaca,Teotongo,17.74864,-97.53851,centroide
+20548,20,548,Oaxaca,Tepelmeme Villa de Morelos,18.00688,-97.30109,centroide
+20549,20,549,Oaxaca,"Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",17.58224,-97.8585,centroide
+20550,20,550,Oaxaca,San Jerónimo Tlacochahuaya,17.00772,-96.5487,centroide
+20569,20,569,Oaxaca,Santa Inés de Zaragoza,17.27489,-97.1414,centroide
+20570,20,570,Oaxaca,Zimatlán de Álvarez,16.78025,-97.03469,centroide
+20551,20,551,Oaxaca,Tlacolula de Matamoros,16.93146,-96.46111,punto_interior
+20552,20,552,Oaxaca,Tlacotepec Plumas,17.87201,-97.47554,centroide
+20553,20,553,Oaxaca,Tlalixtac de Cabrera,17.09413,-96.61639,centroide
+20554,20,554,Oaxaca,Totontepec Villa de Morelos,17.24502,-96.02113,centroide
+20555,20,555,Oaxaca,Trinidad Zaachila,16.92951,-96.79236,centroide
+20556,20,556,Oaxaca,La Trinidad Vista Hermosa,17.77718,-97.50147,centroide
+20558,20,558,Oaxaca,Valerio Trujano,17.76505,-96.98823,centroide
+20559,20,559,Oaxaca,San Juan Bautista Valle Nacional,17.79731,-96.33477,centroide
+20560,20,560,Oaxaca,Villa Díaz Ordaz,17.05789,-96.3802,centroide
+20557,20,557,Oaxaca,Unión Hidalgo,16.48737,-94.82312,centroide
+20563,20,563,Oaxaca,Yogana,16.44235,-96.79782,centroide
+20564,20,564,Oaxaca,Yutanduchi de Guerrero,17.07731,-97.29644,centroide
+20565,20,565,Oaxaca,Villa de Zaachila,16.94968,-96.76657,centroide
+20566,20,566,Oaxaca,San Mateo Yucutindoo,16.79167,-97.29549,punto_interior
+20567,20,567,Oaxaca,Zapotitlán Lagunas,17.77617,-98.39696,centroide
+21001,21,001,Puebla,Acajete,19.1033,-97.93983,centroide
+21002,21,002,Puebla,Acateno,20.10915,-97.2298,centroide
+21003,21,003,Puebla,Acatlán,18.22314,-98.07685,punto_interior
+21004,21,004,Puebla,Acatzingo,19.02611,-97.76498,centroide
+21005,21,005,Puebla,Acteopan,18.75939,-98.67909,centroide
+21006,21,006,Puebla,Ahuacatlán,20.02695,-97.86768,centroide
+21007,21,007,Puebla,Ahuatlán,18.57566,-98.28281,centroide
+21008,21,008,Puebla,Ahuazotepec,20.06116,-98.13362,centroide
+21009,21,009,Puebla,Ahuehuetitla,18.23129,-98.19112,centroide
+21010,21,010,Puebla,Ajalpan,18.42157,-97.12561,centroide
+21011,21,011,Puebla,Albino Zertuche,18.01069,-98.54711,centroide
+21012,21,012,Puebla,Aljojuca,19.1026,-97.51742,centroide
+21013,21,013,Puebla,Altepexi,18.35634,-97.30037,centroide
+21014,21,014,Puebla,Amixtlán,20.05581,-97.80068,centroide
+21015,21,015,Puebla,Amozoc,19.04832,-98.055,centroide
+21016,21,016,Puebla,Aquixtla,19.77229,-97.93024,centroide
+21017,21,017,Puebla,Atempan,19.81168,-97.44091,centroide
+21018,21,018,Puebla,Atexcal,18.37557,-97.69008,centroide
+21019,21,019,Puebla,Atlixco,18.89907,-98.45229,centroide
+21020,21,020,Puebla,Atoyatempan,18.80601,-97.90907,centroide
+21021,21,021,Puebla,Atzala,18.54704,-98.54172,centroide
+21022,21,022,Puebla,Atzitzihuacán,18.82308,-98.60777,centroide
+21023,21,023,Puebla,Atzitzintla,18.93379,-97.30399,centroide
+21024,21,024,Puebla,Axutla,18.18468,-98.39351,centroide
+21025,21,025,Puebla,Ayotoxco de Guerrero,20.08399,-97.40878,centroide
+21026,21,026,Puebla,Calpan,19.10644,-98.47622,centroide
+21027,21,027,Puebla,Caltepec,18.14269,-97.48684,centroide
+21053,21,053,Puebla,Chignahuapan,19.82102,-98.13474,centroide
+21028,21,028,Puebla,Camocuautla,20.03083,-97.75295,centroide
+21029,21,029,Puebla,Caxhuacan,20.07349,-97.6063,centroide
+21054,21,054,Puebla,Chignautla,19.73556,-97.43656,centroide
+21055,21,055,Puebla,Chila,17.96025,-97.87924,centroide
+21056,21,056,Puebla,Chila de la Sal,18.13956,-98.47001,centroide
+21057,21,057,Puebla,Honey,20.26016,-98.23888,centroide
+21058,21,058,Puebla,Chilchotla,19.25827,-97.21356,centroide
+21059,21,059,Puebla,Chinantla,18.23293,-98.27959,centroide
+21030,21,030,Puebla,Coatepec,20.05515,-97.73105,centroide
+21031,21,031,Puebla,Coatzingo,18.57117,-98.16492,centroide
+21032,21,032,Puebla,Cohetzala,18.19049,-98.78853,centroide
+21033,21,033,Puebla,Cohuecan,18.74582,-98.71821,centroide
+21060,21,060,Puebla,Domingo Arenas,19.13217,-98.44114,centroide
+21061,21,061,Puebla,Eloxochitlán,18.50678,-96.9267,centroide
+21034,21,034,Puebla,Coronango,19.13523,-98.29175,centroide
+21035,21,035,Puebla,Coxcatlán,18.24559,-97.11723,centroide
+21036,21,036,Puebla,Coyomeapan,18.28235,-96.96594,centroide
+21037,21,037,Puebla,Coyotepec,18.40133,-97.81295,centroide
+21062,21,062,Puebla,Epatlán,18.61559,-98.37626,centroide
+21063,21,063,Puebla,Esperanza,18.85903,-97.36463,centroide
+21038,21,038,Puebla,Cuapiaxtla de Madero,18.92019,-97.82638,centroide
+21039,21,039,Puebla,Cuautempan,19.91357,-97.79213,centroide
+21040,21,040,Puebla,Cuautinchán,18.96165,-98.0451,centroide
+21041,21,041,Puebla,Cuautlancingo,19.11671,-98.2561,centroide
+21042,21,042,Puebla,Cuayuca de Andrade,18.44567,-98.18899,centroide
+21043,21,043,Puebla,Cuetzalan del Progreso,20.02798,-97.50058,centroide
+21044,21,044,Puebla,Cuyoaco,19.59666,-97.57326,centroide
+21045,21,045,Puebla,Chalchicomula de Sesma,18.97734,-97.42971,centroide
+21046,21,046,Puebla,Chapulco,18.64659,-97.41046,punto_interior
+21047,21,047,Puebla,Chiautla,18.2765,-98.60062,centroide
+21048,21,048,Puebla,Chiautzingo,19.1956,-98.51334,centroide
+21049,21,049,Puebla,Chiconcuautla,20.08875,-97.96598,centroide
+21050,21,050,Puebla,Chichiquila,19.20472,-97.07009,centroide
+21051,21,051,Puebla,Chietla,18.51037,-98.62591,centroide
+21052,21,052,Puebla,Chigmecatitlán,18.6488,-98.05935,centroide
+21064,21,064,Puebla,Francisco Z. Mena,20.71054,-97.81316,centroide
+21065,21,065,Puebla,General Felipe Ángeles,19.02072,-97.66751,centroide
+21066,21,066,Puebla,Guadalupe,18.04838,-98.15115,centroide
+21067,21,067,Puebla,Guadalupe Victoria,19.31642,-97.38013,centroide
+21068,21,068,Puebla,Hermenegildo Galeana,20.11676,-97.73118,centroide
+21069,21,069,Puebla,Huaquechula,18.76929,-98.51717,centroide
+21070,21,070,Puebla,Huatlatlauca,18.68379,-98.06784,centroide
+21071,21,071,Puebla,Huauchinango,20.16621,-98.05174,centroide
+21072,21,072,Puebla,Huehuetla,20.10153,-97.61947,centroide
+21073,21,073,Puebla,Huehuetlán el Chico,18.37705,-98.7304,centroide
+21074,21,074,Puebla,Huejotzingo,19.16712,-98.44878,centroide
+21075,21,075,Puebla,Hueyapan,19.92183,-97.40113,centroide
+21076,21,076,Puebla,Hueytamalco,20.03061,-97.31017,centroide
+21077,21,077,Puebla,Hueytlalpan,20.04315,-97.68416,centroide
+21078,21,078,Puebla,Huitzilan de Serdán,19.94375,-97.7133,centroide
+21079,21,079,Puebla,Huitziltepec,18.76693,-97.85963,centroide
+21097,21,097,Puebla,Mixtla,18.90772,-97.89171,centroide
+21098,21,098,Puebla,Molcaxac,18.66862,-97.86981,centroide
+21099,21,099,Puebla,Cañada Morelos,18.73316,-97.42813,centroide
+21100,21,100,Puebla,Naupan,20.24527,-98.10286,centroide
+21101,21,101,Puebla,Nauzontla,19.96307,-97.58899,centroide
+21102,21,102,Puebla,Nealtican,19.0612,-98.44712,centroide
+21103,21,103,Puebla,Nicolás Bravo,18.62752,-97.33754,centroide
+21104,21,104,Puebla,Nopalucan,19.19062,-97.8333,centroide
+21105,21,105,Puebla,Ocotepec,19.55552,-97.67382,centroide
+21106,21,106,Puebla,Ocoyucan,18.93167,-98.31914,centroide
+21107,21,107,Puebla,Olintla,20.11243,-97.67182,centroide
+21108,21,108,Puebla,Oriental,19.3265,-97.58344,centroide
+21109,21,109,Puebla,Pahuatlán,20.29327,-98.13737,centroide
+21110,21,110,Puebla,Palmar de Bravo,18.83501,-97.53558,centroide
+21111,21,111,Puebla,Pantepec,20.55491,-97.87683,centroide
+21112,21,112,Puebla,Petlalcingo,18.06912,-97.91588,centroide
+21113,21,113,Puebla,Piaxtla,18.08501,-98.22022,punto_interior
+21114,21,114,Puebla,Puebla,19.00762,-98.17616,centroide
+21115,21,115,Puebla,Quecholac,18.94816,-97.63447,centroide
+21116,21,116,Puebla,Quimixtlán,19.25374,-97.11339,centroide
+21080,21,080,Puebla,Atlequizayan,20.01469,-97.62733,centroide
+21081,21,081,Puebla,Ixcamilpa de Guerrero,18.03444,-98.71232,centroide
+21082,21,082,Puebla,Ixcaquixtla,18.48166,-97.83349,centroide
+21083,21,083,Puebla,Ixtacamaxtitlán,19.62404,-97.85842,centroide
+21084,21,084,Puebla,Ixtepec,20.04064,-97.64144,centroide
+21085,21,085,Puebla,Izúcar de Matamoros,18.50192,-98.44701,centroide
+21086,21,086,Puebla,Jalpan,20.45615,-97.87595,centroide
+21087,21,087,Puebla,Jolalpan,18.3072,-98.91566,centroide
+21088,21,088,Puebla,Jonotla,20.0456,-97.56461,punto_interior
+21089,21,089,Puebla,Jopala,20.2064,-97.77798,centroide
+21140,21,140,Puebla,San Pedro Cholula,19.07296,-98.34313,centroide
+21141,21,141,Puebla,San Pedro Yeloixtlahuaca,18.04067,-98.04404,centroide
+21090,21,090,Puebla,Juan C. Bonilla,19.11933,-98.34546,centroide
+21142,21,142,Puebla,San Salvador el Seco,19.15395,-97.61392,centroide
+21143,21,143,Puebla,San Salvador el Verde,19.24459,-98.56134,centroide
+21091,21,091,Puebla,Juan Galindo,20.2237,-97.99659,centroide
+21092,21,092,Puebla,Juan N. Méndez,18.53209,-97.73988,centroide
+21093,21,093,Puebla,Lafragua,19.2811,-97.29372,centroide
+21094,21,094,Puebla,Libres,19.46915,-97.67614,centroide
+21198,21,198,Puebla,Xicotlán,18.09563,-98.60058,centroide
+21199,21,199,Puebla,Xiutetelco,19.72254,-97.35992,centroide
+21095,21,095,Puebla,La Magdalena Tlatlauquitepec,18.74256,-98.09387,punto_interior
+21096,21,096,Puebla,Mazapiltepec de Juárez,19.15112,-97.69201,centroide
+21200,21,200,Puebla,Xochiapulco,19.84795,-97.64678,centroide
+21201,21,201,Puebla,Xochiltepec,18.65328,-98.32514,punto_interior
+21202,21,202,Puebla,Xochitlán de Vicente Suárez,19.93889,-97.65361,centroide
+21203,21,203,Puebla,Xochitlán Todos Santos,18.69581,-97.77793,centroide
+21204,21,204,Puebla,Yaonáhuac,19.91962,-97.44248,centroide
+21205,21,205,Puebla,Yehualtepec,18.76755,-97.67825,centroide
+21206,21,206,Puebla,Zacapala,18.58008,-98.05248,centroide
+21207,21,207,Puebla,Zacapoaxtla,19.85437,-97.58127,centroide
+21208,21,208,Puebla,Zacatlán,19.96492,-97.99901,centroide
+21209,21,209,Puebla,Zapotitlán,18.27742,-97.5219,centroide
+21117,21,117,Puebla,Rafael Lara Grajales,19.26589,-97.8281,punto_interior
+21210,21,210,Puebla,Zapotitlán de Méndez,20.00415,-97.69261,centroide
+21211,21,211,Puebla,Zaragoza,19.74726,-97.56857,centroide
+21212,21,212,Puebla,Zautla,19.7143,-97.68269,centroide
+21213,21,213,Puebla,Zihuateutla,20.2991,-97.7983,centroide
+21118,21,118,Puebla,Los Reyes de Juárez,18.96244,-97.8239,centroide
+21119,21,119,Puebla,San Andrés Cholula,19.02414,-98.28975,centroide
+21120,21,120,Puebla,San Antonio Cañada,18.49701,-97.27369,centroide
+21121,21,121,Puebla,San Diego la Mesa Tochimiltzingo,18.76741,-98.33586,centroide
+21122,21,122,Puebla,San Felipe Teotlalcingo,19.23152,-98.52594,centroide
+21123,21,123,Puebla,San Felipe Tepatlán,20.11152,-97.78676,centroide
+21124,21,124,Puebla,San Gabriel Chilac,18.31813,-97.38397,centroide
+21125,21,125,Puebla,San Gregorio Atzompa,19.01049,-98.34562,centroide
+21126,21,126,Puebla,San Jerónimo Tecuanipan,19.03887,-98.41224,punto_interior
+21127,21,127,Puebla,San Jerónimo Xayacatlán,18.1985,-97.92169,centroide
+21128,21,128,Puebla,San José Chiapa,19.25467,-97.72857,centroide
+21129,21,129,Puebla,San José Miahuatlán,18.22887,-97.29007,centroide
+21130,21,130,Puebla,San Juan Atenco,19.04707,-97.55189,centroide
+21131,21,131,Puebla,San Juan Atzompa,18.7448,-98.03049,centroide
+21132,21,132,Puebla,San Martín Texmelucan,19.26896,-98.42851,centroide
+21133,21,133,Puebla,San Martín Totoltepec,18.65772,-98.35524,centroide
+21134,21,134,Puebla,San Matías Tlalancaleca,19.34665,-98.50282,centroide
+21135,21,135,Puebla,San Miguel Ixitlán,18.01192,-97.76989,centroide
+21136,21,136,Puebla,San Miguel Xoxtla,19.17266,-98.30645,centroide
+21137,21,137,Puebla,San Nicolás Buenos Aires,19.22311,-97.49753,centroide
+21138,21,138,Puebla,San Nicolás de los Ranchos,19.07943,-98.56693,centroide
+21139,21,139,Puebla,San Pablo Anicano,18.14194,-98.13894,centroide
+21144,21,144,Puebla,San Salvador Huixcolotla,18.92652,-97.77233,centroide
+21145,21,145,Puebla,San Sebastián Tlacotepec,18.37958,-96.8288,centroide
+21146,21,146,Puebla,Santa Catarina Tlaltempan,18.6159,-98.07914,centroide
+21147,21,147,Puebla,Santa Inés Ahuatempan,18.4033,-98.04927,centroide
+21148,21,148,Puebla,Santa Isabel Cholula,18.97483,-98.38532,centroide
+21149,21,149,Puebla,Santiago Miahuatlán,18.55546,-97.42487,centroide
+21150,21,150,Puebla,Huehuetlán el Grande,18.75718,-98.15696,centroide
+21151,21,151,Puebla,Santo Tomás Hueyotlipan,18.88752,-97.86522,centroide
+21152,21,152,Puebla,Soltepec,19.12066,-97.74609,centroide
+21153,21,153,Puebla,Tecali de Herrera,18.887,-97.96823,centroide
+21154,21,154,Puebla,Tecamachalco,18.8593,-97.73122,centroide
+21155,21,155,Puebla,Tecomatlán,18.0529,-98.31434,centroide
+21156,21,156,Puebla,Tehuacán,18.46129,-97.44508,centroide
+21157,21,157,Puebla,Tehuitzingo,18.35319,-98.30395,centroide
+21158,21,158,Puebla,Tenampulco,20.1892,-97.4016,centroide
+21159,21,159,Puebla,Teopantlán,18.72946,-98.2506,centroide
+21160,21,160,Puebla,Teotlalco,18.45046,-98.83874,centroide
+21161,21,161,Puebla,Tepanco de López,18.5539,-97.54302,centroide
+21162,21,162,Puebla,Tepango de Rodríguez,20.00846,-97.78433,centroide
+21163,21,163,Puebla,Tepatlaxco de Hidalgo,19.14522,-98.0036,centroide
+21164,21,164,Puebla,Tepeaca,19.01193,-97.87616,centroide
+21165,21,165,Puebla,Tepemaxalco,18.73975,-98.63294,centroide
+21166,21,166,Puebla,Tepeojuma,18.72177,-98.43127,centroide
+21167,21,167,Puebla,Tepetzintla,19.94949,-97.85304,centroide
+21168,21,168,Puebla,Tepexco,18.64632,-98.654,centroide
+21169,21,169,Puebla,Tepexi de Rodríguez,18.49675,-97.93734,centroide
+21170,21,170,Puebla,Tepeyahualco,19.47961,-97.46328,centroide
+21171,21,171,Puebla,Tepeyahualco de Cuauhtémoc,18.80631,-97.86668,centroide
+21172,21,172,Puebla,Tetela de Ocampo,19.81821,-97.78573,centroide
+21173,21,173,Puebla,Teteles de Ávila Castillo,19.85437,-97.44936,centroide
+21174,21,174,Puebla,Teziutlán,19.86381,-97.35858,centroide
+21175,21,175,Puebla,Tianguismanalco,19.00019,-98.47915,centroide
+21176,21,176,Puebla,Tilapa,18.6143,-98.54199,centroide
+21177,21,177,Puebla,Tlacotepec de Benito Juárez,18.65571,-97.62887,centroide
+21178,21,178,Puebla,Tlacuilotepec,20.37774,-97.9962,centroide
+21179,21,179,Puebla,Tlachichuca,19.13361,-97.35212,centroide
+21180,21,180,Puebla,Tlahuapan,19.36228,-98.58532,centroide
+21181,21,181,Puebla,Tlaltenango,19.1565,-98.34284,centroide
+21182,21,182,Puebla,Tlanepantla,18.85701,-97.88532,centroide
+21183,21,183,Puebla,Tlaola,20.16731,-97.90981,centroide
+21184,21,184,Puebla,Tlapacoya,20.12982,-97.83828,centroide
+21185,21,185,Puebla,Tlapanalá,18.68996,-98.5362,centroide
+21186,21,186,Puebla,Tlatlauquitepec,19.84214,-97.49935,centroide
+21187,21,187,Puebla,Tlaxco,20.39983,-98.04887,centroide
+21188,21,188,Puebla,Tochimilco,18.92247,-98.61221,centroide
+21189,21,189,Puebla,Tochtepec,18.82845,-97.8212,centroide
+21190,21,190,Puebla,Totoltepec de Guerrero,18.29154,-97.84805,centroide
+21191,21,191,Puebla,Tulcingo,17.97508,-98.39756,centroide
+21192,21,192,Puebla,Tuzamapan de Galeana,20.10382,-97.53058,centroide
+21193,21,193,Puebla,Tzicatlacoyan,18.8162,-98.04174,centroide
+21194,21,194,Puebla,Venustiano Carranza,20.50835,-97.68724,centroide
+21195,21,195,Puebla,Vicente Guerrero,18.53035,-97.18206,centroide
+21196,21,196,Puebla,Xayacatlán de Bravo,18.27825,-97.94652,centroide
+21197,21,197,Puebla,Xicotepec,20.32662,-97.90263,centroide
+21214,21,214,Puebla,Zinacatepec,18.32744,-97.22247,centroide
+21215,21,215,Puebla,Zongozotla,19.97654,-97.76052,centroide
+21216,21,216,Puebla,Zoquiapan,20.00735,-97.59691,punto_interior
+21217,21,217,Puebla,Zoquitlán,18.37711,-96.97867,centroide
+22001,22,001,Querétaro,Amealco de Bonfil,20.17491,-100.09863,centroide
+22002,22,002,Querétaro,Pinal de Amoles,21.14174,-99.59269,centroide
+22003,22,003,Querétaro,Arroyo Seco,21.40924,-99.6356,centroide
+22004,22,004,Querétaro,Cadereyta de Montes,20.79138,-99.65703,centroide
+22005,22,005,Querétaro,Colón,20.75827,-100.10057,centroide
+22006,22,006,Querétaro,Corregidora,20.48544,-100.44107,centroide
+22007,22,007,Querétaro,Ezequiel Montes,20.64928,-99.86669,centroide
+22008,22,008,Querétaro,Huimilpan,20.40384,-100.31421,centroide
+22009,22,009,Querétaro,Jalpan de Serra,21.37457,-99.33159,centroide
+22010,22,010,Querétaro,Landa de Matamoros,21.25769,-99.19183,centroide
+22011,22,011,Querétaro,El Marqués,20.72023,-100.27862,centroide
+22012,22,012,Querétaro,Pedro Escobedo,20.47196,-100.17243,centroide
+22013,22,013,Querétaro,Peñamiller,21.09767,-99.82995,centroide
+22014,22,014,Querétaro,Querétaro,20.72881,-100.45271,centroide
+22015,22,015,Querétaro,San Joaquín,20.98267,-99.52076,centroide
+22016,22,016,Querétaro,San Juan del Río,20.36891,-100.00038,centroide
+22017,22,017,Querétaro,Tequisquiapan,20.55117,-99.95256,centroide
+22018,22,018,Querétaro,Tolimán,20.91796,-99.93444,centroide
+23001,23,001,Quintana Roo,Cozumel,20.44483,-86.90889,centroide
+23002,23,002,Quintana Roo,Felipe Carrillo Puerto,19.66975,-88.05599,centroide
+23003,23,003,Quintana Roo,Isla Mujeres,21.36606,-86.98664,centroide
+23004,23,004,Quintana Roo,Othón P. Blanco,18.50862,-88.46697,centroide
+23005,23,005,Quintana Roo,Benito Juárez,21.07819,-86.94112,centroide
+23006,23,006,Quintana Roo,José María Morelos,19.63598,-88.81575,centroide
+23007,23,007,Quintana Roo,Lázaro Cárdenas,21.058,-87.38291,centroide
+23008,23,008,Quintana Roo,Solidaridad,20.58206,-87.39982,centroide
+23009,23,009,Quintana Roo,Tulum,20.30393,-87.66569,centroide
+23010,23,010,Quintana Roo,Bacalar,18.9756,-88.53126,centroide
+23011,23,011,Quintana Roo,Puerto Morelos,20.93759,-87.12996,centroide
+24001,24,001,San Luis Potosí,Ahualulco,22.45053,-101.25331,centroide
+24002,24,002,San Luis Potosí,Alaquines,22.09993,-99.6195,centroide
+24003,24,003,San Luis Potosí,Aquismón,21.72362,-99.11196,centroide
+24004,24,004,San Luis Potosí,Armadillo de los Infante,22.26961,-100.63783,centroide
+24005,24,005,San Luis Potosí,Cárdenas,21.99052,-99.67599,centroide
+24024,24,024,San Luis Potosí,Rioverde,21.97927,-100.2482,punto_interior
+24025,24,025,San Luis Potosí,Salinas,22.79812,-101.62914,centroide
+24026,24,026,San Luis Potosí,San Antonio,21.62921,-98.84154,centroide
+24027,24,027,San Luis Potosí,San Ciro de Acosta,21.57615,-99.89558,centroide
+24006,24,006,San Luis Potosí,Catorce,23.6455,-101.05652,centroide
+24028,24,028,San Luis Potosí,San Luis Potosí,22.27048,-100.96089,centroide
+24029,24,029,San Luis Potosí,San Martín Chalchicuautla,21.39979,-98.6195,centroide
+24030,24,030,San Luis Potosí,San Nicolás Tolentino,22.16951,-100.45777,centroide
+24031,24,031,San Luis Potosí,Santa Catarina,21.58855,-99.40603,centroide
+24032,24,032,San Luis Potosí,Santa María del Río,21.76798,-100.55423,centroide
+24033,24,033,San Luis Potosí,Santo Domingo,23.34962,-101.68111,centroide
+24034,24,034,San Luis Potosí,San Vicente Tancuayalab,21.79979,-98.59785,centroide
+24035,24,035,San Luis Potosí,Soledad de Graciano Sánchez,22.27162,-100.85513,centroide
+24036,24,036,San Luis Potosí,Tamasopo,21.93315,-99.3561,centroide
+24037,24,037,San Luis Potosí,Tamazunchale,21.24131,-98.78472,centroide
+24038,24,038,San Luis Potosí,Tampacán,21.41765,-98.74574,centroide
+24039,24,039,San Luis Potosí,Tampamolón Corona,21.55458,-98.77066,centroide
+24040,24,040,San Luis Potosí,Tamuín,22.09362,-98.73533,centroide
+24041,24,041,San Luis Potosí,Tanlajás,21.72279,-98.8261,centroide
+24042,24,042,San Luis Potosí,Tanquián de Escobedo,21.60729,-98.66472,centroide
+24043,24,043,San Luis Potosí,Tierra Nueva,21.66424,-100.49742,centroide
+24007,24,007,San Luis Potosí,Cedral,23.93035,-100.67375,centroide
+24008,24,008,San Luis Potosí,Cerritos,22.44478,-100.27734,centroide
+24009,24,009,San Luis Potosí,Cerro de San Pedro,22.19248,-100.77776,centroide
+24010,24,010,San Luis Potosí,Ciudad del Maíz,22.43915,-99.71753,centroide
+24011,24,011,San Luis Potosí,Ciudad Fernández,21.99096,-100.04853,punto_interior
+24012,24,012,San Luis Potosí,Tancanhuitz,21.63166,-98.9597,centroide
+24013,24,013,San Luis Potosí,Ciudad Valles,22.10739,-99.06316,centroide
+24014,24,014,San Luis Potosí,Coxcatlán,21.51499,-98.90583,centroide
+24015,24,015,San Luis Potosí,Charcas,23.21914,-101.12138,centroide
+24016,24,016,San Luis Potosí,Ebano,22.20423,-98.51422,centroide
+24017,24,017,San Luis Potosí,Guadalcázar,22.86653,-100.30371,centroide
+24018,24,018,San Luis Potosí,Huehuetlán,21.52601,-98.98318,centroide
+24019,24,019,San Luis Potosí,Lagunillas,21.61493,-99.6095,centroide
+24020,24,020,San Luis Potosí,Matehuala,23.51336,-100.58727,centroide
+24021,24,021,San Luis Potosí,Mexquitic de Carmona,22.25904,-101.15669,centroide
+24022,24,022,San Luis Potosí,Moctezuma,22.73335,-101.17107,centroide
+24023,24,023,San Luis Potosí,Rayón,21.8241,-99.61681,centroide
+24044,24,044,San Luis Potosí,Vanegas,24.11052,-100.91406,centroide
+24045,24,045,San Luis Potosí,Venado,22.92514,-101.09512,centroide
+24046,24,046,San Luis Potosí,Villa de Arriaga,21.96862,-101.27315,centroide
+24047,24,047,San Luis Potosí,Villa de Guadalupe,23.21268,-100.71757,centroide
+24048,24,048,San Luis Potosí,Villa de la Paz,23.66492,-100.75687,centroide
+24056,24,056,San Luis Potosí,Villa de Arista,22.65993,-100.80439,centroide
+24057,24,057,San Luis Potosí,Matlapa,21.32933,-98.83735,centroide
+24049,24,049,San Luis Potosí,Villa de Ramos,22.93242,-101.91631,centroide
+24050,24,050,San Luis Potosí,Villa de Reyes,21.85176,-100.98154,centroide
+24051,24,051,San Luis Potosí,Villa Hidalgo,22.68217,-100.62959,punto_interior
+24052,24,052,San Luis Potosí,Villa Juárez,22.28923,-100.19735,centroide
+24053,24,053,San Luis Potosí,Axtla de Terrazas,21.42618,-98.86921,centroide
+24054,24,054,San Luis Potosí,Xilitla,21.38589,-99.02541,centroide
+24055,24,055,San Luis Potosí,Zaragoza,22.00817,-100.67672,centroide
+24058,24,058,San Luis Potosí,El Naranjo,22.4901,-99.36599,centroide
+25001,25,001,Sinaloa,Ahome,25.89565,-109.1332,centroide
+25002,25,002,Sinaloa,Angostura,25.14611,-108.14154,centroide
+25003,25,003,Sinaloa,Badiraguato,25.59085,-107.39596,centroide
+25004,25,004,Sinaloa,Concordia,23.41417,-105.99179,centroide
+25005,25,005,Sinaloa,Cosalá,24.48148,-106.79944,centroide
+25006,25,006,Sinaloa,Culiacán,24.65149,-107.26665,centroide
+25007,25,007,Sinaloa,Choix,26.68031,-108.27704,centroide
+25008,25,008,Sinaloa,Elota,24.04339,-106.84214,centroide
+25009,25,009,Sinaloa,Escuinapa,22.72409,-105.68576,centroide
+25010,25,010,Sinaloa,El Fuerte,26.25532,-108.679,centroide
+25011,25,011,Sinaloa,Guasave,25.5346,-108.55819,centroide
+25012,25,012,Sinaloa,Mazatlán,23.46841,-106.30596,centroide
+25013,25,013,Sinaloa,Mocorito,25.35992,-107.77959,centroide
+25014,25,014,Sinaloa,Rosario,23.05623,-105.8052,centroide
+25015,25,015,Sinaloa,Salvador Alvarado,25.41846,-108.07605,centroide
+25016,25,016,Sinaloa,San Ignacio,23.95449,-106.37018,centroide
+25017,25,017,Sinaloa,Sinaloa,25.96879,-108.11032,centroide
+25018,25,018,Sinaloa,Navolato,24.72325,-107.7646,centroide
+26001,26,001,Sonora,Aconchi,29.79622,-110.22237,centroide
+26002,26,002,Sonora,Agua Prieta,31.10442,-109.19744,centroide
+26003,26,003,Sonora,Álamos,27.05106,-108.87697,centroide
+26004,26,004,Sonora,Altar,31.1759,-111.92487,centroide
+26005,26,005,Sonora,Arivechi,28.87281,-109.05044,centroide
+26006,26,006,Sonora,Arizpe,30.41089,-110.18931,centroide
+26007,26,007,Sonora,Atil,30.81602,-111.5449,centroide
+26008,26,008,Sonora,Bacadéhuachi,29.84534,-109.08769,centroide
+26009,26,009,Sonora,Bacanora,28.893,-109.38562,centroide
+26010,26,010,Sonora,Bacerac,30.31032,-108.81975,centroide
+26011,26,011,Sonora,Bacoachi,30.66971,-109.97909,centroide
+26012,26,012,Sonora,Bácum,27.74389,-110.15912,centroide
+26013,26,013,Sonora,Banámichi,30.06101,-110.27327,centroide
+26014,26,014,Sonora,Baviácora,29.62462,-110.11981,centroide
+26015,26,015,Sonora,Bavispe,30.61782,-109.00649,centroide
+26016,26,016,Sonora,Benjamín Hill,30.17022,-111.21141,centroide
+26017,26,017,Sonora,Caborca,30.82495,-112.53949,centroide
+26018,26,018,Sonora,Cajeme,27.79282,-109.88677,centroide
+26019,26,019,Sonora,Cananea,30.98846,-110.23532,centroide
+26023,26,023,Sonora,Cumpas,30.0674,-109.80995,centroide
+26024,26,024,Sonora,Divisaderos,29.61541,-109.37681,centroide
+26025,26,025,Sonora,Empalme,28.00849,-110.66873,centroide
+26026,26,026,Sonora,Etchojoa,27.01514,-109.68853,centroide
+26020,26,020,Sonora,Carbó,29.71958,-111.07228,centroide
+26048,26,048,Sonora,Puerto Peñasco,31.52943,-113.29312,centroide
+26049,26,049,Sonora,Quiriego,27.57899,-109.36487,centroide
+26021,26,021,Sonora,La Colorada,28.72431,-110.3827,centroide
+26022,26,022,Sonora,Cucurpe,30.41154,-110.63058,centroide
+26027,26,027,Sonora,Fronteras,30.84852,-109.64791,centroide
+26028,26,028,Sonora,Granados,29.76114,-109.31238,centroide
+26029,26,029,Sonora,Guaymas,28.14256,-110.62595,centroide
+26030,26,030,Sonora,Hermosillo,29.02367,-111.47351,centroide
+26031,26,031,Sonora,Huachinera,30.12314,-108.91534,centroide
+26032,26,032,Sonora,Huásabas,29.97551,-109.38141,centroide
+26033,26,033,Sonora,Huatabampo,26.60488,-109.23209,punto_interior
+26034,26,034,Sonora,Huépac,29.93031,-110.24517,centroide
+26035,26,035,Sonora,Imuris,30.84734,-110.74578,centroide
+26036,26,036,Sonora,Magdalena,30.73138,-111.02144,centroide
+26037,26,037,Sonora,Mazatán,28.96007,-110.20964,centroide
+26038,26,038,Sonora,Moctezuma,29.72856,-109.72379,centroide
+26039,26,039,Sonora,Naco,31.2295,-109.95721,centroide
+26040,26,040,Sonora,Nácori Chico,29.63527,-108.85201,centroide
+26041,26,041,Sonora,Nacozari de García,30.48674,-109.47992,centroide
+26042,26,042,Sonora,Navojoa,27.0781,-109.40273,centroide
+26043,26,043,Sonora,Nogales,31.19883,-111.00244,centroide
+26044,26,044,Sonora,Ónavas,28.4573,-109.49211,centroide
+26045,26,045,Sonora,Opodepe,30.02923,-110.82048,centroide
+26046,26,046,Sonora,Oquitoa,30.7616,-111.65535,centroide
+26047,26,047,Sonora,Pitiquito,29.95177,-112.09403,centroide
+26050,26,050,Sonora,Rayón,29.75353,-110.54498,centroide
+26051,26,051,Sonora,Rosario,28.03261,-109.31843,centroide
+26052,26,052,Sonora,Sahuaripa,29.01,-108.9941,centroide
+26053,26,053,Sonora,San Felipe de Jesús,29.87643,-110.32936,centroide
+26054,26,054,Sonora,San Javier,28.60953,-109.7587,centroide
+26055,26,055,Sonora,San Luis Río Colorado,32.01704,-114.35126,centroide
+26061,26,061,Sonora,Soyopa,28.78977,-109.61169,centroide
+26062,26,062,Sonora,Suaqui Grande,28.39163,-109.88653,centroide
+26056,26,056,Sonora,San Miguel de Horcasitas,29.46302,-110.79864,centroide
+26063,26,063,Sonora,Tepache,29.47223,-109.52793,centroide
+26064,26,064,Sonora,Trincheras,30.31206,-111.58157,centroide
+26057,26,057,Sonora,San Pedro de la Cueva,29.2658,-109.67114,centroide
+26058,26,058,Sonora,Santa Ana,30.45164,-111.05899,centroide
+26059,26,059,Sonora,Santa Cruz,31.19203,-110.54882,centroide
+26060,26,060,Sonora,Sáric,31.28176,-111.45405,centroide
+26065,26,065,Sonora,Tubutama,30.92133,-111.40283,centroide
+26066,26,066,Sonora,Ures,29.34217,-110.3292,centroide
+26067,26,067,Sonora,Villa Hidalgo,30.23418,-109.33383,centroide
+26068,26,068,Sonora,Villa Pesqueira,29.08681,-109.97059,centroide
+26069,26,069,Sonora,Yécora,28.41983,-108.96525,centroide
+26070,26,070,Sonora,General Plutarco Elías Calles,31.71999,-112.90829,centroide
+26071,26,071,Sonora,Benito Juárez,27.1064,-109.85144,centroide
+26072,26,072,Sonora,San Ignacio Río Muerto,27.35978,-110.35884,centroide
+27001,27,001,Tabasco,Balancán,17.80485,-91.31173,centroide
+27002,27,002,Tabasco,Cárdenas,18.17017,-93.64675,centroide
+27003,27,003,Tabasco,Centla,18.36142,-92.58624,centroide
+27004,27,004,Tabasco,Centro,18.0091,-92.86021,centroide
+27005,27,005,Tabasco,Comalcalco,18.28693,-93.3367,centroide
+27006,27,006,Tabasco,Cunduacán,18.07658,-93.22067,centroide
+27007,27,007,Tabasco,Emiliano Zapata,17.70512,-91.67578,centroide
+27008,27,008,Tabasco,Huimanguillo,17.82639,-93.69982,centroide
+27009,27,009,Tabasco,Jalapa,17.76359,-92.78703,centroide
+27010,27,010,Tabasco,Jalpa de Méndez,18.21331,-93.08388,centroide
+27011,27,011,Tabasco,Jonuta,18.07908,-92.14342,centroide
+27012,27,012,Tabasco,Macuspana,17.84504,-92.4586,centroide
+27013,27,013,Tabasco,Nacajuca,18.18787,-92.94862,centroide
+27014,27,014,Tabasco,Paraíso,18.38112,-93.20058,centroide
+27015,27,015,Tabasco,Tacotalpa,17.52823,-92.7326,centroide
+27016,27,016,Tabasco,Teapa,17.62331,-92.95238,centroide
+27017,27,017,Tabasco,Tenosique,17.42638,-91.29356,centroide
+28001,28,001,Tamaulipas,Abasolo,24.13399,-98.26829,centroide
+28002,28,002,Tamaulipas,Aldama,23.0023,-98.03577,centroide
+28003,28,003,Tamaulipas,Altamira,22.542,-98.08245,centroide
+28004,28,004,Tamaulipas,Antiguo Morelos,22.56231,-99.07978,centroide
+28005,28,005,Tamaulipas,Burgos,24.92858,-98.84646,centroide
+28006,28,006,Tamaulipas,Bustamante,23.3268,-99.87268,centroide
+28007,28,007,Tamaulipas,Camargo,26.18365,-98.85907,centroide
+28008,28,008,Tamaulipas,Casas,23.53941,-98.61642,centroide
+28009,28,009,Tamaulipas,Ciudad Madero,22.27952,-97.8284,centroide
+28010,28,010,Tamaulipas,Cruillas,24.62857,-98.44013,centroide
+28011,28,011,Tamaulipas,Gómez Farías,23.0067,-99.17852,centroide
+28012,28,012,Tamaulipas,González,22.78643,-98.55449,centroide
+28013,28,013,Tamaulipas,Güémez,23.88548,-99.08671,centroide
+28014,28,014,Tamaulipas,Guerrero,26.90405,-99.48265,centroide
+28015,28,015,Tamaulipas,Gustavo Díaz Ordaz,26.13637,-98.64123,centroide
+28016,28,016,Tamaulipas,Hidalgo,24.19554,-99.38052,centroide
+28017,28,017,Tamaulipas,Jaumave,23.47843,-99.41266,centroide
+28026,28,026,Tamaulipas,Miquihuana,23.61912,-99.77391,centroide
+28027,28,027,Tamaulipas,Nuevo Laredo,27.47581,-99.6738,centroide
+28028,28,028,Tamaulipas,Nuevo Morelos,22.50754,-99.20404,centroide
+28018,28,018,Tamaulipas,Jiménez,24.26228,-98.52027,centroide
+28036,28,036,Tamaulipas,San Nicolás,24.63196,-98.76967,centroide
+28037,28,037,Tamaulipas,Soto la Marina,23.78343,-98.03735,centroide
+28038,28,038,Tamaulipas,Tampico,22.27862,-97.90126,centroide
+28039,28,039,Tamaulipas,Tula,22.93989,-99.77626,centroide
+28019,28,019,Tamaulipas,Llera,23.27202,-98.85737,centroide
+28020,28,020,Tamaulipas,Mainero,24.58793,-99.56443,centroide
+28021,28,021,Tamaulipas,El Mante,22.57185,-98.83319,centroide
+28022,28,022,Tamaulipas,Matamoros,25.61236,-97.53291,centroide
+28023,28,023,Tamaulipas,Méndez,25.22376,-98.44004,centroide
+28024,28,024,Tamaulipas,Mier,26.4151,-99.25687,centroide
+28025,28,025,Tamaulipas,Miguel Alemán,26.23862,-99.06736,centroide
+28029,28,029,Tamaulipas,Ocampo,22.8298,-99.33586,centroide
+28030,28,030,Tamaulipas,Padilla,24.02261,-98.84612,centroide
+28031,28,031,Tamaulipas,Palmillas,23.27178,-99.56529,centroide
+28032,28,032,Tamaulipas,Reynosa,25.81024,-98.37336,centroide
+28033,28,033,Tamaulipas,Río Bravo,25.74441,-98.03785,centroide
+28034,28,034,Tamaulipas,San Carlos,24.47585,-98.97582,centroide
+28035,28,035,Tamaulipas,San Fernando,24.8912,-97.95827,centroide
+28040,28,040,Tamaulipas,Valle Hermoso,25.70068,-97.8448,centroide
+28041,28,041,Tamaulipas,Victoria,23.69702,-99.16665,centroide
+28042,28,042,Tamaulipas,Villagrán,24.56059,-99.36003,centroide
+28043,28,043,Tamaulipas,Xicoténcatl,23.00571,-98.93152,centroide
+29001,29,001,Tlaxcala,Amaxac de Guerrero,19.36202,-98.18243,centroide
+29002,29,002,Tlaxcala,Apetatitlán de Antonio Carvajal,19.35149,-98.19468,centroide
+29003,29,003,Tlaxcala,Atlangatepec,19.54506,-98.18293,centroide
+29004,29,004,Tlaxcala,Atltzayanca,19.41174,-97.79302,centroide
+29005,29,005,Tlaxcala,Apizaco,19.42352,-98.12709,centroide
+29006,29,006,Tlaxcala,Calpulalpan,19.56096,-98.58936,centroide
+29007,29,007,Tlaxcala,El Carmen Tequexquitla,19.33571,-97.67432,centroide
+29008,29,008,Tlaxcala,Cuapiaxtla,19.33128,-97.76457,centroide
+29009,29,009,Tlaxcala,Cuaxomulco,19.34999,-98.09163,centroide
+29010,29,010,Tlaxcala,Chiautempan,19.28976,-98.13111,centroide
+29011,29,011,Tlaxcala,Muñoz de Domingo Arenas,19.50609,-98.23348,centroide
+29012,29,012,Tlaxcala,Españita,19.44446,-98.43685,centroide
+29013,29,013,Tlaxcala,Huamantla,19.33244,-97.93643,centroide
+29014,29,014,Tlaxcala,Hueyotlipan,19.48821,-98.34227,centroide
+29015,29,015,Tlaxcala,Ixtacuixtla de Mariano Matamoros,19.35611,-98.3833,centroide
+29016,29,016,Tlaxcala,Ixtenco,19.25758,-97.91135,centroide
+29017,29,017,Tlaxcala,Mazatecochco de José María Morelos,19.19175,-98.16432,centroide
+29018,29,018,Tlaxcala,Contla de Juan Cuamatzi,19.31996,-98.13339,centroide
+29042,29,042,Tlaxcala,Xicohtzinco,19.17119,-98.24134,centroide
+29043,29,043,Tlaxcala,Yauhquemehcan,19.40171,-98.17775,centroide
+29044,29,044,Tlaxcala,Zacatelco,19.19385,-98.26038,centroide
+29019,29,019,Tlaxcala,Tepetitla de Lardizábal,19.28196,-98.37922,centroide
+29020,29,020,Tlaxcala,Sanctórum de Lázaro Cárdenas,19.55132,-98.41613,punto_interior
+29021,29,021,Tlaxcala,Nanacamilpa de Mariano Arista,19.49983,-98.55403,centroide
+29022,29,022,Tlaxcala,Acuamanala de Miguel Hidalgo,19.21687,-98.1705,centroide
+29023,29,023,Tlaxcala,Natívitas,19.23331,-98.33196,centroide
+29024,29,024,Tlaxcala,Panotla,19.35212,-98.28415,centroide
+29025,29,025,Tlaxcala,San Pablo del Monte,19.15623,-98.14057,centroide
+29026,29,026,Tlaxcala,Santa Cruz Tlaxcala,19.35294,-98.13057,centroide
+29027,29,027,Tlaxcala,Tenancingo,19.14991,-98.19222,centroide
+29028,29,028,Tlaxcala,Teolocholco,19.22285,-98.1163,centroide
+29029,29,029,Tlaxcala,Tepeyanco,19.24713,-98.22839,centroide
+29030,29,030,Tlaxcala,Terrenate,19.48399,-97.93447,centroide
+29031,29,031,Tlaxcala,Tetla de la Solidaridad,19.48224,-98.07635,centroide
+29032,29,032,Tlaxcala,Tetlatlahuca,19.23389,-98.28744,centroide
+29033,29,033,Tlaxcala,Tlaxcala,19.30935,-98.23669,centroide
+29034,29,034,Tlaxcala,Tlaxco,19.62014,-98.17731,centroide
+29035,29,035,Tlaxcala,Tocatlán,19.38884,-98.01615,centroide
+29036,29,036,Tlaxcala,Totolac,19.33614,-98.24856,centroide
+29037,29,037,Tlaxcala,Ziltlaltépec de Trinidad Sánchez Santos,19.21168,-97.92674,centroide
+29038,29,038,Tlaxcala,Tzompantepec,19.38072,-98.08523,centroide
+29039,29,039,Tlaxcala,Xaloztoc,19.41617,-98.02915,centroide
+29040,29,040,Tlaxcala,Xaltocan,19.4302,-98.23956,centroide
+29041,29,041,Tlaxcala,Papalotla de Xicohténcatl,19.17227,-98.19723,centroide
+29045,29,045,Tlaxcala,Benito Juárez,19.59513,-98.40914,centroide
+29046,29,046,Tlaxcala,Emiliano Zapata,19.56385,-97.92595,centroide
+29047,29,047,Tlaxcala,Lázaro Cárdenas,19.53329,-97.99078,centroide
+29048,29,048,Tlaxcala,La Magdalena Tlaltelulco,19.27806,-98.19141,centroide
+29054,29,054,Tlaxcala,San Lorenzo Axocomanitla,19.21722,-98.26105,centroide
+29055,29,055,Tlaxcala,San Lucas Tecopilco,19.49125,-98.25556,centroide
+29049,29,049,Tlaxcala,San Damián Texóloc,19.28618,-98.2985,centroide
+29050,29,050,Tlaxcala,San Francisco Tetlanohcan,19.2611,-98.1594,punto_interior
+29051,29,051,Tlaxcala,San Jerónimo Zacualpan,19.24815,-98.26414,centroide
+29052,29,052,Tlaxcala,San José Teacalco,19.32361,-98.04931,centroide
+29053,29,053,Tlaxcala,San Juan Huactzinco,19.23468,-98.25389,centroide
+29056,29,056,Tlaxcala,Santa Ana Nopalucan,19.29701,-98.33322,centroide
+29057,29,057,Tlaxcala,Santa Apolonia Teacalco,19.24593,-98.31345,centroide
+29058,29,058,Tlaxcala,Santa Catarina Ayometla,19.19342,-98.21641,centroide
+29059,29,059,Tlaxcala,Santa Cruz Quilehtla,19.21124,-98.20459,centroide
+29060,29,060,Tlaxcala,Santa Isabel Xiloxoxtla,19.26246,-98.20658,centroide
+30001,30,001,Veracruz de Ignacio de la Llave,Acajete,19.56471,-97.04423,centroide
+30002,30,002,Veracruz de Ignacio de la Llave,Acatlán,19.69171,-96.84018,centroide
+30003,30,003,Veracruz de Ignacio de la Llave,Acayucan,18.03668,-95.03261,centroide
+30004,30,004,Veracruz de Ignacio de la Llave,Actopan,19.54624,-96.52862,centroide
+30005,30,005,Veracruz de Ignacio de la Llave,Acula,18.55406,-95.80397,centroide
+30006,30,006,Veracruz de Ignacio de la Llave,Acultzingo,18.71615,-97.27642,centroide
+30007,30,007,Veracruz de Ignacio de la Llave,Camarón de Tejeda,19.01088,-96.56902,centroide
+30008,30,008,Veracruz de Ignacio de la Llave,Alpatláhuac,19.09773,-97.13568,centroide
+30009,30,009,Veracruz de Ignacio de la Llave,Alto Lucero de Gutiérrez Barrios,19.71799,-96.58289,centroide
+30010,30,010,Veracruz de Ignacio de la Llave,Altotonga,19.77627,-97.12733,centroide
+30011,30,011,Veracruz de Ignacio de la Llave,Alvarado,18.79995,-95.85034,centroide
+30012,30,012,Veracruz de Ignacio de la Llave,Amatitlán,18.43296,-95.68972,centroide
+30013,30,013,Veracruz de Ignacio de la Llave,Naranjos Amatlán,21.31317,-97.68539,centroide
+30014,30,014,Veracruz de Ignacio de la Llave,Amatlán de los Reyes,18.85975,-96.87617,centroide
+30015,30,015,Veracruz de Ignacio de la Llave,Angel R. Cabada,18.60202,-95.39233,centroide
+30016,30,016,Veracruz de Ignacio de la Llave,La Antigua,19.31005,-96.30902,centroide
+30017,30,017,Veracruz de Ignacio de la Llave,Apazapan,19.33823,-96.67004,centroide
+30018,30,018,Veracruz de Ignacio de la Llave,Aquila,18.78889,-97.32424,centroide
+30019,30,019,Veracruz de Ignacio de la Llave,Astacinga,18.56176,-97.10034,centroide
+30020,30,020,Veracruz de Ignacio de la Llave,Atlahuilco,18.67911,-97.10793,centroide
+30021,30,021,Veracruz de Ignacio de la Llave,Atoyac,18.92793,-96.79654,centroide
+30022,30,022,Veracruz de Ignacio de la Llave,Atzacan,18.94433,-97.07789,centroide
+30023,30,023,Veracruz de Ignacio de la Llave,Atzalan,19.90813,-97.11576,centroide
+30024,30,024,Veracruz de Ignacio de la Llave,Tlaltetela,19.28372,-96.93302,punto_interior
+30025,30,025,Veracruz de Ignacio de la Llave,Ayahualulco,19.4024,-97.1831,centroide
+30026,30,026,Veracruz de Ignacio de la Llave,Banderilla,19.58679,-96.94294,centroide
+30027,30,027,Veracruz de Ignacio de la Llave,Benito Juárez,20.81924,-98.17863,centroide
+30028,30,028,Veracruz de Ignacio de la Llave,Boca del Río,19.11741,-96.12101,centroide
+30029,30,029,Veracruz de Ignacio de la Llave,Calcahualco,19.11327,-97.17827,centroide
+30030,30,030,Veracruz de Ignacio de la Llave,Camerino Z. Mendoza,18.79043,-97.1634,centroide
+30031,30,031,Veracruz de Ignacio de la Llave,Carrillo Puerto,18.81662,-96.58192,centroide
+30032,30,032,Veracruz de Ignacio de la Llave,Catemaco,18.43474,-95.02576,centroide
+30033,30,033,Veracruz de Ignacio de la Llave,Cazones de Herrera,20.71445,-97.28548,centroide
+30034,30,034,Veracruz de Ignacio de la Llave,Cerro Azul,21.18737,-97.76923,centroide
+30035,30,035,Veracruz de Ignacio de la Llave,Citlaltépetl,21.34277,-97.88876,centroide
+30036,30,036,Veracruz de Ignacio de la Llave,Coacoatzintla,19.67621,-96.9498,centroide
+30037,30,037,Veracruz de Ignacio de la Llave,Coahuitlán,20.26912,-97.7058,centroide
+30038,30,038,Veracruz de Ignacio de la Llave,Coatepec,19.44755,-96.93055,centroide
+30039,30,039,Veracruz de Ignacio de la Llave,Coatzacoalcos,18.13256,-94.39737,centroide
+30040,30,040,Veracruz de Ignacio de la Llave,Coatzintla,20.42746,-97.53741,centroide
+30041,30,041,Veracruz de Ignacio de la Llave,Coetzala,18.77541,-96.92152,centroide
+30042,30,042,Veracruz de Ignacio de la Llave,Colipa,19.93352,-96.70518,centroide
+30043,30,043,Veracruz de Ignacio de la Llave,Comapa,19.13917,-96.68554,centroide
+30044,30,044,Veracruz de Ignacio de la Llave,Córdoba,18.93237,-96.93846,centroide
+30045,30,045,Veracruz de Ignacio de la Llave,Cosamaloapan de Carpio,18.30207,-95.97234,centroide
+30046,30,046,Veracruz de Ignacio de la Llave,Cosautlán de Carvajal,19.33145,-96.96714,centroide
+30047,30,047,Veracruz de Ignacio de la Llave,Coscomatepec,19.05332,-97.08947,centroide
+30048,30,048,Veracruz de Ignacio de la Llave,Cosoleacaque,18.01624,-94.56807,centroide
+30049,30,049,Veracruz de Ignacio de la Llave,Cotaxtla,18.86269,-96.36619,centroide
+30050,30,050,Veracruz de Ignacio de la Llave,Coxquihui,20.21463,-97.5503,centroide
+30051,30,051,Veracruz de Ignacio de la Llave,Coyutla,20.33842,-97.66568,centroide
+30052,30,052,Veracruz de Ignacio de la Llave,Cuichapa,18.76756,-96.82091,centroide
+30053,30,053,Veracruz de Ignacio de la Llave,Cuitláhuac,18.78976,-96.73101,punto_interior
+30054,30,054,Veracruz de Ignacio de la Llave,Chacaltianguis,18.21342,-95.80714,centroide
+30055,30,055,Veracruz de Ignacio de la Llave,Chalma,21.19658,-98.33702,centroide
+30056,30,056,Veracruz de Ignacio de la Llave,Chiconamel,21.2538,-98.46718,centroide
+30057,30,057,Veracruz de Ignacio de la Llave,Chiconquiaco,19.7544,-96.77459,centroide
+30058,30,058,Veracruz de Ignacio de la Llave,Chicontepec,21.00325,-98.04062,centroide
+30059,30,059,Veracruz de Ignacio de la Llave,Chinameca,18.05296,-94.69893,centroide
+30060,30,060,Veracruz de Ignacio de la Llave,Chinampa de Gorostiza,21.37645,-97.66898,centroide
+30061,30,061,Veracruz de Ignacio de la Llave,Las Choapas,17.53584,-93.95724,centroide
+30062,30,062,Veracruz de Ignacio de la Llave,Chocamán,19.00061,-97.03953,centroide
+30063,30,063,Veracruz de Ignacio de la Llave,Chontla,21.38622,-97.97834,centroide
+30077,30,077,Veracruz de Ignacio de la Llave,Isla,18.08215,-95.5584,centroide
+30078,30,078,Veracruz de Ignacio de la Llave,Ixcatepec,21.2386,-98.021,centroide
+30079,30,079,Veracruz de Ignacio de la Llave,Ixhuacán de los Reyes,19.36557,-97.09227,centroide
+30080,30,080,Veracruz de Ignacio de la Llave,Ixhuatlán del Café,19.0374,-96.93083,centroide
+30081,30,081,Veracruz de Ignacio de la Llave,Ixhuatlancillo,18.88989,-97.16659,centroide
+30082,30,082,Veracruz de Ignacio de la Llave,Ixhuatlán del Sureste,17.98608,-94.39513,centroide
+30083,30,083,Veracruz de Ignacio de la Llave,Ixhuatlán de Madero,20.72305,-98.00998,centroide
+30084,30,084,Veracruz de Ignacio de la Llave,Ixmatlahuacan,18.4739,-95.88691,centroide
+30085,30,085,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,18.85057,-97.02901,centroide
+30086,30,086,Veracruz de Ignacio de la Llave,Jalacingo,19.76472,-97.29189,centroide
+30087,30,087,Veracruz de Ignacio de la Llave,Xalapa,19.54386,-96.88833,centroide
+30088,30,088,Veracruz de Ignacio de la Llave,Jalcomulco,19.33953,-96.7558,centroide
+30064,30,064,Veracruz de Ignacio de la Llave,Chumatlán,20.22281,-97.58507,centroide
+30065,30,065,Veracruz de Ignacio de la Llave,Emiliano Zapata,19.44,-96.73142,centroide
+30066,30,066,Veracruz de Ignacio de la Llave,Espinal,20.27593,-97.49682,centroide
+30067,30,067,Veracruz de Ignacio de la Llave,Filomeno Mata,20.20528,-97.69908,centroide
+30068,30,068,Veracruz de Ignacio de la Llave,Fortín,18.90215,-96.99007,centroide
+30069,30,069,Veracruz de Ignacio de la Llave,Gutiérrez Zamora,20.44637,-97.10959,centroide
+30070,30,070,Veracruz de Ignacio de la Llave,Hidalgotitlán,17.56095,-94.62484,centroide
+30071,30,071,Veracruz de Ignacio de la Llave,Huatusco,19.1368,-96.93977,centroide
+30072,30,072,Veracruz de Ignacio de la Llave,Huayacocotla,20.51771,-98.4676,centroide
+30073,30,073,Veracruz de Ignacio de la Llave,Hueyapan de Ocampo,18.19711,-95.15482,centroide
+30089,30,089,Veracruz de Ignacio de la Llave,Jáltipan,17.87042,-94.71507,centroide
+30090,30,090,Veracruz de Ignacio de la Llave,Jamapa,18.99968,-96.25323,centroide
+30091,30,091,Veracruz de Ignacio de la Llave,Jesús Carranza,17.41845,-94.90441,centroide
+30092,30,092,Veracruz de Ignacio de la Llave,Xico,19.44782,-97.05834,centroide
+30093,30,093,Veracruz de Ignacio de la Llave,Jilotepec,19.61119,-96.91648,centroide
+30094,30,094,Veracruz de Ignacio de la Llave,Juan Rodríguez Clara,17.98154,-95.36585,centroide
+30095,30,095,Veracruz de Ignacio de la Llave,Juchique de Ferrer,19.81894,-96.66164,centroide
+30096,30,096,Veracruz de Ignacio de la Llave,Landero y Coss,19.74402,-96.85384,centroide
+30097,30,097,Veracruz de Ignacio de la Llave,Lerdo de Tejada,18.65659,-95.50059,centroide
+30117,30,117,Veracruz de Ignacio de la Llave,Omealca,18.71203,-96.7032,centroide
+30118,30,118,Veracruz de Ignacio de la Llave,Orizaba,18.85586,-97.10481,centroide
+30074,30,074,Veracruz de Ignacio de la Llave,Huiloapan de Cuauhtémoc,18.81731,-97.1331,centroide
+30075,30,075,Veracruz de Ignacio de la Llave,Ignacio de la Llave,18.66546,-95.96351,centroide
+30076,30,076,Veracruz de Ignacio de la Llave,Ilamatlán,20.78128,-98.42648,centroide
+30098,30,098,Veracruz de Ignacio de la Llave,Magdalena,18.76721,-97.04619,centroide
+30099,30,099,Veracruz de Ignacio de la Llave,Maltrata,18.83653,-97.26566,centroide
+30100,30,100,Veracruz de Ignacio de la Llave,Manlio Fabio Altamirano,19.10487,-96.33945,centroide
+30101,30,101,Veracruz de Ignacio de la Llave,Mariano Escobedo,18.93297,-97.18385,centroide
+30102,30,102,Veracruz de Ignacio de la Llave,Martínez de la Torre,20.13355,-97.05103,centroide
+30103,30,103,Veracruz de Ignacio de la Llave,Mecatlán,20.20801,-97.65262,centroide
+30104,30,104,Veracruz de Ignacio de la Llave,Mecayapan,18.28919,-94.81604,centroide
+30105,30,105,Veracruz de Ignacio de la Llave,Medellín de Bravo,18.98828,-96.16191,centroide
+30106,30,106,Veracruz de Ignacio de la Llave,Miahuatlán,19.72404,-96.88145,centroide
+30109,30,109,Veracruz de Ignacio de la Llave,Misantla,19.96259,-96.88544,centroide
+30110,30,110,Veracruz de Ignacio de la Llave,Mixtla de Altamirano,18.59166,-96.97677,centroide
+30111,30,111,Veracruz de Ignacio de la Llave,Moloacán,17.98267,-94.28574,centroide
+30112,30,112,Veracruz de Ignacio de la Llave,Naolinco,19.63328,-96.84099,centroide
+30113,30,113,Veracruz de Ignacio de la Llave,Naranjal,18.79489,-96.95706,centroide
+30114,30,114,Veracruz de Ignacio de la Llave,Nautla,20.10702,-96.79325,centroide
+30115,30,115,Veracruz de Ignacio de la Llave,Nogales,18.82536,-97.199,centroide
+30119,30,119,Veracruz de Ignacio de la Llave,Otatitlán,18.16746,-96.03426,centroide
+30120,30,120,Veracruz de Ignacio de la Llave,Oteapan,18.00145,-94.66085,centroide
+30121,30,121,Veracruz de Ignacio de la Llave,Ozuluama de Mascareñas,21.72126,-97.84761,centroide
+30122,30,122,Veracruz de Ignacio de la Llave,Pajapan,18.20342,-94.67791,centroide
+30123,30,123,Veracruz de Ignacio de la Llave,Pánuco,22.11399,-98.25638,centroide
+30124,30,124,Veracruz de Ignacio de la Llave,Papantla,20.4109,-97.28633,centroide
+30125,30,125,Veracruz de Ignacio de la Llave,Paso del Macho,18.9427,-96.66301,centroide
+30126,30,126,Veracruz de Ignacio de la Llave,Paso de Ovejas,19.24637,-96.45005,centroide
+30127,30,127,Veracruz de Ignacio de la Llave,La Perla,18.9897,-97.19235,centroide
+30128,30,128,Veracruz de Ignacio de la Llave,Perote,19.52844,-97.2789,centroide
+30129,30,129,Veracruz de Ignacio de la Llave,Platón Sánchez,21.29478,-98.37572,centroide
+30130,30,130,Veracruz de Ignacio de la Llave,Playa Vicente,17.767,-95.64517,centroide
+30131,30,131,Veracruz de Ignacio de la Llave,Poza Rica de Hidalgo,20.53005,-97.43847,centroide
+30107,30,107,Veracruz de Ignacio de la Llave,Las Minas,19.70386,-97.1499,centroide
+30108,30,108,Veracruz de Ignacio de la Llave,Minatitlán,17.71138,-94.38869,centroide
+30116,30,116,Veracruz de Ignacio de la Llave,Oluta,17.90322,-94.89165,centroide
+30132,30,132,Veracruz de Ignacio de la Llave,Las Vigas de Ramírez,19.62228,-97.09478,centroide
+30133,30,133,Veracruz de Ignacio de la Llave,Pueblo Viejo,22.15806,-97.92481,centroide
+30134,30,134,Veracruz de Ignacio de la Llave,Puente Nacional,19.30133,-96.56567,centroide
+30135,30,135,Veracruz de Ignacio de la Llave,Rafael Delgado,18.79608,-97.1225,punto_interior
+30136,30,136,Veracruz de Ignacio de la Llave,Rafael Lucio,19.59959,-96.98483,centroide
+30137,30,137,Veracruz de Ignacio de la Llave,Los Reyes,18.67398,-97.04344,centroide
+30161,30,161,Veracruz de Ignacio de la Llave,Tempoal,21.56885,-98.38161,centroide
+30162,30,162,Veracruz de Ignacio de la Llave,Tenampa,19.2603,-96.84099,centroide
+30163,30,163,Veracruz de Ignacio de la Llave,Tenochtitlán,19.81451,-96.93921,centroide
+30164,30,164,Veracruz de Ignacio de la Llave,Teocelo,19.3738,-96.94157,centroide
+30165,30,165,Veracruz de Ignacio de la Llave,Tepatlaxco,19.04498,-96.85321,centroide
+30166,30,166,Veracruz de Ignacio de la Llave,Tepetlán,19.66861,-96.7733,centroide
+30167,30,167,Veracruz de Ignacio de la Llave,Tepetzintla,21.14866,-97.86306,centroide
+30168,30,168,Veracruz de Ignacio de la Llave,Tequila,18.7368,-97.04434,centroide
+30138,30,138,Veracruz de Ignacio de la Llave,Río Blanco,18.8445,-97.15092,centroide
+30139,30,139,Veracruz de Ignacio de la Llave,Saltabarranca,18.56197,-95.52137,centroide
+30169,30,169,Veracruz de Ignacio de la Llave,José Azueta,18.11412,-95.70209,centroide
+30170,30,170,Veracruz de Ignacio de la Llave,Texcatepec,20.62421,-98.30879,centroide
+30171,30,171,Veracruz de Ignacio de la Llave,Texhuacán,18.619,-97.03206,centroide
+30172,30,172,Veracruz de Ignacio de la Llave,Texistepec,17.78549,-94.79705,centroide
+30173,30,173,Veracruz de Ignacio de la Llave,Tezonapa,18.57975,-96.77611,centroide
+30174,30,174,Veracruz de Ignacio de la Llave,Tierra Blanca,18.54983,-96.28645,centroide
+30175,30,175,Veracruz de Ignacio de la Llave,Tihuatlán,20.6604,-97.5302,centroide
+30176,30,176,Veracruz de Ignacio de la Llave,Tlacojalpan,18.19606,-95.94649,centroide
+30140,30,140,Veracruz de Ignacio de la Llave,San Andrés Tenejapan,18.77226,-97.09302,centroide
+30141,30,141,Veracruz de Ignacio de la Llave,San Andrés Tuxtla,18.46718,-95.22222,centroide
+30142,30,142,Veracruz de Ignacio de la Llave,San Juan Evangelista,17.76598,-95.16202,centroide
+30143,30,143,Veracruz de Ignacio de la Llave,Santiago Tuxtla,18.39932,-95.39983,centroide
+30144,30,144,Veracruz de Ignacio de la Llave,Sayula de Alemán,17.7247,-94.9459,centroide
+30145,30,145,Veracruz de Ignacio de la Llave,Soconusco,18.00249,-94.83465,centroide
+30146,30,146,Veracruz de Ignacio de la Llave,Sochiapa,19.17321,-96.92232,centroide
+30147,30,147,Veracruz de Ignacio de la Llave,Soledad Atzompa,18.7069,-97.18624,centroide
+30148,30,148,Veracruz de Ignacio de la Llave,Soledad de Doblado,19.04892,-96.45318,centroide
+30149,30,149,Veracruz de Ignacio de la Llave,Soteapan,18.23698,-94.9008,centroide
+30150,30,150,Veracruz de Ignacio de la Llave,Tamalín,21.51528,-97.63773,centroide
+30151,30,151,Veracruz de Ignacio de la Llave,Tamiahua,21.32399,-97.49646,centroide
+30152,30,152,Veracruz de Ignacio de la Llave,Tampico Alto,21.93618,-97.77842,centroide
+30153,30,153,Veracruz de Ignacio de la Llave,Tancoco,21.26297,-97.77894,centroide
+30154,30,154,Veracruz de Ignacio de la Llave,Tantima,21.41374,-97.85398,punto_interior
+30155,30,155,Veracruz de Ignacio de la Llave,Tantoyuca,21.38897,-98.17126,centroide
+30156,30,156,Veracruz de Ignacio de la Llave,Tatatila,19.71157,-97.08419,centroide
+30157,30,157,Veracruz de Ignacio de la Llave,Castillo de Teayo,20.73194,-97.66909,centroide
+30158,30,158,Veracruz de Ignacio de la Llave,Tecolutla,20.38558,-97.02528,centroide
+30159,30,159,Veracruz de Ignacio de la Llave,Tehuipango,18.52987,-97.05242,centroide
+30160,30,160,Veracruz de Ignacio de la Llave,Álamo Temapache,20.97115,-97.71021,centroide
+30177,30,177,Veracruz de Ignacio de la Llave,Tlacolulan,19.70186,-97.00468,centroide
+30178,30,178,Veracruz de Ignacio de la Llave,Tlacotalpan,18.5337,-95.62298,centroide
+30179,30,179,Veracruz de Ignacio de la Llave,Tlacotepec de Mejía,19.18329,-96.78128,centroide
+30180,30,180,Veracruz de Ignacio de la Llave,Tlachichilco,20.61155,-98.18534,centroide
+30181,30,181,Veracruz de Ignacio de la Llave,Tlalixcoyan,18.75498,-96.16952,centroide
+30182,30,182,Veracruz de Ignacio de la Llave,Tlalnelhuayocan,19.54111,-96.98304,centroide
+30183,30,183,Veracruz de Ignacio de la Llave,Tlapacoyan,20.02357,-97.17443,centroide
+30184,30,184,Veracruz de Ignacio de la Llave,Tlaquilpa,18.60941,-97.10487,centroide
+30196,30,196,Veracruz de Ignacio de la Llave,Yanga,18.82647,-96.79964,centroide
+30197,30,197,Veracruz de Ignacio de la Llave,Yecuatla,19.84817,-96.77342,centroide
+30198,30,198,Veracruz de Ignacio de la Llave,Zacualpan,20.49544,-98.34407,centroide
+30199,30,199,Veracruz de Ignacio de la Llave,Zaragoza,17.95048,-94.63868,centroide
+30200,30,200,Veracruz de Ignacio de la Llave,Zentla,19.06717,-96.73383,centroide
+30201,30,201,Veracruz de Ignacio de la Llave,Zongolica,18.64926,-96.92549,centroide
+30202,30,202,Veracruz de Ignacio de la Llave,Zontecomatlán de López y Fuentes,20.73433,-98.30312,centroide
+30203,30,203,Veracruz de Ignacio de la Llave,Zozocolco de Hidalgo,20.13394,-97.55857,centroide
+30204,30,204,Veracruz de Ignacio de la Llave,Agua Dulce,18.08487,-94.16076,centroide
+30205,30,205,Veracruz de Ignacio de la Llave,El Higo,21.74927,-98.41892,centroide
+30185,30,185,Veracruz de Ignacio de la Llave,Tlilapan,18.7944,-97.07733,centroide
+30186,30,186,Veracruz de Ignacio de la Llave,Tomatlán,19.02186,-96.99685,centroide
+30187,30,187,Veracruz de Ignacio de la Llave,Tonayán,19.72353,-96.92141,centroide
+30188,30,188,Veracruz de Ignacio de la Llave,Totutla,19.23232,-96.93981,punto_interior
+30189,30,189,Veracruz de Ignacio de la Llave,Tuxpan,20.93479,-97.41179,centroide
+30190,30,190,Veracruz de Ignacio de la Llave,Tuxtilla,18.1879,-95.88014,centroide
+30191,30,191,Veracruz de Ignacio de la Llave,Ursulo Galván,19.43762,-96.38778,centroide
+30192,30,192,Veracruz de Ignacio de la Llave,Vega de Alatorre,19.97684,-96.63426,centroide
+30193,30,193,Veracruz de Ignacio de la Llave,Veracruz,19.18583,-96.22166,centroide
+30194,30,194,Veracruz de Ignacio de la Llave,Villa Aldama,19.65195,-97.20293,centroide
+30195,30,195,Veracruz de Ignacio de la Llave,Xoxocotla,18.63267,-97.16358,centroide
+30206,30,206,Veracruz de Ignacio de la Llave,Nanchital de Lázaro Cárdenas del Río,18.06277,-94.39136,centroide
+30207,30,207,Veracruz de Ignacio de la Llave,Tres Valles,18.30277,-96.1685,centroide
+30208,30,208,Veracruz de Ignacio de la Llave,Carlos A. Carrillo,18.32679,-95.71866,centroide
+30209,30,209,Veracruz de Ignacio de la Llave,Tatahuicapan de Juárez,18.36833,-94.78737,centroide
+30210,30,210,Veracruz de Ignacio de la Llave,Uxpanapa,17.28083,-94.36136,centroide
+30211,30,211,Veracruz de Ignacio de la Llave,San Rafael,20.21729,-96.91522,centroide
+30212,30,212,Veracruz de Ignacio de la Llave,Santiago Sochiapan,17.6251,-95.66494,centroide
+31001,31,001,Yucatán,Abalá,20.6552,-89.65038,centroide
+31002,31,002,Yucatán,Acanceh,20.82449,-89.44744,centroide
+31003,31,003,Yucatán,Akil,20.26206,-89.34838,centroide
+31004,31,004,Yucatán,Baca,21.13446,-89.39941,centroide
+31005,31,005,Yucatán,Bokobá,21.00051,-89.17564,centroide
+31006,31,006,Yucatán,Buctzotz,21.22177,-88.64962,centroide
+31016,31,016,Yucatán,Chacsinkín,20.19371,-89.01828,centroide
+31017,31,017,Yucatán,Chankom,20.49656,-88.56928,centroide
+31018,31,018,Yucatán,Chapab,20.49854,-89.48608,centroide
+31019,31,019,Yucatán,Chemax,20.76025,-87.82449,centroide
+31007,31,007,Yucatán,Cacalchén,20.98026,-89.25129,centroide
+31008,31,008,Yucatán,Calotmul,21.01412,-88.12445,centroide
+31009,31,009,Yucatán,Cansahcab,21.16574,-89.0732,centroide
+31010,31,010,Yucatán,Cantamayec,20.42533,-89.04935,centroide
+31011,31,011,Yucatán,Celestún,20.88945,-90.29962,centroide
+31012,31,012,Yucatán,Cenotillo,21.03071,-88.58078,centroide
+31013,31,013,Yucatán,Conkal,21.08211,-89.51377,centroide
+31014,31,014,Yucatán,Cuncunul,20.62402,-88.34806,centroide
+31015,31,015,Yucatán,Cuzamá,20.71915,-89.34528,centroide
+31020,31,020,Yucatán,Chicxulub Pueblo,21.15073,-89.52674,centroide
+31021,31,021,Yucatán,Chichimilá,20.43709,-88.18155,centroide
+31022,31,022,Yucatán,Chikindzonot,20.27386,-88.52659,centroide
+31023,31,023,Yucatán,Chocholá,20.73,-89.84873,centroide
+31024,31,024,Yucatán,Chumayel,20.47147,-89.28073,centroide
+31049,31,049,Yucatán,Mayapán,20.49116,-89.18591,centroide
+31050,31,050,Yucatán,Mérida,20.98473,-89.63942,centroide
+31025,31,025,Yucatán,Dzán,20.40216,-89.44465,centroide
+31026,31,026,Yucatán,Dzemul,21.25593,-89.34249,centroide
+31027,31,027,Yucatán,Dzidzantún,21.29136,-89.02506,centroide
+31028,31,028,Yucatán,Dzilam de Bravo,21.43361,-88.66838,centroide
+31029,31,029,Yucatán,Dzilam González,21.33178,-88.73537,centroide
+31030,31,030,Yucatán,Dzitás,20.83547,-88.5336,centroide
+31031,31,031,Yucatán,Dzoncauich,21.08422,-88.83979,centroide
+31032,31,032,Yucatán,Espita,21.02121,-88.35708,centroide
+31033,31,033,Yucatán,Halachó,20.56534,-90.21682,centroide
+31034,31,034,Yucatán,Hocabá,20.80753,-89.24554,centroide
+31035,31,035,Yucatán,Hoctún,20.87602,-89.15922,centroide
+31036,31,036,Yucatán,Homún,20.68104,-89.25207,centroide
+31037,31,037,Yucatán,Huhí,20.69581,-89.13151,centroide
+31038,31,038,Yucatán,Hunucmá,21.0724,-89.98305,centroide
+31039,31,039,Yucatán,Ixil,21.23771,-89.47349,centroide
+31040,31,040,Yucatán,Izamal,20.91568,-88.98681,centroide
+31041,31,041,Yucatán,Kanasín,20.91946,-89.53855,centroide
+31042,31,042,Yucatán,Kantunil,20.75982,-88.98354,centroide
+31055,31,055,Yucatán,Opichén,20.55128,-89.84671,centroide
+31056,31,056,Yucatán,Oxkutzcab,20.14717,-89.52254,centroide
+31057,31,057,Yucatán,Panabá,21.35378,-88.3088,centroide
+31058,31,058,Yucatán,Peto,20.07749,-88.82792,centroide
+31043,31,043,Yucatán,Kaua,20.59963,-88.43751,centroide
+31059,31,059,Yucatán,Progreso,21.24537,-89.68216,punto_interior
+31044,31,044,Yucatán,Kinchil,20.85177,-90.05088,centroide
+31045,31,045,Yucatán,Kopomá,20.64155,-89.89896,centroide
+31046,31,046,Yucatán,Mama,20.50261,-89.38335,centroide
+31047,31,047,Yucatán,Maní,20.38397,-89.36899,centroide
+31048,31,048,Yucatán,Maxcanú,20.62194,-90.06973,centroide
+31051,31,051,Yucatán,Mocochá,21.13243,-89.4542,centroide
+31052,31,052,Yucatán,Motul,21.14383,-89.27802,centroide
+31053,31,053,Yucatán,Muna,20.45329,-89.73825,centroide
+31054,31,054,Yucatán,Muxupip,21.05104,-89.3238,centroide
+31060,31,060,Yucatán,Quintana Roo,20.84269,-88.63583,centroide
+31061,31,061,Yucatán,Río Lagartos,21.54723,-88.0845,centroide
+31062,31,062,Yucatán,Sacalum,20.52877,-89.61902,centroide
+31064,31,064,Yucatán,Sanahcat,20.76412,-89.21019,centroide
+31065,31,065,Yucatán,San Felipe,21.49391,-88.31455,centroide
+31063,31,063,Yucatán,Samahil,20.84075,-89.91775,centroide
+31066,31,066,Yucatán,Santa Elena,20.2683,-89.72648,centroide
+31067,31,067,Yucatán,Seyé,20.841,-89.37086,centroide
+31100,31,100,Yucatán,Ucú,21.06296,-89.77989,centroide
+31101,31,101,Yucatán,Umán,20.85316,-89.76461,centroide
+31102,31,102,Yucatán,Valladolid,20.63837,-88.10839,centroide
+31103,31,103,Yucatán,Xocchel,20.8052,-89.12383,centroide
+31104,31,104,Yucatán,Yaxcabá,20.48064,-88.76971,centroide
+31068,31,068,Yucatán,Sinanché,21.2704,-89.19866,centroide
+31069,31,069,Yucatán,Sotuta,20.60746,-88.98803,centroide
+31070,31,070,Yucatán,Sucilá,21.20966,-88.37184,centroide
+31071,31,071,Yucatán,Sudzal,20.78449,-88.8321,punto_interior
+31072,31,072,Yucatán,Suma,21.10419,-89.15125,centroide
+31073,31,073,Yucatán,Tahdziú,20.24778,-88.90469,centroide
+31074,31,074,Yucatán,Tahmek,20.89468,-89.28563,centroide
+31075,31,075,Yucatán,Teabo,20.37731,-89.22147,centroide
+31076,31,076,Yucatán,Tecoh,20.66169,-89.45734,centroide
+31077,31,077,Yucatán,Tekal de Venegas,21.02193,-88.84829,centroide
+31078,31,078,Yucatán,Tekantó,21.00616,-89.10193,centroide
+31079,31,079,Yucatán,Tekax,19.93223,-89.30075,centroide
+31080,31,080,Yucatán,Tekit,20.57079,-89.27298,centroide
+31081,31,081,Yucatán,Tekom,20.49303,-88.39581,centroide
+31082,31,082,Yucatán,Telchac Pueblo,21.21748,-89.25571,centroide
+31083,31,083,Yucatán,Telchac Puerto,21.31298,-89.27743,centroide
+31084,31,084,Yucatán,Temax,21.16703,-88.87354,centroide
+31085,31,085,Yucatán,Temozón,20.89859,-88.06446,centroide
+31086,31,086,Yucatán,Tepakán,21.06803,-89.00248,centroide
+31087,31,087,Yucatán,Tetiz,20.9562,-90.05809,centroide
+31088,31,088,Yucatán,Teya,21.06564,-89.0661,centroide
+31089,31,089,Yucatán,Ticul,20.36039,-89.56129,centroide
+31090,31,090,Yucatán,Timucuy,20.76612,-89.53564,centroide
+31091,31,091,Yucatán,Tinum,20.72663,-88.5084,centroide
+31092,31,092,Yucatán,Tixcacalcupul,20.39167,-88.32315,centroide
+31093,31,093,Yucatán,Tixkokob,20.97874,-89.37604,centroide
+31094,31,094,Yucatán,Tixmehuac,20.24682,-89.08695,centroide
+31095,31,095,Yucatán,Tixpéhual,20.96347,-89.46454,centroide
+31096,31,096,Yucatán,Tizimín,21.2572,-87.84787,centroide
+31097,31,097,Yucatán,Tunkás,20.88623,-88.74681,centroide
+31098,31,098,Yucatán,Tzucacab,19.93804,-89.04679,centroide
+31099,31,099,Yucatán,Uayma,20.78824,-88.31758,punto_interior
+31105,31,105,Yucatán,Yaxkukul,21.05726,-89.44382,centroide
+31106,31,106,Yucatán,Yobaín,21.28819,-89.12039,centroide
+32001,32,001,Zacatecas,Apozol,21.47235,-103.07381,centroide
+32002,32,002,Zacatecas,Apulco,21.46699,-102.69188,centroide
+32003,32,003,Zacatecas,Atolinga,21.78651,-103.44658,centroide
+32004,32,004,Zacatecas,Benito Juárez,21.49563,-103.5818,centroide
+32005,32,005,Zacatecas,Calera,22.9569,-102.74682,centroide
+32006,32,006,Zacatecas,Cañitas de Felipe Pescador,23.57733,-102.73261,centroide
+32007,32,007,Zacatecas,Concepción del Oro,24.45323,-101.24128,centroide
+32008,32,008,Zacatecas,Cuauhtémoc,22.44873,-102.39019,centroide
+32009,32,009,Zacatecas,Chalchihuites,23.41807,-103.91039,centroide
+32010,32,010,Zacatecas,Fresnillo,23.23683,-102.99594,centroide
+32011,32,011,Zacatecas,Trinidad García de la Cadena,21.21692,-103.5032,centroide
+32012,32,012,Zacatecas,Genaro Codina,22.47795,-102.55919,centroide
+32015,32,015,Zacatecas,El Plateado de Joaquín Amaro,21.99905,-103.05009,centroide
+32016,32,016,Zacatecas,General Pánfilo Natera,22.69016,-102.11998,centroide
+32017,32,017,Zacatecas,Guadalupe,22.7802,-102.40762,centroide
+32018,32,018,Zacatecas,Huanusco,21.77208,-102.92786,centroide
+32019,32,019,Zacatecas,Jalpa,21.62368,-102.99829,centroide
+32020,32,020,Zacatecas,Jerez,22.72548,-102.99197,centroide
+32021,32,021,Zacatecas,Jiménez del Teul,23.17521,-103.95333,centroide
+32022,32,022,Zacatecas,Juan Aldama,24.29427,-103.30318,centroide
+32023,32,023,Zacatecas,Juchipila,21.37671,-103.12408,centroide
+32024,32,024,Zacatecas,Loreto,22.28458,-101.95881,centroide
+32025,32,025,Zacatecas,Luis Moya,22.4343,-102.22556,centroide
+32026,32,026,Zacatecas,Mazapil,24.35192,-101.9228,centroide
+32027,32,027,Zacatecas,Melchor Ocampo,24.91536,-101.99995,centroide
+32028,32,028,Zacatecas,Mezquital del Oro,21.19455,-103.33376,centroide
+32029,32,029,Zacatecas,Miguel Auza,24.11737,-103.48838,centroide
+32030,32,030,Zacatecas,Momax,21.93903,-103.24809,centroide
+32031,32,031,Zacatecas,Monte Escobedo,22.37506,-103.46188,centroide
+32032,32,032,Zacatecas,Morelos,22.85246,-102.67288,centroide
+32033,32,033,Zacatecas,Moyahua de Estrada,21.19863,-103.16431,centroide
+32034,32,034,Zacatecas,Nochistlán de Mejía,21.4174,-102.85951,centroide
+32035,32,035,Zacatecas,Noria de Ángeles,22.3967,-101.91555,centroide
+32036,32,036,Zacatecas,Ojocaliente,22.56838,-102.21644,centroide
+32037,32,037,Zacatecas,Pánuco,22.99132,-102.47571,centroide
+32038,32,038,Zacatecas,Pinos,22.26902,-101.5288,centroide
+32039,32,039,Zacatecas,Río Grande,23.78296,-103.03186,centroide
+32040,32,040,Zacatecas,Sain Alto,23.5632,-103.23993,centroide
+32057,32,057,Zacatecas,Trancoso,22.75563,-102.312,centroide
+32013,32,013,Zacatecas,General Enrique Estrada,23.0155,-102.78785,centroide
+32014,32,014,Zacatecas,General Francisco R. Murguía,24.13745,-102.8116,centroide
+32041,32,041,Zacatecas,El Salvador,24.44966,-100.90471,centroide
+32042,32,042,Zacatecas,Sombrerete,23.64016,-103.61478,centroide
+32043,32,043,Zacatecas,Susticacán,22.6313,-103.19398,centroide
+32044,32,044,Zacatecas,Tabasco,21.93434,-102.93311,centroide
+32045,32,045,Zacatecas,Tepechitlán,21.62446,-103.35673,centroide
+32046,32,046,Zacatecas,Tepetongo,22.44411,-103.13684,centroide
+32047,32,047,Zacatecas,Teúl de González Ortega,21.36371,-103.45325,centroide
+32048,32,048,Zacatecas,Tlaltenango de Sánchez Román,21.78479,-103.22719,centroide
+32049,32,049,Zacatecas,Valparaíso,22.779,-103.75282,centroide
+32050,32,050,Zacatecas,Vetagrande,22.84805,-102.48264,centroide
+32051,32,051,Zacatecas,Villa de Cos,23.60484,-102.17637,centroide
+32052,32,052,Zacatecas,Villa García,22.12966,-101.89236,centroide
+32053,32,053,Zacatecas,Villa González Ortega,22.55187,-101.95373,centroide
+32054,32,054,Zacatecas,Villa Hidalgo,22.40736,-101.71432,centroide
+32055,32,055,Zacatecas,Villanueva,22.29827,-102.85151,centroide
+32056,32,056,Zacatecas,Zacatecas,22.73574,-102.67807,centroide
+32058,32,058,Zacatecas,Santa María de la Paz,21.52254,-103.3439,centroide
