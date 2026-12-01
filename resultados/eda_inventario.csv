@@ -1,0 +1,11 @@
+carpeta,archivo,MB,líneas
+data,atlas.json,0.9,
+nodos,Catálogo NodosP Sistema Eléctrico Nacional (v2026-08-19).xlsx,0.3,
+nodos,Catálogo NodosP Sistema Eléctrico Nacional (v2026-09-23).xlsx,0.3,
+nodos,Catálogo NodosP Sistema Eléctrico Nacional (v2026-10-23) (1).xlsx,0.3,
+precios,PreciosMargLocales SIN MDA Mes Ago01 v2026 09 03_08 00 01.csv,55.5,884528.0
+precios,PreciosMargLocales SIN MDA Mes Ago02 v2026 09 03_08 00 01.csv,59.3,943496.0
+precios,PreciosMargLocales SIN MDA Mes Oct01 v2026 11 03_08 00 01.csv,57.6,885008.0
+precios,PreciosMargLocales SIN MDA Mes Oct02 v2026 11 03_08 00 01.csv,60.7,944264.0
+precios,PreciosMargLocales SIN MDA Mes Sep01 v2026 10 03_08 00 01.csv,56.9,884648.0
+precios,PreciosMargLocales SIN MDA Mes Sep02 v2026 10 03_08 00 01.csv,57.1,884888.0

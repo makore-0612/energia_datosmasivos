@@ -1,0 +1,39 @@
+tabla,columna,tipos,nulos,vacíos,distintos,más frecuentes
+P,nombre,str,0,0,537,"C.C.C. Centro (Huexca) (1), Parque Solar Xoxocotla (1), Energía Renovable de C (1)"
+P,lat,NoneType,537,0,0,
+P,lon,NoneType,537,0,0,
+P,capacidad_mw,int,0,0,203,"30 (36), 1 (25), 2 (16)"
+P,tecnologia,str,0,0,13,"pv (84), cc (78), wind (67)"
+P,calidad_ubicacion,str,0,0,3,"h (286), l (167), m (84)"
+P,campo_6,int,0,0,10,"2 (118), 1 (105), 5 (97)"
+P,propietario,str,0,197,80," (197), CFE (153), Cox (ex-Iberdrola) (23)"
+P,esquema,str,0,181,3,"Legado (239),  (181), MEM (117)"
+P,anio,int,0,0,69,"0 (226), 2019 (46), 2018 (29)"
+P,subestacion,str,0,4,326,"Orión (13), Juchitán (12), Santo Domingo (11)"
+P,distancia_km,float,4,0,87,"0.0 (192), 1.2 (28), 0.5 (20)"
+P,lat_2,NoneType,537,0,0,
+P,lon_2,NoneType,537,0,0,
+P,zona,str,0,0,111,"Tehuantepec (30), Aguascalientes (18), La Paz (15)"
+P,division,str,0,12,18,"Golfo Norte (70), Norte (59), Bajío (54)"
+H,nombre,str,0,0,464,"Jilotepec Potencia (2), Apasco (2), El Salto (2)"
+H,lat,NoneType,471,0,0,
+H,lon,NoneType,471,0,0,
+H,tension_kv,int,0,0,2,"230 (326), 400 (145)"
+H,capacidad_mva,int,0,0,74,"0 (174), 200 (38), 225 (32)"
+H,campo_5,int,0,0,107,"0 (342), 1 (4), 220 (4)"
+H,campo_6,float,174,0,44,"0.0 (247), 0.16 (2), 0.31 (2)"
+H,campo_7,int,0,0,9,"2 (98), 1 (79), 0 (76)"
+H,zona,str,0,0,115,"Cananea-Nacozari (14), Monterrey II (12), Mexicali (12)"
+H,division,str,0,3,18,"Noroeste (58), Golfo Norte (54), Norte (45)"
+R,region,str,0,0,10,"Oriental (1), Occidental (1), Central (1)"
+R,valor_1,int,0,0,9,"4730 (2), 19365 (1), 15122 (1)"
+R,valor_2,int,0,0,10,"20762 (1), 22885 (1), 12840 (1)"
+R,lat,float,0,0,10,"18.642 (1), 20.81 (1), 19.382 (1)"
+R,lon,float,0,0,10,"-97.04 (1), -101.706 (1), -99.243 (1)"
+R,valor_5,float,1,0,9,"1.04 (1), 0.73 (1), 0.74 (1)"
+R,valor_6,int,0,0,10,"18686 (1), 20596 (1), 11556 (1)"
+Z,zona,str,0,0,130,"Santa Rosalía (1), Guerrero Negro (1), Altamirano (1)"
+Z,region,str,0,0,10,"Occidental (28), Oriental (26), Central (21)"
+Z,lat,float,0,0,130,"26.6809 (1), 26.5746 (1), 18.3956 (1)"
+Z,lon,float,0,0,130,"-109.1315 (1), -111.8091 (1), -100.5504 (1)"
+Z,valor_5,int,0,0,33,"22 (10), 13 (9), 10 (8)"

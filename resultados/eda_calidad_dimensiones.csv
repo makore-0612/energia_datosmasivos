@@ -1,0 +1,15 @@
+dimensión,fuente,resultado medido,diagnóstico
+Completitud,precios,0 nulos; 2 nodos sin todas las horas (altas recientes),Sin problema
+Completitud,catálogo,"152 nodos sin precio, todos fuera del SIN o sin centro de control asignado",Sin problema
+Completitud,atlas,0 de 537 centrales y 0 de 471 subestaciones con coordenadas,Problema
+Unicidad,precios,0 filas duplicadas,Sin problema
+Unicidad,atlas,7 subestaciones con nombre repetido,Parcial
+Validez,precios,"|PML - (E + L + C)| máximo de 0.02 $/MWh (redondeo); 5,204 precios negativos, válidos en un mercado nodal",Sin problema
+Consistencia,precios,componente de energía única por hora en todo el SIN,Sin problema
+Consistencia,catálogo,jerarquía sin conflictos entre niveles salvo los de la Tabla 3.3; 3 versiones casi idénticas,Sin problema
+Consistencia,atlas,26.2 % de puntos de zona lejos de su centro; 8.5 % de subestaciones con división distinta a la de su zona,Problema
+Integridad referencial,precios y catálogo,2459 de 2459 nodos con precio están en el catálogo,Sin problema
+Integridad referencial,catálogo y atlas,se unen por zona de distribución y por región; por nombre de subestación solo en parte (Sección 11),Parcial
+Oportunidad,precios,tres meses (agosto a octubre de 2026) del mercado de un día en adelanto,Parcial
+Trazabilidad,precios y catálogo,archivos oficiales del CENACE con fecha de creación en el encabezado,Sin problema
+Trazabilidad,atlas,origen y significado de los campos no documentados,Problema
