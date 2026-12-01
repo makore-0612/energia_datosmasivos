@@ -1,0 +1,5 @@
+escenario,nodos,horas,exacto: GB de la matriz,exacto: minutos,LSH: MB de firmas,LSH: GB de pares candidatos,LSH: minutos,exacto / LSH en operaciones
+"actual: 3 meses, nodos completos",2457,2208,0.0483,0.0032,0.1179,0.0046,0.0007,4.8919
+"un año, nodos del SIN",2457,8760,0.0483,0.0128,0.1179,0.0046,0.0026,4.8919
+"un año, todos los nodos del catálogo",2611,8760,0.0545,0.0145,0.1253,0.0052,0.0028,5.1229
+"hipotético: un año, 100,000 nodos",100000,8760,80.0,21.2336,4.8,7.7038,1.1039,19.2348
