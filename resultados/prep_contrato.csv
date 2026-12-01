@@ -1,0 +1,9 @@
+archivo,filas,MB,columnas del contrato,tipos y unicidad,menor a 100 MB
+precios.parquet,5426784,88.26,True,True,True
+matriz_nodal.parquet,2208,29.46,True,True,True
+matriz_congestion.parquet,2208,22.77,True,True,True
+matriz_pml.parquet,2208,30.96,True,True,True
+clases_gemelos.csv,2457,0.08,True,True,True
+canastas.parquet,2208,0.08,True,True,True
+atributos_nodos.csv,2459,1.25,True,True,True
+catalogo.parquet,2611,0.1,True,True,True

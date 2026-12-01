@@ -1,0 +1,7 @@
+umbral,método,clases,aislados,clase mayor,peor correlación mínima interna,ARI entre métodos
+0.99,componentes conexas,111,47,1111,0.0873,0.081
+0.99,enlace completo,280,61,100,0.99,0.081
+0.995,componentes conexas,174,82,624,0.4935,0.1426
+0.995,enlace completo,382,117,75,0.9951,0.1426
+0.999,componentes conexas,414,234,175,0.8989,0.3269
+0.999,enlace completo,697,299,52,0.999,0.3269
