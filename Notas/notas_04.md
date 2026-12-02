@@ -2,7 +2,7 @@
 
 Notebook: [`notebooks/04_co_congestion.ipynb`](../notebooks/04_co_congestion.ipynb). Implementaciones propias en [`src/algoritmos_frecuentes.py`](../src/algoritmos_frecuentes.py) y pruebas en [`tests/test_frecuentes.py`](../tests/test_frecuentes.py). Figuras en `figuras/cong/` y tablas en `resultados/cong_*.csv`.
 
-> **Estado:** ejecutado con los datos definitivos de la Fase 1 (`data/procesados/`, commit «Fase 1»). Usa `src/utils_energia.py` para leer y guardar, y el PageRank propio de `src/algoritmos_similitud.py`, validado contra networkx.
+> **Estado:** ejecutado con los datos definitivos de la Fase 1 (`data/procesados/`, commit «Fase 1»). Usa `src/utils_energia.py` para leer y guardar, y el PageRank propio de `src/algoritmos_similitud.py`, validado contra networkx. La Sección 7 usa las columnas `atlas_*` que agrega el notebook 02 (Sección 7.3).
 
 ### Qué se hace
 
@@ -24,6 +24,9 @@ Responde la pregunta de la Fase 2b: qué nodos se congestionan juntos. Cada hora
 | Signos mezclados | Regla con ítems de signo contrario: la huella de una restricción entre dos zonas. |
 | Grafo de co-congestión | Vértices: ítems. Aristas: pares frecuentes con lift > 1, con peso igual al lift. |
 | Modularidad, NMI | Calidad de una partición en comunidades; información mutua normalizada entre dos particiones. |
+| Saturación aproximada (atlas) | MW ÷ (MVA × 0.9) de una división o región del atlas: mayor que 1, zona que tiende a exportar; cercana a 0, centro de carga. |
+| Correlación de Spearman | Correlación entre los rangos de dos variables; mide si el orden coincide, sin suponer una relación lineal. |
+| FP-Growth paralelo (PFP) | Versión de FP-Growth que usa Spark: reparte las canastas en particiones según sus ítems y construye un FP-tree en cada una. |
 
 ### Qué se encontró
 
@@ -35,10 +38,14 @@ Con soporte de 2 % y confianza de al menos 0.5 hay 59,986 reglas con lift > 1. L
 
 El grafo tiene 184 ítems y 1,745 aristas. Louvain encuentra 10 comunidades con modularidad 0.833; nueve de ellas son de un solo signo. Se parecen más al CCR (ARI 0.512, NMI 0.719) que a la región de transmisión (0.372) o a la zona de carga (0.313). El PageRank propio converge en 97 iteraciones y difiere de networkx en a lo más 8.6 × 10⁻¹². Los ítems de mayor PageRank son negativos en el noreste (Reynosa, Monterrey) y positivos en el oriente (Puebla, Veracruz) (Sección 6).
 
+Frente al atlas, la centralidad sumada por división crece con el tamaño de la división (Spearman de 0.68 con los MVA y 0.69 con los MW, p < 0.01), no con su saturación (0.29, p = 0.27). Por signo la dirección es la esperada: el PageRank negativo sube con la saturación (0.28) y el positivo baja (−0.11); por región, 0.45 y −0.71, pero con 7 regiones ninguna es significativa (p = 0.31 y 0.07). Uno por uno, Golfo Norte y Norte (saturación 1.25 y 1.35) solo tienen ítems negativos, Oriente y Centro Sur (0.81 y 0.50) solo positivos, y la excepción es Sureste (2.18), con ítems positivos por ser el paso del corredor hacia la península. Noroeste tiene saturación de 0.87: su restricción está en las líneas, que el atlas no mide (Sección 7).
+
 Entre meses los pares frecuentes se parecen poco (Jaccard de 0.04 a 0.13). De los 4,082 pares frecuentes de octubre, 3,087 son nuevos, sobre todo entre la región Central y Querétaro (Sección 8).
+
+FP-Growth de Spark (`pyspark` 4.1.2 en modo local) da los mismos itemsets de tamaño ≤ 4 que `mlxtend` y las mismas reglas que la implementación propia (6,089 con soporte de 3 % y 22,808 con 2 %, con antecedente de hasta 3 ítems y lift > 1), con diferencia nula en confianza y lift. Como no tiene tamaño máximo, con soporte de 2 % encuentra 290,527 itemsets de hasta 18 ítems, y los calcula en menos de 4 segundos, contra unos 26 de `mlxtend` solo para los de tamaño ≤ 4 (Sección 9).
 
 ### Qué sigue
 
-- Sección 7 (comparación con el atlas), cuando `atributos_nodos.csv` traiga los atributos del atlas por división.
+Los resultados están escritos para el reporte en `reporte/secciones/resultados_cong.tex` (texto, tres figuras y dos tablas, con el identificador de trazabilidad de cada cifra como comentario). Queda, de forma opcional:
+
 - Sensibilidad de las canastas a p80 y p95, y al umbral de horas sistémicas.
-- Escribir `reporte/secciones/resultados_cong.tex`.

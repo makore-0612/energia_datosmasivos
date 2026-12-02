@@ -1,0 +1,37 @@
+nivel,métrica,atlas,n,rho,p
+división,PageRank total,saturación,16,0.2948,0.2676
+división,PageRank total,MVA,16,0.683,0.0035
+división,PageRank total,MW,16,0.6934,0.0029
+división,PageRank de ítems +,saturación,16,-0.1075,0.692
+división,PageRank de ítems +,MVA,16,0.2733,0.3058
+división,PageRank de ítems +,MW,16,0.1412,0.6019
+división,PageRank de ítems −,saturación,16,0.278,0.2971
+división,PageRank de ítems −,MVA,16,0.465,0.0696
+división,PageRank de ítems −,MW,16,0.5623,0.0234
+división,fracción negativa del PageRank,saturación,12,0.4123,0.1829
+división,fracción negativa del PageRank,MVA,12,0.208,0.5166
+división,fracción negativa del PageRank,MW,12,0.4267,0.1666
+división,grado ponderado,saturación,16,0.3778,0.1491
+división,grado ponderado,MVA,16,0.6296,0.009
+división,grado ponderado,MW,16,0.72,0.0017
+división,frecuencia de congestión media (sin grafo),saturación,16,0.3559,0.1761
+división,frecuencia de congestión media (sin grafo),MVA,16,0.1676,0.5349
+división,frecuencia de congestión media (sin grafo),MW,16,0.3235,0.2216
+región,PageRank total,saturación,7,0.3571,0.4316
+región,PageRank total,MVA,7,0.3571,0.4316
+región,PageRank total,MW,7,0.6429,0.1194
+región,PageRank de ítems +,saturación,7,-0.7143,0.0713
+región,PageRank de ítems +,MVA,7,0.5714,0.1802
+región,PageRank de ítems +,MW,7,0.3571,0.4316
+región,PageRank de ítems −,saturación,7,0.4505,0.3104
+región,PageRank de ítems −,MVA,7,-0.0901,0.8477
+región,PageRank de ítems −,MW,7,0.1982,0.6701
+región,fracción negativa del PageRank,saturación,7,0.4144,0.3553
+región,fracción negativa del PageRank,MVA,7,-0.1982,0.6701
+región,fracción negativa del PageRank,MW,7,0.018,0.9694
+región,grado ponderado,saturación,7,0.4643,0.2939
+región,grado ponderado,MVA,7,0.3214,0.4821
+región,grado ponderado,MW,7,0.6786,0.0938
+región,frecuencia de congestión media (sin grafo),saturación,7,0.3571,0.4316
+región,frecuencia de congestión media (sin grafo),MVA,7,-0.5714,0.1802
+región,frecuencia de congestión media (sin grafo),MW,7,-0.3571,0.4316

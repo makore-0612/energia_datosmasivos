@@ -53,7 +53,7 @@ R51,Configuraciones de SON idénticas a A-Priori global,4 de 4,04_co_congestion,
 R52,Candidatos de SON con k ≤ 4 y 14 semanas,4840821,04_co_congestion,3.2,cong_son.csv
 R53,Itemsets de FP-Growth con soporte de 3 %,1763,04_co_congestion,4.1,cong_fpgrowth_soportes.csv
 R54,Itemsets de FP-Growth con soporte de 1.5 %,20698,04_co_congestion,4.1,cong_fpgrowth_soportes.csv
-R55,Reglas con lift > 1,59986,04_co_congestion,5.1,cong_reglas.csv
+R55,Reglas con confianza ≥ 0.5 y lift > 1 (soporte de 2 %),59986,04_co_congestion,5.1,cong_reglas.csv
 R56,Lift máximo,49.8421,04_co_congestion,5.3,cong_reglas.csv
 R57,Pares de regiones en reglas con signos mezclados (una regla por par),3,04_co_congestion,5.4,cong_reglas_signos_mezclados.csv
 R58,Ítems en el grafo de co-congestión,184,04_co_congestion,6.1,cong_items.csv
@@ -75,3 +75,10 @@ R73,Spearman del k-NN original con k = 1 para la batería,0.2138,05_recomendacio
 R74,NDCG@10 de la lista diversificada para la batería,0.6337,05_recomendacion,6,rec_diversidad.csv
 R75,Comunidades en la lista diversificada para la batería,10,05_recomendacion,6,rec_diversidad.csv
 R76,Recomendados para la batería que están en el top 10 real de octubre,8,05_recomendacion,7,rec_ranking.csv
+R77,"Spearman entre el PageRank de co-congestión y los MVA del atlas, por división",0.683,04_co_congestion,7.2,cong_atlas_spearman.csv
+R78,"Spearman entre el PageRank de co-congestión y la saturación del atlas, por división",0.2948,04_co_congestion,7.2,cong_atlas_spearman.csv
+R79,"Valor p del Spearman anterior (PageRank y saturación, por división)",0.2676,04_co_congestion,7.2,cong_atlas_spearman.csv
+R80,"Spearman entre el PageRank de los ítems positivos y la saturación del atlas, por región",-0.7143,04_co_congestion,7.2,cong_atlas_spearman.csv
+R81,"Valor p del Spearman anterior (PageRank positivo y saturación, por región)",0.0713,04_co_congestion,7.2,cong_atlas_spearman.csv
+R82,"Saturación aproximada del atlas en Golfo Centro, MW / (0.9 × MVA)",2.284,02_preparacion_datos,7.3,prep_atlas_divisiones.csv
+R83,"Saturación aproximada del atlas en Valle de México Norte, MW / (0.9 × MVA)",0.001,02_preparacion_datos,7.3,prep_atlas_divisiones.csv

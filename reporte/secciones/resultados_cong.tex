@@ -1,0 +1,109 @@
+% =====================================================================
+% Resultados de la Fase 2b: co-congestión (notebook 04_co_congestion.ipynb)
+% Persona B. Para integrar con \input{secciones/resultados_cong} en reporte/main.tex.
+% Requiere en el preámbulo: graphicx y booktabs.
+% Las rutas de las figuras son relativas a reporte/ (donde estará main.tex).
+% Las cifras vienen de resultados/cong_*.csv; el comentario % Rnn indica su
+% identificador en resultados/res_trazabilidad.csv cuando lo tiene.
+% =====================================================================
+
+\section{Co-congestión: qué nodos se congestionan juntos}
+\label{sec:cong}
+
+\subsection{Objetivo y datos}
+
+La pregunta de esta fase es qué nodos se congestionan juntos y si forman corredores o bloques que se saturan a la vez. Para responderla tratamos cada una de las 2,208 horas del periodo como una canasta de compras. Sus ítems son pares (clase de nodos gemelos, signo): la clase entra a la canasta cuando la componente de congestión $C$ de su representante es, en valor absoluto, al menos su propio percentil 90 y al menos 10~\$/MWh, y el signo indica si la congestión encarece ($+$) o abarata ($-$) el nodo. Así, un itemset frecuente es un conjunto de zonas que se congestionan juntas con frecuencia, y una regla con signos opuestos es la huella de una restricción de transmisión entre dos zonas.
+
+Las canastas son muy desiguales. 1,047 horas no tienen ningún ítem, y la media de ítems por canasta sube de 5.1 en agosto a 43.6 en septiembre y 75.6 en octubre. Además, en 314 horas, casi todas de septiembre y octubre entre la tarde y la medianoche, la canasta tiene más de 100 ítems, una cuarta parte de las 414 clases: buena parte del sistema está congestionada a la vez (Figura~\ref{fig:cong-sistemicas}). Estas horas sistémicas aportan el 98~\% de los pares de las canastas: con ellas hay 107,388 pares frecuentes entre 537 ítems, y sin ellas, 1,745 entre 186. % R47, R48, R49
+En las horas sistémicas cualquier combinación de nodos parece asociada, así que los itemsets, las reglas y el grafo se calculan con las 1,894 horas locales.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\linewidth]{../figuras/cong/1_2_horas_sistemicas.png}
+  \caption{Horas sistémicas (más de 100 ítems en la canasta) por mes y hora del día. Se concentran en septiembre y octubre, entre la tarde y la medianoche.}
+  \label{fig:cong-sistemicas}
+\end{figure}
+
+\subsection{Métodos}
+
+Implementamos a mano A-Priori, PCY y SON (\texttt{src/algoritmos\_frecuentes.py}), siguiendo el capítulo 6 de \emph{Mining of Massive Datasets}, y los validamos con 24 pruebas contra los ejemplos del libro y contra \texttt{mlxtend}. PCY cuenta los pares por bucket en una tabla hash durante la primera pasada y, en la segunda, solo cuenta los pares cuyos dos ítems y cuyo bucket son frecuentes; el bitmap guarda un bit por bucket. SON divide las canastas en fragmentos, aplica A-Priori en cada uno con el umbral escalado y verifica los candidatos en una segunda pasada global, que es el esquema de MapReduce. Para itemsets de hasta cuatro ítems usamos además FP-Growth de \texttt{mlxtend} y de Spark (\texttt{pyspark.ml.fpm.FPGrowth}, en modo local).
+
+Con los itemsets de soporte de al menos 2~\% generamos reglas de asociación con su confianza, lift e interés. Con los pares frecuentes (soporte de 1~\%) construimos un grafo de co-congestión cuyos vértices son los ítems y cuyas aristas son los pares con lift mayor que 1, con peso igual al lift. Sobre él calculamos el grado ponderado, el PageRank con nuestra implementación (teletransporte $\beta = 0.85$) y comunidades de Louvain, que comparamos con la jerarquía del CENACE mediante ARI y NMI, con los atributos del atlas y entre meses.
+
+\subsection{Resultados}
+
+\paragraph{Algoritmos.} Las tres implementaciones propias dan exactamente el mismo resultado que A-Priori global y que \texttt{mlxtend} (Tabla~\ref{tab:cong-algoritmos}). PCY con 50,021 buckets ocupa 6,253 bytes de bitmap y deja 2,963 pares por contar en la segunda pasada, contra 12,488 de A-Priori: un 76~\% menos. % R50
+SON coincide con el cálculo global en las cuatro configuraciones probadas, pero muestra el costo de fragmentar en exceso: con itemsets de hasta cuatro ítems, pasar de tres fragmentos mensuales a 14 semanales multiplica los candidatos de 209,237 a 4,840,821. % R51, R52
+El cuello de botella no es el número de canastas sino la explosión combinatoria: al bajar el soporte de 3~\% a 1.5~\%, FP-Growth pasa de 1,763 a 20,698 itemsets, y los de tamaño 4 de 1,101 a 16,168 (Figura~\ref{fig:cong-fpgrowth}). % R53, R54
+Spark encuentra los mismos itemsets de tamaño $\le 4$ y las mismas reglas que nuestra implementación; como no permite limitar el tamaño, con soporte de 2~\% devuelve 290,527 itemsets de hasta 18 ítems, que corresponden a todos los subconjuntos de los bloques que se congestionan juntos.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Algoritmos de itemsets frecuentes sobre las 1,894 horas locales. Los tiempos son de una ejecución en una computadora personal.}
+  \label{tab:cong-algoritmos}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{llrrl}
+    \toprule
+    Algoritmo & Configuración & Contados o candidatos & Frecuentes & Tiempo \\
+    \midrule
+    A-Priori & pares, soporte de 1~\% & 12,488 & 1,745 & $<1$ s \\
+    PCY & pares, 50,021 buckets & 2,963 & 1,745 & $<1$ s \\
+    SON & $k \le 4$, 3 fragmentos (mes) & 209,237 & 6,634 & 8.3 s \\
+    SON & $k \le 4$, 14 fragmentos (semana) & 4,840,821 & 6,634 & 87.5 s \\
+    FP-Growth (\texttt{mlxtend}) & $k \le 4$, soporte de 2~\% & --- & 6,634 & 26.9 s \\
+    FP-Growth (Spark) & sin tamaño máximo, soporte de 2~\% & --- & 290,527 & 3.2 s \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\linewidth]{../figuras/cong/4_1_fpgrowth_soporte.png}
+  \caption{Itemsets frecuentes por tamaño según el soporte mínimo (FP-Growth, $k \le 4$). Los de tamaño 4 crecen más rápido al bajar el soporte.}
+  \label{fig:cong-fpgrowth}
+\end{figure}
+
+\paragraph{Reglas de asociación.} Con soporte de 2~\% hay 59,986 reglas con confianza de al menos 0.5 y lift mayor que 1, con un lift máximo de 49.8. % R55, R56
+Las de mayor lift forman un corredor de congestión positiva entre el Golfo (Temascal, Veracruz y Grijalva) y la península (Lerma, Cancún y Chetumal), con confianza 1: cuando uno de esos nodos se encarece por congestión, los demás también. Las reglas rara vez quedan dentro de una sola zona: solo 546 caen en una sola región de transmisión y 9,973 en un solo centro de control. Las reglas con signos mezclados, que serían la huella de una restricción entre dos zonas, son solo 4, y todas involucran interconexiones internacionales. % R57
+
+\paragraph{Grafo de co-congestión.} El grafo tiene 184 ítems y 1,745 aristas. Louvain encuentra 10 comunidades con modularidad de 0.833, y nueve de ellas son de un solo signo: separan a los nodos que se encarecen de los que se abaratan. % R58, R59, R60
+Las comunidades se parecen más al centro de control que a la región de transmisión o a la zona de carga (Tabla~\ref{tab:cong-jerarquia}), y en el mapa dibujan la geografía de exportadores e importadores (Figura~\ref{fig:cong-mapa}). Las positivas forman un corredor del Golfo y el sureste hacia la península, un bloque del Bajío y el centro, y la costa de Sinaloa; las negativas están en el norte y el noreste, nodos que se abaratan porque su generación no puede salir hacia el centro. Los ítems de mayor PageRank son negativos en el noreste (Reynosa, Monterrey) y positivos en el oriente (Puebla, Veracruz). % R61
+
+\begin{table}[htbp]
+  \centering
+  \caption{Comunidades de co-congestión frente a la jerarquía del CENACE (184 ítems, por el representante de cada clase).}
+  \label{tab:cong-jerarquia}
+  \begin{tabular}{lrrr}
+    \toprule
+    Nivel de la jerarquía & Grupos & ARI & NMI \\
+    \midrule
+    Centro de control (CCR) & 8 & 0.512 & 0.719 \\
+    Región de transmisión & 34 & 0.372 & 0.693 \\
+    Zona de carga & 52 & 0.313 & 0.677 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figuras/cong/6_2_mapa_comunidades.png}
+  \caption{Comunidades de co-congestión sobre los centroides municipales de los representantes, separadas por signo. El tamaño del punto es proporcional al PageRank.}
+  \label{fig:cong-mapa}
+\end{figure}
+
+\paragraph{Validación con el atlas.} Sumamos el PageRank de los ítems por la división de distribución de su representante y lo comparamos con la saturación aproximada del atlas, MW instalados entre MVA de transformación por 0.9. La centralidad sigue al tamaño de la división (correlación de Spearman de 0.68 con los MVA) y no a su saturación (0.29, con $p = 0.27$). % R77, R78, R79
+Por signo la dirección es la esperada: divisiones con saturación mayor que 1, como Golfo Norte, Norte y Golfo Centro, tienen casi solo ítems negativos, y centros de carga como Oriente y Centro Sur, solo positivos. La excepción es Sureste, saturada pero con ítems positivos, porque es el paso del corredor de importación hacia la península. Por región, la correlación entre el PageRank de los ítems positivos y la saturación es de $-0.71$, pero con 7 regiones no es significativa ($p = 0.07$). % R80, R81
+El atlas confirma la lectura en los casos extremos, pero no alcanza para validarla estadísticamente.
+
+\paragraph{Estabilidad entre meses.} Los pares frecuentes de cada mes se parecen poco entre sí (índice de Jaccard de 0.04 a 0.13) y pasan de 794 en agosto a 4,082 en octubre. % R62, R63
+De los pares de octubre, 3,087 no aparecen en los meses anteriores, sobre todo entre la región Central y Querétaro. % R64
+Octubre no solo tiene más congestión: tiene corredores nuevos en el centro del país y el Bajío.
+
+\subsection{Discusión}
+
+La co-congestión de los precios nodales tiene una estructura clara, pero solo se ve si se separan dos fenómenos. En unas pocas horas una cuarta parte o más del sistema está congestionada a la vez; en el resto, la congestión está acotada a bloques de la red que se saturan juntos, y esos bloques son los que encuentran los itemsets, las reglas y el grafo. Los bloques son más grandes que una región de transmisión, se parecen más a los centros de control y separan a los exportadores del norte de los importadores del Golfo, el sureste y la península.
+
+Desde el punto de vista de datos masivos, PCY reduce en 76~\% los pares que hay que contar en la segunda pasada, SON reproduce el cálculo global con el esquema de MapReduce y Spark confirma los resultados con el mismo código que correría en un clúster. El costo dominante no es el volumen de canastas sino el número de combinaciones cuando muchos ítems se congestionan juntos, lo que obliga a separar las horas sistémicas y a fijar el tamaño máximo de los itemsets.
+
+Tres limitaciones acotan estas conclusiones. Las canastas dependen de dos umbrales (percentil 90 propio y 10~\$/MWh) y del corte de 100 ítems para las horas sistémicas. Sin la red física no podemos confirmar qué línea causa cada corredor: las reglas con signos mezclados y la comparación con el atlas son indicios, no pruebas. Y con tres meses, uno de ellos con un régimen de congestión distinto, los corredores intermedios pueden cambiar en otro periodo.

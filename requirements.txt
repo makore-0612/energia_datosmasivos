@@ -1,0 +1,29 @@
+# Probado con Python 3.11 y 3.12. Las cotas inferiores son las versiones más antiguas con las que se ejecutaron los notebooks.
+
+# Datos
+numpy>=2.2
+pandas>=3.0
+pyarrow>=24.0
+openpyxl>=3.1          # lectura del catálogo de NodosP (.xlsx)
+
+# Cálculo, grafos y minería de itemsets
+scipy>=1.17
+scikit-learn>=1.9
+networkx>=3.6
+mlxtend>=0.23
+
+# Visualización
+matplotlib>=3.10
+seaborn>=0.13
+
+# Ejecución de notebooks y pruebas
+ipykernel>=7.4
+nbconvert>=7.17
+pytest>=9.2
+
+# Opcional: secciones de Spark de los notebooks 03 y 04 (requiere Java 17; en Windows, además, winutils y HADOOP_HOME).
+# Sin Spark, esas celdas imprimen un aviso y el resto del notebook se ejecuta igual.
+pyspark>=4.1
+
+# Opcional: solo para regenerar las coordenadas municipales con scripts/coordenadas_municipales.py
+# shapely>=2.0

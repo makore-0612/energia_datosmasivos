@@ -18,6 +18,7 @@ Estas notas se concatenarán con las de los demás notebooks en `Notas/notas_pro
 | Soporte | Fracción de canastas que contienen un ítem o un conjunto de ítems. |
 | Spread diario | Promedio del PML en las 4 horas más caras de un día menos el promedio en las 4 más baratas. Es lo que ganaría una batería de 4 horas con un ciclo diario y sin pérdidas. |
 | Perfil horario | Media de la componente nodal de un nodo en cada una de las 24 horas del día. |
+| Saturación aproximada (atlas) | MW instalados ÷ (MVA de transformación × 0.9) de una división o región del atlas. Mayor que 1: más generación que transformación en 230 y 400 kV (zona que tiende a exportar); cercana a 0: centro de carga. Indicador grueso. |
 
 ---
 
@@ -90,6 +91,9 @@ Una fila por nodo con precio (2,459).
 | `frecuencia_congestion` | Fracción de horas con $\lvert C \rvert \geq 10$. |
 | `spread_medio`, `dias_spread` | Spread diario medio y número de días completos con que se calculó. |
 | `perfil_h01` … `perfil_h24` | Perfil horario de la componente nodal. |
+| `atlas_div_mw_<tecnología>` (13 columnas: `pv`, `wind`, `hydro`, `geo`, `nuc`, `cc`, `th`, `coal`, `tg`, `ci`, `cog`, `cegen`, `bat`) | MW instalados por tecnología en la división del atlas del nodo (por `gerencia_distribucion`). |
+| `atlas_div_mw`, `atlas_div_mva`, `atlas_div_subestaciones_mva`, `atlas_div_pct_solar_eolica`, `atlas_div_saturacion` | MW totales, MVA de transformación, subestaciones con MVA > 0 que sostienen el valor, porcentaje solar y eólico, y saturación aproximada de la división. |
+| `atlas_reg_mw`, `atlas_reg_mva`, `atlas_reg_subestaciones_mva`, `atlas_reg_pct_solar_eolica`, `atlas_reg_saturacion` | Lo mismo para la región del atlas (por `ccr`). Vacíos en los 7 nodos «No Aplica». |
 
 ### Qué se encontró
 
@@ -103,10 +107,10 @@ Las canastas tienen una mediana de 1 ítem, una media de 41.4 y un máximo de 39
 
 Tienen coordenadas 2,452 de los 2,459 nodos con precio, en 806 municipios, con hasta 57 nodos en San Luis Potosí. De los 18 nombres de municipio que difieren de INEGI, 14 son variantes del mismo municipio y 4 son errores del catálogo (Valle de Santiago con el nombre de Coacalco) (Sección 6).
 
-El spread diario medio va de 1,001 a 7,184 \$/MWh, con media de 2,016. Peninsular tiene una mediana de 4,026, casi el triple que Noroeste (1,477); los valores más altos son los tres nodos de Cozumel (Sección 7). Los ocho archivos cumplen el contrato y el más grande pesa 88 MB (Sección 8).
+El spread diario medio va de 1,001 a 7,184 \$/MWh, con media de 2,016. Peninsular tiene una mediana de 4,026, casi el triple que Noroeste (1,477); los valores más altos son los tres nodos de Cozumel (Sección 7). Del atlas, agregado por división (con la división de cada subestación corregida a la mayoritaria de su zona), la saturación aproximada va de 0.04 o menos en el Valle de México, que importa casi toda su energía, a 2.28 en Golfo Centro y 2.18 en Sureste; por región, Noreste (1.46) es la más saturada del SIN y Occidental (0.77) la menos. Cada división con nodos de precio se sostiene en 11 a 37 subestaciones con MVA > 0 (Sección 7.3). Los ocho archivos cumplen el contrato y el más grande pesa 88 MB (Sección 8).
 
 ### Qué sigue
 
 Para la Fase 2a (persona A): LSH y grafo kNN sobre los 414 representantes con `matriz_nodal.parquet`. Para la Fase 2b (persona B): itemsets frecuentes sobre `canastas.parquet`, con un soporte mínimo para pares por debajo del 10 %, porque cada ítem suelto tiene un soporte de alrededor de 10 % por construcción. Para la Fase 3: `spread_medio` y `matriz_pml.parquet` dan la utilidad de la batería, y la partición temporal debe tomar en cuenta que octubre tiene casi quince veces más ítems por canasta que agosto.
 
-Pendientes de la Fase 1, fuera del corte mínimo: los atributos del atlas por división o región en `atributos_nodos.csv`, como columnas nuevas, y cambiar los imports del notebook 01 para que use `src/utils_energia.py`. Si algún resultado de la Fase 2 depende de cómo se agrupan los gemelos, se puede regenerar `clases_gemelos.csv` con el enlace completo cambiando una línea de la Sección 4.2.
+Pendiente de la Fase 1, fuera del corte mínimo: cambiar los imports del notebook 01 para que use `src/utils_energia.py`. Los atributos del atlas ya están en `atributos_nodos.csv` como 23 columnas nuevas con prefijo `atlas_` (Sección 7.3); las columnas del contrato no cambiaron. Si algún resultado de la Fase 2 depende de cómo se agrupan los gemelos, se puede regenerar `clases_gemelos.csv` con el enlace completo cambiando una línea de la Sección 4.2.
