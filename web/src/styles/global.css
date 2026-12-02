@@ -1,0 +1,319 @@
+/* Paleta del proyecto: del más oscuro al más claro */
+:root {
+  --c-0: #0b0f1a;
+  --c-1: #111a2e;
+  --c-2: #1b2a41;
+  --c-3: #2f3e56;
+  --c-4: #c8d3e0;
+  --c-texto: #c8d3e0;
+  --c-texto-suave: #8d9bb0;
+  --c-barra: rgb(17 26 46 / 72%);      /* #111A2E semitransparente: header y footer */
+  --c-borde: rgb(200 211 224 / 12%);
+
+  --f-texto: 'Montserrat', system-ui, sans-serif;
+  --f-mono: 'Inconsolata', Consolas, ui-monospace, monospace;
+
+  --alto-header: 72px;
+  --alto-footer: 56px;
+  --ancho-max: 1280px;
+  --radio: 20px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--c-0);
+  color: var(--c-texto);
+  font-family: var(--f-texto);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* En celular no se monta el fondo animado: un color sólido igual al de las barras */
+body.sin-fondo-animado {
+  background: var(--c-1);
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 0.5em;
+}
+
+.mono {
+  font-family: var(--f-mono);
+}
+
+.subtitulo {
+  font-family: var(--f-mono);
+  color: var(--c-texto-suave);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- fondo ---------- */
+.fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ---------- marco: header fijo, contenido y footer fijo ---------- */
+.marco {
+  position: relative;
+  overflow-x: clip;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido {
+  flex: 1;
+  width: 100%;
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: calc(var(--alto-header) + 32px) 24px calc(var(--alto-footer) + 32px);
+}
+
+.barra {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: var(--c-barra);
+  border-color: var(--c-borde);
+  border-style: solid;
+  border-width: 0;
+}
+
+body.sin-fondo-animado .barra {
+  background: var(--c-1);
+}
+
+/* header */
+.header {
+  top: 0;
+  height: var(--alto-header);
+  border-bottom-width: 1px;
+}
+
+.header-interior,
+.footer-interior {
+  height: 100%;
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.marca img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+/* Dos renglones con la misma altura conjunta que el escudo */
+.marca-texto {
+  height: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.marca-instituto {
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.marca-universidad {
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--c-texto-suave);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.marca-universidad b {
+  color: var(--c-texto);
+}
+
+.marca-corta {
+  display: none;
+}
+
+.navegacion {
+  display: flex;
+  gap: 6px;
+}
+
+.navegacion a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  color: var(--c-texto-suave);
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.navegacion a:hover {
+  color: var(--c-texto);
+  border-color: var(--c-borde);
+}
+
+.navegacion a.activo {
+  color: var(--c-0);
+  background: var(--c-4);
+}
+
+/* footer */
+.footer {
+  bottom: 0;
+  height: var(--alto-footer);
+  border-top-width: 1px;
+  font-family: var(--f-mono);
+  font-size: 0.82rem;
+  color: var(--c-texto-suave);
+}
+
+.footer-interior > * {
+  flex: 1;
+}
+
+.footer-centro {
+  text-align: center;
+}
+
+.footer-derecha {
+  text-align: right;
+}
+
+/* ---------- tarjetas ---------- */
+.tarjeta {
+  background: rgb(17 26 46 / 78%);
+  border: 1px solid var(--c-borde);
+  border-radius: var(--radio);
+  padding: 20px 22px;
+}
+
+.tarjeta-glow .border-glow-inner {
+  padding: 20px 22px;
+}
+
+.marcador {
+  border: 1px dashed var(--c-3);
+  border-radius: 12px;
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  color: var(--c-texto-suave);
+  font-family: var(--f-mono);
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 12px;
+}
+
+/* ---------- celular ---------- */
+@media (max-width: 760px) {
+  :root {
+    --alto-header: 60px;
+    --alto-footer: 64px;
+  }
+
+  .header-interior {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .marca {
+    gap: 8px;
+  }
+
+  .marca img {
+    height: 28px;
+  }
+
+  .marca-texto {
+    height: 28px;
+  }
+
+  .marca-larga {
+    display: none;
+  }
+
+  .marca-corta {
+    display: flex;
+  }
+
+  .marca-corta .marca-instituto {
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .marca-corta .marca-universidad {
+    font-size: 0.7rem;
+  }
+
+  .navegacion {
+    gap: 2px;
+  }
+
+  .navegacion a {
+    padding: 5px 8px;
+    font-size: 0.76rem;
+  }
+
+  .contenido {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer-interior {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    font-size: 0.72rem;
+    line-height: 1.4;
+  }
+
+  .footer-interior > * {
+    flex: none;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

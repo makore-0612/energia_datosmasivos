@@ -1,0 +1,90 @@
+.portada {
+  min-height: calc(100vh - var(--alto-header) - var(--alto-footer) - 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 820px;
+}
+
+.portada h1 {
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+}
+
+.portada-texto {
+  font-size: 1.15rem;
+  color: var(--c-texto-suave);
+}
+
+/* Mapa fijo a la izquierda y pasos que suben a la derecha */
+.recorrido {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 40px;
+}
+
+.recorrido-mapa {
+  position: sticky;
+  align-self: start;
+  top: calc(var(--alto-header) + 24px);
+  height: calc(100vh - var(--alto-header) - var(--alto-footer) - 48px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapa {
+  width: 100%;
+  height: 100%;
+}
+
+.mapa-estados {
+  fill: rgb(27 42 65 / 55%);
+  stroke: rgb(200 211 224 / 25%);
+  stroke-width: 0.8;
+}
+
+.mapa-escena {
+  font-family: var(--f-mono);
+  font-size: 14px;
+  fill: var(--c-texto-suave);
+}
+
+.recorrido-pasos {
+  padding: 30vh 0 40vh;
+  display: flex;
+  flex-direction: column;
+  gap: 60vh;
+}
+
+.paso {
+  opacity: 0.35;
+  transition: opacity 0.4s;
+}
+
+.paso-activo {
+  opacity: 1;
+}
+
+.paso h3 {
+  font-size: 1.25rem;
+}
+
+/* Celular: el mapa queda arriba y los pasos pasan por debajo */
+@media (max-width: 760px) {
+  .recorrido {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .recorrido-mapa {
+    top: var(--alto-header);
+    height: 45vh;
+    z-index: 2;
+    background: var(--c-1);
+  }
+
+  .recorrido-pasos {
+    padding: 10vh 0 30vh;
+    gap: 40vh;
+  }
+}

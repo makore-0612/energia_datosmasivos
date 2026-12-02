@@ -5,7 +5,7 @@ Contiene la lectura de los archivos originales (precios del CENACE y catálogo d
 archivos procesados del contrato de datos (data/procesados/), las funciones de guardado de figuras y tablas,
 la normalización de nombres y la paleta fija de los centros de control.
 
-Dueño: persona A. Los demás lo importan pero no lo editan.
+Todos los notebooks lo importan; un cambio aquí afecta a todos.
 '''
 import glob
 import os

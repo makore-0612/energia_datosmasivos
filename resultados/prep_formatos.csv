@@ -1,4 +1,4 @@
 ,MB en disco,segundos de lectura,filas leídas,MB por millón de filas
-CSV originales (6 archivos),347.13,4.55,5426784,63.97
-Parquet completo,88.26,1.32,5426784,16.26
-"Parquet, solo octubre y 3 columnas",31.66,0.37,1829256,17.31
+CSV originales (6 archivos),347.13,4.43,5426784,63.97
+Parquet completo,88.26,1.3,5426784,16.26
+"Parquet, solo octubre y 3 columnas",31.66,0.36,1829256,17.31

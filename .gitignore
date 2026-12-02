@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Capas externas originales (se descargan con scripts/preparar_externos.py)
+data/externos/originales/

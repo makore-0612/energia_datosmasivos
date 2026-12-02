@@ -213,7 +213,7 @@ La única dependencia dura es la Fase 1. Para no esperarla, se fija desde ahora 
 | `data/procesados/matriz_nodal.parquet` | Índice `tiempo` (2,208 horas) y una columna por nodo completo (2,457). Hay matrices iguales para `congestion` y `pml`. |
 | `data/procesados/clases_gemelos.csv` | `nodo`, `clase` (texto `c000`…), `representante` (clave del nodo) y `es_representante` (bool). |
 | `data/procesados/canastas.parquet` | `tiempo`, `mes` e `items` (lista de textos `"c012+"` / `"c012-"`: clase y signo de la congestión). |
-| `data/procesados/atributos_nodos.csv` | Una fila por nodo, con la jerarquía del catálogo, la tensión, `lat`, `lon`, la frecuencia de congestión, el spread medio y 24 columnas `perfil_h01`…`perfil_h24`. |
+| `data/procesados/atributos_nodos.csv` | Una fila por nodo, con la jerarquía del catálogo, la tensión, `lat`, `lon`, la frecuencia de congestión (total, `frecuencia_congestion_pos` con C ≥ 10 y `frecuencia_congestion_neg` con C ≤ −10), el spread medio y 24 columnas `perfil_h01`…`perfil_h24`. |
 | `data/procesados/nodos_coordenadas.csv` | Ya existe (ver la Fase 1, paso 8). |
 | `resultados/sim_nodos.csv` (lo produce A) | `nodo`, `comunidad_sim`, `pagerank_sim` y `grado_sim`. |
 | `resultados/sim_aristas.csv` (lo produce A) | `origen`, `destino` y `peso` (correlación). |

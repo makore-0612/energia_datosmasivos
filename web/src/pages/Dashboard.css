@@ -1,0 +1,103 @@
+.dashboard-encabezado {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.filtros {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filtros button {
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--c-texto-suave);
+  background: var(--c-1);
+  border: 1px solid var(--c-borde);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.filtros button.activo {
+  color: var(--c-0);
+  background: var(--c-4);
+}
+
+/* Rejilla bento de 12 columnas */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: minmax(120px, auto);
+  gap: 16px;
+}
+
+.kpi {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.kpi strong {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.mosaico h3 {
+  font-size: 1rem;
+}
+
+.mosaico-mapa {
+  grid-column: span 6;
+  grid-row: span 3;
+}
+
+.mosaico-calor {
+  grid-column: span 6;
+  grid-row: span 2;
+}
+
+.mosaico-signo {
+  grid-column: span 4;
+}
+
+.mosaico-meses {
+  grid-column: span 2;
+}
+
+.mosaico-centrales {
+  grid-column: span 4;
+  grid-row: span 2;
+}
+
+.mosaico-serie {
+  grid-column: span 8;
+}
+
+.mosaico-spread,
+.mosaico-extremos {
+  grid-column: span 4;
+}
+
+@media (max-width: 1000px) {
+  .kpi {
+    grid-column: span 4;
+  }
+
+  .mosaico {
+    grid-column: span 12 !important;
+    grid-row: auto !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .kpi {
+    grid-column: span 6;
+  }
+}

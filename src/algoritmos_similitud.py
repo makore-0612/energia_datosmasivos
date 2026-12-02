@@ -5,7 +5,7 @@ Contiene la estandarización de series, LSH con hiperplanos aleatorios en bandas
 exactos y aproximados, la construcción del grafo kNN y PageRank por iteración de potencia. Cada función se valida
 contra una referencia en tests/test_similitud.py y en el notebook 03.
 
-Dueño: persona A. La persona B importa pagerank() para el grafo de co-congestión.
+El notebook 04 importa pagerank() para el grafo de co-congestión.
 '''
 import numpy as np
 import scipy.sparse as sp

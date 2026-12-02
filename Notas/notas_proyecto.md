@@ -1,10 +1,12 @@
 # Notas del proyecto
 
-Este archivo registra, notebook por notebook, qué se está haciendo y qué se encontró. Empieza con un glosario de los conceptos que se repiten en todo el proyecto; cada notebook tiene después su propia sección, en el orden en que se generan. Las cifras vienen de las salidas ejecutadas de cada notebook y se citan con la sección donde se calcularon.
-
-Las secciones de los notebooks 02 a 06 se copian de `Notas/notas_02.md` … `notas_06.md`, y sus conceptos nuevos se unieron a este glosario sin duplicar; si esas notas cambian, hay que volver a concatenarlas.
+Este archivo registra, notebook por notebook, qué se hizo, qué se encontró y qué sigue. Empieza con un glosario único de los conceptos del proyecto; después viene una sección por notebook, del 01 al 06, en el orden del plan. Las cifras vienen de las salidas ejecutadas de cada notebook y se citan con la sección donde se calcularon.
 
 ## Glosario de conceptos
+
+Un solo glosario para todo el proyecto, agrupado por el notebook donde aparece cada concepto por primera vez.
+
+### Mercado, precios y red (notebook 01)
 
 | Concepto | Qué es |
 |:--|:--|
@@ -33,19 +35,31 @@ Las secciones de los notebooks 02 a 06 se copian de `Notas/notas_02.md` … `not
 | $R^2$ por nivel | Fracción de la variación de la componente nodal entre nodos, dentro de cada hora, que se explica al conocer el grupo del nodo (centro de control, zona de carga o región de transmisión). |
 | ARI | Índice de Rand ajustado. Compara dos particiones: vale 0 si coinciden como al azar y 1 si son idénticas. Lo usamos para comparar grupos encontrados con la jerarquía del catálogo. |
 | Legado y MEM | Valores del campo de esquema de las centrales del atlas. Los interpretamos como centrales anteriores a la apertura del mercado y centrales que entraron a él después; es una inferencia. |
-| Contrato de datos | Lista de archivos de `data/procesados/` y `resultados/`, con sus columnas y tipos, que las tres personas del equipo acordaron en el plan del proyecto. Nadie cambia un archivo del contrato sin avisar a las otras dos. |
+
+### Preparación de los datos (notebook 02)
+
+| Concepto | Qué es |
+|:--|:--|
+| Contrato de datos | Lista de archivos de `data/procesados/` y `resultados/`, con sus columnas y tipos, que fija el plan del proyecto. Ningún notebook cambia un archivo del contrato sin actualizar a los que lo leen. |
 | Parquet particionado | Formato columnar comprimido guardado como una carpeta por valor de una columna (aquí, `mes=8`, `mes=9`, `mes=10`). Permite leer solo los meses y las columnas que se necesitan. |
 | Clase de gemelos | Grupo de nodos unidos por cadenas de pares con correlación de la componente nodal de al menos 0.999 (componentes conexas). Se nombran `c000`, `c001`, … de la más grande a la más pequeña. |
 | Representante | Nodo que habla por su clase: el de mayor tensión y, si hay empate, el primero por clave. Los grafos y las canastas usan solo representantes. |
 | Encadenamiento | Efecto de las componentes conexas por el cual A y C quedan en la misma clase porque A se parece a B y B a C, aunque A y C no se parezcan. Por eso no se usan umbrales menores a 0.999. |
 | Enlace completo | Agrupamiento jerárquico que solo une grupos si todos sus pares superan el umbral. No encadena, pero fragmenta: con 0.999 da 697 clases en vez de 414. |
-| Canasta de co-congestión | Conjunto de ítems de una hora. Hay una por hora (2,208). |
-| Ítem | Pareja (clase, signo), escrita `c012+` o `c012-`, según el signo de la congestión del representante. |
+| Canasta de co-congestión | Conjunto de ítems observados juntos, como un ticket de compra; aquí, los de una hora del calendario. Hay 2,208, una por hora de los 92 días. |
+| Ítem | Pareja (clase de gemelos, signo), escrita `c012+` o `c012-`: `+` si la congestión encarece al representante y `-` si lo abarata. |
 | Percentil propio | Percentil de $\lvert C \rvert$ calculado con las 2,208 horas de cada representante. Un ítem entra a la canasta si $\lvert C \rvert$ es mayor o igual que su percentil 90 propio y que 10 \$/MWh. |
-| Soporte | Fracción de canastas que contienen un ítem o un conjunto de ítems. |
+| Soporte | Número o fracción de canastas que contienen un ítem o un conjunto de ítems (itemset); un itemset es frecuente si alcanza el soporte mínimo. |
 | Spread diario | Promedio del PML en las 4 horas más caras de un día menos el promedio en las 4 más baratas. Es lo que ganaría una batería de 4 horas con un ciclo diario y sin pérdidas. |
 | Perfil horario | Media de la componente nodal de un nodo en cada una de las 24 horas del día. |
+| Signo de la congestión | Con $C$ positiva el nodo queda del lado que no recibe suficiente energía y su precio sube; con $C$ negativa queda del lado que no puede sacarla y su precio baja. Un generador pierde con $C$ negativa y un consumidor gana. |
+| Signo dominante | Positivo si la frecuencia de $C \geq 10$ de un nodo es más del doble que la de $C \leq -10$, negativo en el caso contrario y mixto si ninguna domina. |
 | Saturación aproximada (atlas) | MW instalados ÷ (MVA de transformación × 0.9) de una división o región del atlas. Mayor que 1: más generación que transformación en 230 y 400 kV (zona que tiende a exportar); cercana a 0: centro de carga. Indicador grueso. |
+
+### Similitud de precios (notebook 03)
+
+| Concepto | Qué es |
+|:--|:--|
 | Serie estandarizada | Serie menos su media, entre su desviación estándar. Entre series estandarizadas, la similitud coseno es exactamente la correlación de Pearson, y la distancia euclidiana al cuadrado es $2T(1 - \rho)$. |
 | LSH con hiperplanos aleatorios | Método para encontrar pares parecidos sin comparar todos: cada serie recibe una firma de bits según de qué lado queda de hiperplanos aleatorios, y solo se comparan las series que coinciden en alguna banda de la firma. |
 | Bandas y filas | La firma de $b \cdot r$ bits se parte en $b$ bandas de $r$ bits. Un par es candidato si coincide en todos los bits de al menos una banda. |
@@ -57,6 +71,11 @@ Las secciones de los notebooks 02 a 06 se copian de `Notas/notas_02.md` … `not
 | Louvain | Algoritmo de comunidades que maximiza la modularidad. |
 | Propagación de etiquetas | Algoritmo de comunidades en el que cada vértice adopta la etiqueta más común entre sus vecinos. |
 | NMI | Información mutua normalizada entre dos particiones, de 0 a 1. Penaliza menos que el ARI que una partición sea más fina que la otra. |
+
+### Co-congestión (notebook 04)
+
+| Concepto | Qué es |
+|:--|:--|
 | Hora sistémica | Hora con más de 100 ítems (una cuarta parte de las 414 clases): una fracción grande del sistema está congestionada a la vez. Las demás son horas locales. |
 | A-Priori | Algoritmo por pasadas que solo cuenta itemsets de tamaño k cuyos subconjuntos de tamaño k − 1 son frecuentes. |
 | PCY | Variante de A-Priori que en la primera pasada cuenta pares por bucket en una tabla hash; un par solo es candidato si sus ítems son frecuentes y su bucket también. El bitmap guarda un bit por bucket. |
@@ -67,6 +86,11 @@ Las secciones de los notebooks 02 a 06 se copian de `Notas/notas_02.md` … `not
 | Grafo de co-congestión | Vértices: ítems. Aristas: pares frecuentes con lift > 1, con peso igual al lift. |
 | Correlación de Spearman | Correlación entre los rangos de dos variables; mide si el orden coincide, sin suponer una relación lineal. |
 | FP-Growth paralelo (PFP) | Versión de FP-Growth que usa Spark: reparte las canastas en particiones según sus ítems y construye un FP-tree en cada una. |
+
+### Recomendación (notebook 05)
+
+| Concepto | Qué es |
+|:--|:--|
 | Perfil horario (usuario) | Vector de 24 pesos que describe cuándo genera o consume un proyecto. Se definieron cuatro: `bateria_4h`, `solar`, `eolica_nocturna` y `carga_industrial_plana`. |
 | Utilidad | Lo que un perfil obtendría en un nodo, en \$/MWh: el precio capturado para un generador, menos el precio pagado para una carga y el spread diario para la batería. Como la componente de energía es común, el orden de los nodos lo decide la componente nodal ponderada por el perfil. |
 | Precio capturado | Promedio del PML ponderado por los pesos del perfil. |
@@ -80,6 +104,11 @@ Las secciones de los notebooks 02 a 06 se copian de `Notas/notas_02.md` … `not
 | Precision@10 | Fracción de la lista que está en el 10 % superior real. El azar espera 0.10. |
 | Diversificación | Variante de la lista con a lo más un nodo por comunidad de septiembre, en el espíritu de MMR. |
 | Recomendación ítem-ítem | Dado un nodo, recomendar los nodos con precio más parecido, usando el grafo de similitud de la Fase 2a. |
+
+### Resumen (notebook 06)
+
+| Concepto | Qué es |
+|:--|:--|
 | Trazabilidad | Poder seguir cada cifra hasta el cálculo que la produjo: notebook, sección y archivo. |
 | Identificador de cifra | Clave R01 a R83 de una cifra en `resultados/res_trazabilidad.csv`. El texto del notebook 06 cita las cifras por su identificador, y el reporte y la presentación deben hacer lo mismo. |
 
@@ -246,7 +275,9 @@ Una fila por nodo con precio (2,459).
 | `clase`, `representante`, `es_representante` | Clase de gemelos; vacíos en los 2 nodos incompletos. |
 | `horas` | Horas con precio. |
 | `pml_medio`, `nodal_media` | Medias en \$/MWh. |
-| `frecuencia_congestion` | Fracción de horas con $\lvert C \rvert \geq 10$. |
+| `frecuencia_congestion` | Fracción de horas con $\lvert C \rvert \geq 10$. Es la suma de las dos siguientes. |
+| `frecuencia_congestion_pos` | Fracción de horas con $C \geq 10$: el nodo no recibe suficiente energía y su precio sube. |
+| `frecuencia_congestion_neg` | Fracción de horas con $C \leq -10$: el nodo no puede sacar su energía y su precio baja. |
 | `spread_medio`, `dias_spread` | Spread diario medio y número de días completos con que se calculó. |
 | `perfil_h01` … `perfil_h24` | Perfil horario de la componente nodal. |
 | `atlas_div_mw_<tecnología>` (13 columnas: `pv`, `wind`, `hydro`, `geo`, `nuc`, `cc`, `th`, `coal`, `tg`, `ci`, `cog`, `cegen`, `bat`) | MW instalados por tecnología en la división del atlas del nodo (por `gerencia_distribucion`). |
@@ -255,7 +286,7 @@ Una fila por nodo con precio (2,459).
 
 ### Qué se encontró
 
-El Parquet ocupa 88 MB contra 347 MB de los CSV y se lee en 1.4 segundos contra 4.4; leer solo octubre con tres columnas toma 0.4 segundos. En memoria la tabla pasa de 282 a 174 MB, y el `float32` introduce un error máximo de 0.0203 \$/MWh, el mismo del redondeo original (Sección 1).
+El Parquet ocupa 88 MB contra 347 MB de los CSV y se lee entre tres y cinco veces más rápido (los segundos exactos cambian con la carga de la máquina); leer solo octubre con tres columnas toma menos de la mitad que leer el Parquet completo. En memoria la tabla pasa de 282 a 174 MB, y el `float32` introduce un error máximo de 0.0203 \$/MWh, el mismo del redondeo original (Sección 1).
 
 El catálogo marca 9 nodos sin centro de control, que son interconexiones internacionales, y 2 que rompen la jerarquía: Xicotepec (`02XIP-85`), único nodo de Oriental en la zona Centro Oriente, y Puerto Peñasco a 400 kV (`07CFP-400`), de Baja California pero en la región de transmisión Hermosillo y sin precio (Sección 2).
 
@@ -267,11 +298,15 @@ Tienen coordenadas 2,452 de los 2,459 nodos con precio, en 806 municipios, con h
 
 El spread diario medio va de 1,001 a 7,184 \$/MWh, con media de 2,016. Peninsular tiene una mediana de 4,026, casi el triple que Noroeste (1,477); los valores más altos son los tres nodos de Cozumel (Sección 7). Del atlas, agregado por división (con la división de cada subestación corregida a la mayoritaria de su zona), la saturación aproximada va de 0.04 o menos en el Valle de México, que importa casi toda su energía, a 2.28 en Golfo Centro y 2.18 en Sureste; por región, Noreste (1.46) es la más saturada del SIN y Occidental (0.77) la menos. Cada división con nodos de precio se sostiene en 11 a 37 subestaciones con MVA > 0 (Sección 7.3). Los ocho archivos cumplen el contrato y el más grande pesa 88 MB (Sección 8).
 
+El signo de la congestión parte al país en dos. En Noroeste y Norte la congestión negativa ocurre en el 64.1 % y el 55.2 % de las horas, y 168 y 178 de sus nodos tienen signo dominante negativo; Peninsular, Oriental y Occidental casi no la tienen (1.1 % a 3.1 %), y Noreste es mixto. En total hay 1,701 nodos positivos, 385 negativos y 373 mixtos. Por hora del día, la congestión negativa del norte es máxima entre las 13 y las 18 horas (76 % en Noroeste y 73 % en Norte), pero sigue alta de madrugada (67 % y 52 %) y solo baja entre las 20 y las 22 horas (32 % y 28 %). No es un problema exclusivo de la solar: el norte tiene energía que no puede sacar casi a cualquier hora y la tarde lo agrava. Esto queda en `frecuencia_congestion_pos` y `frecuencia_congestion_neg`, en `resultados/prep_congestion_signo.csv` y `prep_congestion_signo_hora.csv`, y en la Figura 7.2 (Sección 7.4).
+
 ### Qué sigue
 
-Para la Fase 2a (persona A): LSH y grafo kNN sobre los 414 representantes con `matriz_nodal.parquet`. Para la Fase 2b (persona B): itemsets frecuentes sobre `canastas.parquet`, con un soporte mínimo para pares por debajo del 10 %, porque cada ítem suelto tiene un soporte de alrededor de 10 % por construcción. Para la Fase 3: `spread_medio` y `matriz_pml.parquet` dan la utilidad de la batería, y la partición temporal debe tomar en cuenta que octubre tiene casi quince veces más ítems por canasta que agosto.
+Para la Fase 2a: LSH y grafo kNN sobre los 414 representantes con `matriz_nodal.parquet`. Para la Fase 2b: itemsets frecuentes sobre `canastas.parquet`, con un soporte mínimo para pares por debajo del 10 %, porque cada ítem suelto tiene un soporte de alrededor de 10 % por construcción. Para la Fase 3: `spread_medio` y `matriz_pml.parquet` dan la utilidad de la batería, y la partición temporal debe tomar en cuenta que octubre tiene casi quince veces más ítems por canasta que agosto.
 
-Pendiente de la Fase 1, fuera del corte mínimo: cambiar los imports del notebook 01 para que use `src/utils_energia.py`. Los atributos del atlas ya están en `atributos_nodos.csv` como 23 columnas nuevas con prefijo `atlas_` (Sección 7.3); las columnas del contrato no cambiaron. Si algún resultado de la Fase 2 depende de cómo se agrupan los gemelos, se puede regenerar `clases_gemelos.csv` con el enlace completo cambiando una línea de la Sección 4.2.
+Para la Fase 3 y la web: el signo de la congestión separa a los perfiles, porque un nodo con congestión negativa frecuente castiga a un generador y favorece a una carga o a una batería que carga. Para atribuir el excedente del norte a una tecnología haría falta la generación por central, que no está en los datos del CENACE.
+
+Pendiente de la Fase 1, fuera del corte mínimo: cambiar los imports del notebook 01 para que use `src/utils_energia.py`. Los atributos del atlas ya están en `atributos_nodos.csv` como 23 columnas nuevas con prefijo `atlas_` (Sección 7.3), y la congestión por signo como dos columnas nuevas (Sección 7.4); las columnas del contrato no cambiaron. Si algún resultado de la Fase 2 depende de cómo se agrupan los gemelos, se puede regenerar `clases_gemelos.csv` con el enlace completo cambiando una línea de la Sección 4.2.
 
 ---
 
@@ -310,7 +345,7 @@ Spark (versión 4.1.2, modo local) arranca en 5.7 segundos y su `BucketedRandomP
 
 ### Qué sigue
 
-Para la Fase 3 (recomendación): `sim_nodos.csv` da la comunidad y el PageRank de cada nodo como atributos del embedding, y `sim_aristas.csv` sirve para la función `nodos_parecidos(clave, k)`. Como las comunidades cambian entre meses, conviene calcularlas solo con agosto y septiembre si se usan para predecir octubre. Para la persona B: `pagerank()` de `src/algoritmos_similitud.py` acepta grafos dirigidos o no dirigidos con pesos y maneja nodos colgantes. Para la persona C: las Figuras 5.1 (mapa de comunidades), 5.2 (grafo dibujado) y 5.3 (perfiles horarios) son candidatas para la presentación.
+Para la Fase 3 (recomendación): `sim_nodos.csv` da la comunidad y el PageRank de cada nodo como atributos del embedding, y `sim_aristas.csv` sirve para la función `nodos_parecidos(clave, k)`. Como las comunidades cambian entre meses, conviene calcularlas solo con agosto y septiembre si se usan para predecir octubre. Para el notebook 04: `pagerank()` de `src/algoritmos_similitud.py` acepta grafos dirigidos o no dirigidos con pesos y maneja nodos colgantes. Para la presentación: las Figuras 5.1 (mapa de comunidades), 5.2 (grafo dibujado) y 5.3 (perfiles horarios) son candidatas para la presentación.
 
 ---
 
@@ -318,7 +353,7 @@ Para la Fase 3 (recomendación): `sim_nodos.csv` da la comunidad y el PageRank d
 
 Notebook: [`notebooks/04_co_congestion.ipynb`](../notebooks/04_co_congestion.ipynb). Implementaciones propias en [`src/algoritmos_frecuentes.py`](../src/algoritmos_frecuentes.py) y pruebas en [`tests/test_frecuentes.py`](../tests/test_frecuentes.py). Figuras en `figuras/cong/` y tablas en `resultados/cong_*.csv`.
 
-> **Estado:** ejecutado con los datos definitivos de la Fase 1 (`data/procesados/`, commit «Fase 1»). Usa `src/utils_energia.py` para leer y guardar, y el PageRank propio de `src/algoritmos_similitud.py`, validado contra networkx. La Sección 7 usa las columnas `atlas_*` que agrega el notebook 02 (Sección 7.3).
+Se ejecutó con los datos definitivos de la Fase 1. Usa `src/utils_energia.py` para leer y guardar, y el PageRank propio de `src/algoritmos_similitud.py`, validado contra networkx. La Sección 7 usa las columnas `atlas_*` que agrega el notebook 02 (Sección 7.3).
 
 ### Qué se hace
 
@@ -326,7 +361,7 @@ Responde la pregunta de la Fase 2b: qué nodos se congestionan juntos. Cada hora
 
 ### Qué se encontró
 
-Las canastas son muy desiguales. De las 2,208 horas, 1,047 no tienen ítems, y la media de ítems por canasta sube de 5.1 en agosto a 43.6 en septiembre y 75.6 en octubre (Sección 1.2). Hay 314 horas sistémicas (9, 98 y 207 por mes), entre la tarde y la medianoche; aportan el 98 % de los pares y vuelven frecuentes 107,388 pares, contra 1,745 en las 1,894 horas locales. **Decisión de diseño:** los itemsets, las reglas y el grafo se calculan con las horas locales (Sección 1.4).
+Las canastas son muy desiguales. De las 2,208 horas, 1,047 no tienen ítems, y la media de ítems por canasta sube de 5.1 en agosto a 43.6 en septiembre y 75.6 en octubre (Sección 1.2). Hay 314 horas sistémicas (9, 98 y 207 por mes), entre la tarde y la medianoche; aportan el 98 % de los pares y vuelven frecuentes 107,388 pares, contra 1,745 en las 1,894 horas locales. Por diseño, los itemsets, las reglas y el grafo se calculan con las horas locales (Sección 1.4).
 
 Las implementaciones propias reproducen exactamente a A-Priori global y a `mlxtend` (24 pruebas, más las verificaciones dentro del notebook). PCY con 50,021 buckets lleva la cuenta de 2,963 pares en la segunda pasada, contra 12,488 de A-Priori, un 76 % menos (Sección 2.1). SON da el resultado global con fragmentos mensuales o semanales, pero con k ≤ 4 y 14 semanas genera 4.8 millones de candidatos, contra 209 mil con tres meses (Sección 3.2). Con FP-Growth, al bajar el soporte de 3 % a 1.5 % los itemsets de tamaño 4 pasan de 1,101 a 16,168 (Sección 4.1).
 
@@ -342,9 +377,7 @@ FP-Growth de Spark (`pyspark` 4.1.2 en modo local) da los mismos itemsets de tam
 
 ### Qué sigue
 
-Los resultados están escritos para el reporte en `reporte/secciones/resultados_cong.tex` (texto, tres figuras y dos tablas, con el identificador de trazabilidad de cada cifra como comentario). Queda, de forma opcional:
-
-- Sensibilidad de las canastas a p80 y p95, y al umbral de horas sistémicas.
+Los resultados están escritos para el reporte en `reporte/secciones/resultados_cong.tex` (texto, tres figuras y dos tablas, con el identificador de trazabilidad de cada cifra como comentario). Queda, de forma opcional, la sensibilidad de las canastas a los percentiles 80 y 95 y al umbral de horas sistémicas.
 
 ---
 
@@ -384,7 +417,7 @@ La recomendación ítem-ítem es la parte más estable: los vecinos elegidos con
 
 ### Qué sigue
 
-Para el notebook 06: la Tabla 10.1 del notebook resume las cifras con su sección y archivo. Para la persona C: `rec_ranking.csv` alimenta la vista del recomendador; conviene filtrar las interconexiones internacionales (`no_aplica` en `atributos_nodos.csv`) antes de mostrar la lista. Como mejoras posibles quedan excluir interconexiones del modelo, entrenar con más meses cuando haya datos, modelar la batería con pérdidas y restricciones de potencia, y considerar que un proyecto grande cambiaría los precios que pretende capturar.
+Para el notebook 06: la Tabla 10.1 del notebook resume las cifras con su sección y archivo. Para la página web: `rec_ranking.csv` alimenta la vista del recomendador; conviene filtrar las interconexiones internacionales (`no_aplica` en `atributos_nodos.csv`) antes de mostrar la lista. Como mejoras posibles quedan excluir interconexiones del modelo, entrenar con más meses cuando haya datos, modelar la batería con pérdidas y restricciones de potencia, y considerar que un proyecto grande cambiaría los precios que pretende capturar.
 
 ---
 
@@ -414,4 +447,4 @@ En las limitaciones, la comparación con el atlas ya no está pendiente: su satu
 
 ### Qué sigue
 
-Para la persona C: el reporte y la presentación deben tomar sus cifras de `res_trazabilidad.csv` y citar su identificador. Las figuras de las Secciones 1 a 5 del notebook 06 son las candidatas para `presentacion/figuras_clave.md`. Las notas de los notebooks 01 a 06 ya están concatenadas en `Notas/notas_proyecto.md`; falta agregar la sección de la web de C.
+El reporte y la presentación deben tomar sus cifras de `res_trazabilidad.csv` y citar su identificador. Las figuras de las Secciones 1 a 5 del notebook 06 son las candidatas para `presentacion/figuras_clave.md`.
