@@ -1,0 +1,77 @@
+id,afirmación,valor,notebook,sección,archivo
+R01,Observaciones nodo-hora de precios,5426784,01_exploracion_datos,4.1,eda_descriptivos_precios.csv
+R02,PML medio ($/MWh),1178.44,01_exploracion_datos,5.1,eda_descriptivos_precios.csv
+R03,PML mediano ($/MWh),670.14,01_exploracion_datos,5.1,eda_descriptivos_precios.csv
+R04,PML máximo ($/MWh),20087.81,01_exploracion_datos,5.1,eda_descriptivos_precios.csv
+R05,Congestión máxima ($/MWh),18879.44,01_exploracion_datos,5.1,eda_descriptivos_precios.csv
+R06,Zona de carga con la componente nodal media más alta,RIVIERA MAYA,01_exploracion_datos,7.2,eda_zonas_carga.csv
+R07,Componente nodal media de esa zona ($/MWh),2128.21,01_exploracion_datos,7.2,eda_zonas_carga.csv
+R08,Zona de carga con la componente nodal media más baja,CABORCA,01_exploracion_datos,7.2,eda_zonas_carga.csv
+R09,Componente nodal media de esa zona ($/MWh),-368.16,01_exploracion_datos,7.2,eda_zonas_carga.csv
+R10,Aristas dentro del mismo CCR con correlación ≥ 0.99 (%),98.1969,01_exploracion_datos,9.4,eda_grafo_umbral.csv
+R11,Dimensiones de calidad con problema,3,01_exploracion_datos,12,eda_calidad_dimensiones.csv
+R12,MB de los CSV originales,347.13,02_preparacion_datos,1.2,prep_formatos.csv
+R13,MB del Parquet particionado por mes,88.26,02_preparacion_datos,1.2,prep_formatos.csv
+R14,Clases de gemelos con correlación ≥ 0.999 (componentes conexas),414,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R15,Clases de un solo nodo,234,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R16,Nodos de la clase mayor,175,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R17,Peor correlación mínima dentro de una clase,0.8989,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R18,Nodos de la clase mayor con umbral 0.99 (encadenamiento),1111,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R19,Peor correlación mínima interna con umbral 0.99,0.0873,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R20,Clases con enlace completo y umbral 0.999,697,02_preparacion_datos,4.1,prep_sensibilidad_gemelos.csv
+R21,"Media de ítems por canasta, total",41.4,02_preparacion_datos,5.1,prep_canastas_por_mes.csv
+R22,"Media de ítems por canasta, agosto",5.1,02_preparacion_datos,5.1,prep_canastas_por_mes.csv
+R23,"Media de ítems por canasta, octubre",75.6,02_preparacion_datos,5.1,prep_canastas_por_mes.csv
+R24,Canastas vacías,1047,02_preparacion_datos,5.1,prep_canastas_por_mes.csv
+R25,Mediana de ítems si se toman todos los nodos con |C| ≥ 10,825.5,02_preparacion_datos,5.2,prep_sensibilidad_canastas.csv
+R26,Spread diario medio de los nodos ($/MWh),2016.0291,02_preparacion_datos,7.1,data/procesados/atributos_nodos.csv
+R27,Spread diario medio mínimo ($/MWh),1001.3301,02_preparacion_datos,7.1,data/procesados/atributos_nodos.csv
+R28,Spread diario medio máximo ($/MWh),7184.0338,02_preparacion_datos,7.1,data/procesados/atributos_nodos.csv
+R29,MB del archivo procesado más grande,88.26,02_preparacion_datos,8,prep_contrato.csv
+R30,Pares revisados por LSH con 24 filas y 16 bandas (%),9.6299,03_grafo_similitud,2.1,sim_lsh_configuraciones.csv
+R31,recall@10 de LSH con 24 filas y 16 bandas,0.9796,03_grafo_similitud,2.1,sim_lsh_configuraciones.csv
+R32,"GB de la matriz exacta con 100,000 nodos (hipotético)",80.0,03_grafo_similitud,2.3,sim_extrapolacion.csv
+R33,"Operaciones del método exacto entre las de LSH con 100,000 nodos",19.2348,03_grafo_similitud,2.3,sim_extrapolacion.csv
+R34,Aristas del grafo kNN de representantes,2664,03_grafo_similitud,3.1,sim_aristas.csv
+R35,Representantes en el grafo,414,03_grafo_similitud,3.1,sim_nodos.csv
+R36,Comunidades de Louvain,13,03_grafo_similitud,5.1,sim_comunidades_metodos.csv
+R37,Modularidad de Louvain,0.8242,03_grafo_similitud,5.1,sim_comunidades_metodos.csv
+R38,ARI de Louvain con los CCR,0.449,03_grafo_similitud,5.1,sim_comunidades_metodos.csv
+R39,ARI de propagación de etiquetas con las regiones de transmisión,0.4425,03_grafo_similitud,5.1,sim_comunidades_metodos.csv
+R40,Nodos de la comunidad del sureste (comunidad 0),548,03_grafo_similitud,5.2,sim_comunidades.csv
+R41,CCR de la comunidad 0,"ORIENTAL, PENINSULAR",03_grafo_similitud,5.2,sim_comunidades.csv
+R42,Componente nodal media de la comunidad 0 ($/MWh),659.47,03_grafo_similitud,5.2,sim_comunidades.csv
+R43,CCR de la comunidad 1,"NOROESTE, NORTE",03_grafo_similitud,5.2,sim_comunidades.csv
+R44,Componente nodal media de la comunidad 1 ($/MWh),-237.53,03_grafo_similitud,5.2,sim_comunidades.csv
+R45,ARI mínimo entre las comunidades de dos meses,0.4675,03_grafo_similitud,6,sim_estabilidad_meses.csv
+R46,ARI máximo entre las comunidades de dos meses,0.5971,03_grafo_similitud,6,sim_estabilidad_meses.csv
+R47,Horas sistémicas (más de 100 ítems),314,04_co_congestion,1.4,cong_efecto_sistemicas.csv
+R48,Pares frecuentes con todas las horas,107388,04_co_congestion,1.4,cong_efecto_sistemicas.csv
+R49,Pares frecuentes con solo las horas locales,1745,04_co_congestion,1.4,cong_efecto_sistemicas.csv
+R50,"Pares eliminados por el bitmap de PCY con 50,021 buckets (%)",76.27,04_co_congestion,2.2,cong_pcy_buckets.csv
+R51,Configuraciones de SON idénticas a A-Priori global,4 de 4,04_co_congestion,3.2,cong_son.csv
+R52,Candidatos de SON con k ≤ 4 y 14 semanas,4840821,04_co_congestion,3.2,cong_son.csv
+R53,Itemsets de FP-Growth con soporte de 3 %,1763,04_co_congestion,4.1,cong_fpgrowth_soportes.csv
+R54,Itemsets de FP-Growth con soporte de 1.5 %,20698,04_co_congestion,4.1,cong_fpgrowth_soportes.csv
+R55,Reglas con lift > 1,59986,04_co_congestion,5.1,cong_reglas.csv
+R56,Lift máximo,49.8421,04_co_congestion,5.3,cong_reglas.csv
+R57,Pares de regiones en reglas con signos mezclados (una regla por par),3,04_co_congestion,5.4,cong_reglas_signos_mezclados.csv
+R58,Ítems en el grafo de co-congestión,184,04_co_congestion,6.1,cong_items.csv
+R59,Comunidades del grafo de co-congestión,10,04_co_congestion,6.3,cong_comunidades.csv
+R60,Comunidades de un solo signo,9,04_co_congestion,6.3,cong_comunidades.csv
+R61,ARI de las comunidades de co-congestión con los CCR,0.512,04_co_congestion,6.4,cong_comunidades_jerarquia.csv
+R62,Pares frecuentes en agosto,794,04_co_congestion,8.1,cong_meses.csv
+R63,Pares frecuentes en octubre,4082,04_co_congestion,8.1,cong_meses.csv
+R64,Corredor con más pares exclusivos de octubre,CENTRAL (+) – QUERETARO (+),04_co_congestion,8.3,cong_corredores_octubre.csv
+R65,Spearman mínimo de la utilidad entre septiembre y octubre,0.7928,05_recomendacion,2.2,rec_persistencia.csv
+R66,Spearman máximo de la utilidad entre septiembre y octubre,0.9224,05_recomendacion,2.2,rec_persistencia.csv
+R67,NDCG@10 del azar para la batería,0.1999,05_recomendacion,5,rec_metricas.csv
+R68,NDCG@10 de la popularidad para la batería,0.902,05_recomendacion,5,rec_metricas.csv
+R69,NDCG@10 del k-NN por mes para la batería,0.8768,05_recomendacion,5,rec_metricas.csv
+R70,Spearman del k-NN original para la batería,0.456,05_recomendacion,4,rec_metricas.csv
+R71,Spearman del k-NN por mes para la batería,0.8179,05_recomendacion,4,rec_metricas.csv
+R72,Spearman de la persistencia para la batería,0.7928,05_recomendacion,4,rec_metricas.csv
+R73,Spearman del k-NN original con k = 1 para la batería,0.2138,05_recomendacion,5.2,rec_sensibilidad_k.csv
+R74,NDCG@10 de la lista diversificada para la batería,0.6337,05_recomendacion,6,rec_diversidad.csv
+R75,Comunidades en la lista diversificada para la batería,10,05_recomendacion,6,rec_diversidad.csv
+R76,Recomendados para la batería que están en el top 10 real de octubre,8,05_recomendacion,7,rec_ranking.csv

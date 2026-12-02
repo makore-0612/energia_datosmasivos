@@ -1,9 +1,9 @@
 perfil,modelo,NDCG@10,comunidades en la lista,CCR en la lista,utilidad real media de la lista
-bateria_4h,k-NN por mes,0.8793,3,3,4115.5848
+bateria_4h,k-NN por mes,0.8768,3,3,4097.8066
 bateria_4h,k-NN diversificado,0.6337,10,7,2751.3725
 solar,k-NN por mes,0.9451,4,3,2130.6903
 solar,k-NN diversificado,0.8167,10,7,1654.6623
 eolica_nocturna,k-NN por mes,0.9606,3,3,2611.0646
 eolica_nocturna,k-NN diversificado,0.7617,10,7,1848.7576
-carga_industrial_plana,k-NN por mes,0.9582,2,4,-594.1072
-carga_industrial_plana,k-NN diversificado,0.9286,10,4,-835.8648
+carga_industrial_plana,k-NN por mes,0.9583,2,4,-594.1072
+carga_industrial_plana,k-NN diversificado,0.9285,10,4,-836.6984

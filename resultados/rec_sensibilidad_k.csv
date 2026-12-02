@@ -1,49 +1,49 @@
 variante,k,perfil,NDCG@10,Spearman
-k-NN,1,bateria_4h,0.8621,0.2138
-k-NN por mes,1,bateria_4h,0.8732,0.7868
-k-NN,1,solar,0.8757,0.7343
-k-NN por mes,1,solar,0.9614,0.8022
-k-NN,1,eolica_nocturna,0.8619,0.5346
-k-NN por mes,1,eolica_nocturna,0.9307,0.81
-k-NN,1,carga_industrial_plana,0.9664,0.5219
-k-NN por mes,1,carga_industrial_plana,0.9554,0.8181
-k-NN,3,bateria_4h,0.8611,0.408
-k-NN por mes,3,bateria_4h,0.8776,0.8063
-k-NN,3,solar,0.9185,0.7443
-k-NN por mes,3,solar,0.9654,0.8115
-k-NN,3,eolica_nocturna,0.8895,0.5943
-k-NN por mes,3,eolica_nocturna,0.9358,0.8321
-k-NN,3,carga_industrial_plana,0.9823,0.5991
-k-NN por mes,3,carga_industrial_plana,0.9401,0.8289
-k-NN,5,bateria_4h,0.8081,0.4085
-k-NN por mes,5,bateria_4h,0.8344,0.8097
-k-NN,5,solar,0.9166,0.7641
-k-NN por mes,5,solar,0.9594,0.821
-k-NN,5,eolica_nocturna,0.9228,0.6405
-k-NN por mes,5,eolica_nocturna,0.9379,0.8299
-k-NN,5,carga_industrial_plana,0.9695,0.6522
-k-NN por mes,5,carga_industrial_plana,0.9546,0.8317
-k-NN,10,bateria_4h,0.8836,0.456
-k-NN por mes,10,bateria_4h,0.8793,0.8179
-k-NN,10,solar,0.9241,0.8093
+k-NN,1,bateria_4h,0.8536,0.2138
+k-NN por mes,1,bateria_4h,0.8673,0.7868
+k-NN,1,solar,0.8628,0.7343
+k-NN por mes,1,solar,0.9583,0.8022
+k-NN,1,eolica_nocturna,0.8787,0.5346
+k-NN por mes,1,eolica_nocturna,0.9293,0.81
+k-NN,1,carga_industrial_plana,0.9705,0.5219
+k-NN por mes,1,carga_industrial_plana,0.9578,0.8181
+k-NN,3,bateria_4h,0.8613,0.408
+k-NN por mes,3,bateria_4h,0.87,0.8063
+k-NN,3,solar,0.8963,0.7443
+k-NN por mes,3,solar,0.9611,0.8115
+k-NN,3,eolica_nocturna,0.8868,0.5943
+k-NN por mes,3,eolica_nocturna,0.924,0.8321
+k-NN,3,carga_industrial_plana,0.9744,0.5991
+k-NN por mes,3,carga_industrial_plana,0.9395,0.8289
+k-NN,5,bateria_4h,0.796,0.4085
+k-NN por mes,5,bateria_4h,0.8306,0.8097
+k-NN,5,solar,0.9154,0.7641
+k-NN por mes,5,solar,0.9593,0.821
+k-NN,5,eolica_nocturna,0.9246,0.6405
+k-NN por mes,5,eolica_nocturna,0.935,0.8299
+k-NN,5,carga_industrial_plana,0.9699,0.6522
+k-NN por mes,5,carga_industrial_plana,0.9542,0.8317
+k-NN,10,bateria_4h,0.8837,0.456
+k-NN por mes,10,bateria_4h,0.8768,0.8179
+k-NN,10,solar,0.9251,0.8093
 k-NN por mes,10,solar,0.9451,0.8191
-k-NN,10,eolica_nocturna,0.9329,0.7035
+k-NN,10,eolica_nocturna,0.9334,0.7035
 k-NN por mes,10,eolica_nocturna,0.9606,0.825
-k-NN,10,carga_industrial_plana,0.9716,0.7047
-k-NN por mes,10,carga_industrial_plana,0.9582,0.8264
+k-NN,10,carga_industrial_plana,0.9721,0.7047
+k-NN por mes,10,carga_industrial_plana,0.9583,0.8264
 k-NN,20,bateria_4h,0.7978,0.6051
 k-NN por mes,20,bateria_4h,0.9013,0.8221
-k-NN,20,solar,0.9278,0.8043
-k-NN por mes,20,solar,0.9427,0.8257
-k-NN,20,eolica_nocturna,0.9677,0.7832
+k-NN,20,solar,0.9274,0.8043
+k-NN por mes,20,solar,0.9426,0.8257
+k-NN,20,eolica_nocturna,0.9678,0.7832
 k-NN por mes,20,eolica_nocturna,0.9772,0.8437
-k-NN,20,carga_industrial_plana,0.9865,0.7658
+k-NN,20,carga_industrial_plana,0.9871,0.7658
 k-NN por mes,20,carga_industrial_plana,0.9627,0.8377
 k-NN,40,bateria_4h,0.7169,0.7213
 k-NN por mes,40,bateria_4h,0.8935,0.8217
 k-NN,40,solar,0.9074,0.7907
 k-NN por mes,40,solar,0.939,0.827
 k-NN,40,eolica_nocturna,0.9652,0.8139
-k-NN por mes,40,eolica_nocturna,0.9854,0.8521
+k-NN por mes,40,eolica_nocturna,0.9858,0.8521
 k-NN,40,carga_industrial_plana,0.9928,0.7925
-k-NN por mes,40,carga_industrial_plana,0.99,0.8464
+k-NN por mes,40,carga_industrial_plana,0.9898,0.8464

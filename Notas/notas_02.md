@@ -6,7 +6,7 @@ Estas notas se concatenarán con las de los demás notebooks en `Notas/notas_pro
 
 | Concepto | Qué es |
 |:--|:--|
-| Contrato de datos | Lista de archivos de `data/procesados/` y `resultados/`, con sus columnas y tipos, que las tres personas del equipo acordaron en `PLAN.md`. Nadie cambia un archivo del contrato sin avisar a las otras dos. |
+| Contrato de datos | Lista de archivos de `data/procesados/` y `resultados/`, con sus columnas y tipos, que las tres personas del equipo acordaron en el plan del proyecto. Nadie cambia un archivo del contrato sin avisar a las otras dos. |
 | Parquet particionado | Formato columnar comprimido guardado como una carpeta por valor de una columna (aquí, `mes=8`, `mes=9`, `mes=10`). Permite leer solo los meses y las columnas que se necesitan. |
 | Clase de gemelos | Grupo de nodos unidos por cadenas de pares con correlación de la componente nodal de al menos 0.999 (componentes conexas). Se nombran `c000`, `c001`, … de la más grande a la más pequeña. |
 | Representante | Nodo que habla por su clase: el de mayor tensión y, si hay empate, el primero por clave. Los grafos y las canastas usan solo representantes. |
