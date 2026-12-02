@@ -14,7 +14,7 @@ Salidas en web/public/data/:
     grafo.json          posiciones del grafo de similitud de los 414 representantes y sus aristas
     horaria.json        serie horaria: energía común y banda del PML y congestión por centro de control
     resumen.json        indicadores por mes y centro de control, mapa de calor de la energía y congestión con signo
-    co_congestion.json  comunidades de co-congestión, reglas más fuertes en lenguaje llano y corredores de octubre
+    co_congestion.json  comunidades de co-congestión, reglas más fuertes en lenguaje llano, tabla de reglas (100 por centro de control) y corredores de octubre
     recomendacion.json  listas por perfil (normal y diversificada), métricas y vecinos de precio por representante
     infraestructura.json centrales y proyectos de la CFE con su centro de control, y totales por tecnología
     metodologia.json    tablas pequeñas de resultados/ para la pestaña 3 y la tabla de trazabilidad
@@ -364,7 +364,26 @@ def exportar_co_congestion(d):
     fuertes = [{'si': etiqueta_item(r.antecedente, reps), 'entonces': etiqueta_item(r.consecuente, reps),
                 'soporte': redondear(r.soporte, 4), 'confianza': redondear(r.confianza, 3), 'lift': redondear(r.lift, 1),
                 'de_cada_10': int(round(10 * r.confianza))} for r in simples.itertuples()]
-    return {'comunidades': registros(d['cong_comunidades'], 3), 'items': registros(d['cong_items'], 6),
+    # Tabla de reglas para el dashboard: con confianza de al menos 0.7 y que unen zonas distintas, las 100 de mayor lift de cada
+    # centro de control (así el filtro por región nunca queda vacío), con cada ítem traducido
+    partes = lambda s: [etiqueta_item(i.strip(), reps) for i in s.split(',')]
+    zonas = lambda s: {reps.loc[i.strip()[:-1], 'zona_carga'] for i in s.split(',')}
+    tabla = reglas[reglas['confianza'] >= 0.7].copy()
+    tabla = tabla[[len(zonas(a) | zonas(c)) > 1 for a, c in zip(tabla['antecedente'], tabla['consecuente'])]]
+    tabla = tabla.sort_values(['lift', 'confianza'], ascending = False)
+    # Una sola regla por conjunto de (zona, sentido): las demás son la misma combinación reordenada o con clases gemelas
+    llave = lambda s: (reps.loc[s.strip()[:-1], 'zona_carga'], s.strip()[-1])
+    tabla['conjunto'] = [frozenset(llave(i) for i in (a + ',' + c).split(',')) for a, c in zip(tabla['antecedente'], tabla['consecuente'])]
+    tabla = tabla.sort_values(['confianza', 'lift'], ascending = False).drop_duplicates('conjunto').sort_values(['lift', 'confianza'], ascending = False)
+    ccr_regla = [{reps.loc[i.strip()[:-1], 'ccr'] for i in (a + ',' + c).split(',')} for a, c in zip(tabla['antecedente'], tabla['consecuente'])]
+    elegidas = set()
+    for ccr in CCR_SIN:
+        elegidas |= set(tabla.index[[ccr in s for s in ccr_regla]][:100])
+    tabla = tabla.loc[sorted(elegidas, key = tabla.index.get_loc)]
+    reglas_tabla = [{'si': partes(r.antecedente), 'entonces': partes(r.consecuente), 'soporte': redondear(r.soporte, 4),
+                     'confianza': redondear(r.confianza, 3), 'lift': redondear(r.lift, 1)} for r in tabla.itertuples()]
+    return {'comunidades': registros(d['cong_comunidades'], 3), 'items': registros(d['cong_items'], 6), 'reglas_tabla': reglas_tabla,
+            'horas_reglas': int(pd.read_csv(os.path.join(ue.RUTA_RESULTADOS, 'cong_pcy.csv'), index_col = 0).iloc[0, 0]),
             'reglas_fuertes': fuertes, 'reglas_signos_mezclados': registros(d['cong_reglas_signos_mezclados'], 3),
             'corredores_octubre': registros(d['cong_corredores_octubre'].head(30), 3)}
 
@@ -516,7 +535,7 @@ def exportar_metodologia():
     '''
     tablas = ['prep_sensibilidad_gemelos', 'prep_sensibilidad_canastas', 'prep_canastas_por_mes', 'prep_formatos',
               'sim_lsh_configuraciones', 'sim_extrapolacion', 'sim_comunidades_metodos', 'sim_estabilidad_meses',
-              'sim_correlacion_distancia', 'cong_pcy', 'cong_son', 'cong_fpgrowth_soportes', 'cong_meses',
+              'sim_correlacion_distancia', 'cong_pcy', 'cong_son', 'cong_fpgrowth_soportes', 'cong_spark', 'cong_meses',
               'cong_canastas_mes', 'cong_efecto_sistemicas', 'rec_metricas', 'rec_sensibilidad_k', 'rec_persistencia',
               'rec_diversidad', 'res_trazabilidad']
     salida = {}

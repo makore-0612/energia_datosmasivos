@@ -1,9 +1,16 @@
 .portada {
-  min-height: calc(100vh - var(--alto-header) - var(--alto-footer) - 64px);
+  /* ocupa toda la pantalla (el contenido ya deja arriba el alto del header más 32 px) y deja un respiro antes del mapa */
+  min-height: calc(100vh - var(--alto-header) - 32px);
+  margin-bottom: 12vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  max-width: 820px;
+  align-items: center;
+  text-align: center;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: var(--alto-footer);
 }
 
 .portada h1 {
@@ -13,6 +20,16 @@
 .portada-texto {
   font-size: 1.15rem;
   color: var(--c-texto-suave);
+  max-width: 640px;
+}
+
+.portada-indicacion {
+  margin-top: 32px;
+}
+
+.aviso {
+  color: #e5484d;
+  font-family: var(--f-mono);
 }
 
 /* Mapa fijo a la izquierda y pasos que suben a la derecha */
@@ -25,51 +42,153 @@
 .recorrido-mapa {
   position: sticky;
   align-self: start;
-  top: calc(var(--alto-header) + 24px);
-  height: calc(100vh - var(--alto-header) - var(--alto-footer) - 48px);
+  top: calc(var(--alto-header) + 16px);
+  height: calc(100vh - var(--alto-header) - var(--alto-footer) - 32px);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.mapa {
+.lienzo-mapa {
+  position: relative;
   width: 100%;
   height: 100%;
 }
 
-.mapa-estados {
-  fill: rgb(27 42 65 / 55%);
-  stroke: rgb(200 211 224 / 25%);
-  stroke-width: 0.8;
+.lienzo-mapa canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
-.mapa-escena {
+.lienzo-etiqueta {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
   font-family: var(--f-mono);
-  font-size: 14px;
-  fill: var(--c-texto-suave);
+  font-size: 1.1rem;
+  color: var(--c-texto);
+  background: rgb(17 26 46 / 70%);
+  border: 1px solid var(--c-borde);
+  border-radius: 8px;
+  padding: 4px 10px;
 }
 
 .recorrido-pasos {
-  padding: 30vh 0 40vh;
+  padding: 20vh 0 0;
   display: flex;
   flex-direction: column;
-  gap: 60vh;
 }
 
+/* Cada escena ocupa un tramo de scroll y su tarjeta se queda fija arriba mientras dura;
+   las escenas con scroll interno (horas, meses, red) tienen un tramo más largo */
 .paso {
-  opacity: 0.35;
-  transition: opacity 0.4s;
+  min-height: 150vh;
 }
 
-.paso-activo {
+.paso-scrub {
+  min-height: 240vh;
+}
+
+/* La última escena termina con la página: su tarjeta se queda fija hasta el final */
+.paso:last-child {
+  min-height: 100vh;
+}
+
+.paso-tarjeta {
+  position: sticky;
+  /* centro del área visible entre el header y el footer */
+  top: calc(var(--alto-header) + (100vh - var(--alto-header) - var(--alto-footer)) / 2);
+  /* altura cero: el límite del sticky es el centro, así la tarjeta no sube hasta que termina su escena */
+  height: 0;
+}
+
+.paso-tarjeta > * {
+  transform: translateY(-50%);
+}
+
+.paso-tarjeta {
+  opacity: 0;
+  transform: translateY(24px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* La tarjeta nueva aparece cuando la anterior ya se apagó */
+.paso-activo .paso-tarjeta {
   opacity: 1;
+  transform: none;
+  pointer-events: auto;
+  transition: opacity 0.5s ease 0.3s, transform 0.5s ease 0.3s;
 }
 
 .paso h3 {
-  font-size: 1.25rem;
+  font-size: 1.3rem;
+  margin-bottom: 0.4em;
 }
 
-/* Celular: el mapa queda arriba y los pasos pasan por debajo */
+.paso-acto {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+}
+
+.paso-texto {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.paso-grafica {
+  margin-top: 4px;
+}
+
+.paso-pie {
+  margin: 10px 0 0;
+  font-size: 0.75rem;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.controles-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.controles-grupo button {
+  font: inherit;
+  font-size: 0.82rem;
+  color: var(--c-texto-suave);
+  background: var(--c-2);
+  border: 1px solid var(--c-borde);
+  border-radius: 999px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.controles-grupo button.activo {
+  color: var(--c-0);
+  background: var(--c-4);
+}
+
+.interruptor {
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--c-texto-suave);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Celular: el mapa queda arriba y las tarjetas pasan por debajo */
 @media (max-width: 760px) {
   .recorrido {
     grid-template-columns: 1fr;
@@ -78,13 +197,82 @@
 
   .recorrido-mapa {
     top: var(--alto-header);
-    height: 45vh;
+    height: 42vh;
     z-index: 2;
     background: var(--c-1);
+    margin: 0 -16px;
+  }
+
+  .recorrido-mapa {
+    height: 32vh;
+  }
+
+  /* Tarjetas más compactas para que quepan bajo el mapa */
+  .paso .border-glow-inner {
+    padding: 14px 16px !important;
+  }
+
+  .paso h3 {
+    font-size: 1.05rem;
+  }
+
+  .paso-acto {
+    font-size: 0.72rem;
+    margin-bottom: 2px;
+  }
+
+  .paso-texto {
+    font-size: 0.82rem;
+    line-height: 1.45;
+    margin-bottom: 10px;
+  }
+
+  .paso-grafica {
+    font-size: 0.9em;
+  }
+
+  .paso-pie {
+    font-size: 0.68rem;
+    margin-top: 6px;
+  }
+
+  .controles-grupo button {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+  }
+
+  .lienzo-etiqueta {
+    font-size: 0.85rem;
+    padding: 2px 8px;
   }
 
   .recorrido-pasos {
-    padding: 10vh 0 30vh;
-    gap: 40vh;
+    padding: 6vh 0 30vh;
+  }
+
+  /* En celular la tarjeta corre debajo del mapa sin quedarse fija */
+  .paso {
+    min-height: 110vh;
+  }
+
+  .paso-scrub {
+    min-height: 200vh;
+  }
+
+  .paso-tarjeta {
+    position: static;
+    height: auto;
+    opacity: 0.35;
+    pointer-events: auto;
+  }
+
+  .paso-tarjeta > * {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paso-tarjeta {
+    transform: none;
   }
 }

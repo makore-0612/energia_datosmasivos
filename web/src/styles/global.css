@@ -71,6 +71,14 @@ h3 {
   pointer-events: none;
 }
 
+/* Velo oscuro sobre el fondo animado para que el contenido resalte */
+.fondo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 40% 55%, rgb(11 15 26 / 72%) 0%, rgb(11 15 26 / 55%) 70%);
+}
+
 /* ---------- marco: header fijo, contenido y footer fijo ---------- */
 .marco {
   position: relative;
@@ -316,4 +324,41 @@ body.sin-fondo-animado .barra {
     transition: none !important;
     animation: none !important;
   }
+}
+
+/* ---------- bordes de header y footer que se desvanecen (solo en pantallas anchas) ---------- */
+@media (min-width: 761px) {
+  .barra {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 48px), transparent 100%);
+  }
+
+  /* el contenido de las barras queda fuera de la zona que se desvanece */
+  .header-interior,
+  .footer-interior {
+    padding: 0 56px;
+  }
+}
+
+/* ---------- transición entre páginas ---------- */
+.transicion {
+  transition: opacity 0.26s ease, transform 0.26s ease;
+}
+
+.transicion.saliendo {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+/* estado inicial de la página nueva, sin transición para que no se vea el salto */
+.transicion.entrando {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: none;
+}
+
+.transicion.visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
 }

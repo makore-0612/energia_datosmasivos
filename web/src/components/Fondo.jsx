@@ -12,12 +12,12 @@ const AJUSTES = {
   tilt: 32,
   speed: 0.15,
   direction: 'forward',
-  glow: 0.45,
+  glow: 0.3,
   depthOfField: 0.4,
   fog: 0.4,
   hoverEffect: 'lift',
   clickEffect: 'pulse',
-  brightness: 0.5,
+  brightness: 0.3,
   mouseStrength: 0.15
 };
 

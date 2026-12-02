@@ -1,0 +1,395 @@
+/* Curva de "llenado" común */
+:root {
+  --llenar: 1000ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contadores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.contador {
+  display: flex;
+  flex-direction: column;
+}
+
+.contador strong {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.contador span {
+  font-family: var(--f-mono);
+  font-size: 0.8rem;
+  color: var(--c-texto-suave);
+}
+
+/* Barras horizontales */
+.barras-h {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.barra-fila {
+  display: grid;
+  grid-template-columns: var(--ancho-etiqueta, 96px) 1fr 64px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+}
+
+.barra-etiqueta {
+  color: var(--c-texto-suave);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.barra-pista {
+  height: 12px;
+  background: rgb(200 211 224 / 6%);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.barra-relleno {
+  height: 100%;
+  border-radius: 6px;
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform var(--llenar);
+}
+
+.llena .barra-relleno {
+  transform: scaleX(1);
+}
+
+.barra-valor {
+  font-family: var(--f-mono);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Divergentes */
+.divergentes-encabezado {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--c-texto-suave);
+  margin-bottom: 6px;
+}
+
+.divergente-fila {
+  display: grid;
+  grid-template-columns: 1fr 88px 1fr;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0;
+  font-size: 0.8rem;
+}
+
+.divergente-etiqueta {
+  text-align: center;
+  color: var(--c-texto-suave);
+}
+
+.divergente-lado {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 12px;
+}
+
+.divergente-lado.izq {
+  justify-content: flex-end;
+}
+
+.divergente-relleno {
+  height: 100%;
+  border-radius: 6px;
+  transform: scaleX(0);
+  transition: transform var(--llenar);
+}
+
+.izq .divergente-relleno {
+  transform-origin: right;
+}
+
+.der .divergente-relleno {
+  transform-origin: left;
+}
+
+.llena .divergente-relleno {
+  transform: scaleX(1);
+}
+
+.divergente-relleno.azul {
+  background: #4c8df6;
+}
+
+.divergente-relleno.rojo {
+  background: #e5484d;
+}
+
+.divergente-num {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--c-texto-suave);
+  white-space: nowrap;
+}
+
+/* Líneas */
+.lineas {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.eje-guia {
+  stroke: rgb(200 211 224 / 10%);
+  stroke-width: 1;
+}
+
+.eje-texto {
+  fill: var(--c-texto-suave);
+  font-family: var(--f-mono);
+  font-size: 11px;
+}
+
+.banda {
+  fill: rgb(200 211 224 / 14%);
+  opacity: 0;
+  transition: opacity 800ms ease 300ms;
+}
+
+.lineas.llena .banda {
+  opacity: 1;
+}
+
+.trazo {
+  fill: none;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1600ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.lineas.llena .trazo {
+  stroke-dashoffset: 0;
+}
+
+.marca {
+  stroke: var(--c-4);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--c-texto-suave);
+  margin-top: 8px;
+}
+
+.leyenda i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+/* Reglas */
+.reglas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reglas p {
+  margin: 0 0 4px;
+  font-size: 0.86rem;
+}
+
+.regla-barra {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--c-texto-suave);
+}
+
+.regla-barra div {
+  height: 8px;
+  max-width: 55%;
+  flex: none;
+  border-radius: 4px;
+  background: var(--c-4);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform var(--llenar);
+}
+
+.reglas.llena .regla-barra div {
+  transform: scaleX(1);
+}
+
+/* Recomendaciones */
+.recomendaciones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recomendaciones li {
+  line-height: 1.25;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+}
+
+.rec-nombre {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.rec-nombre small {
+  color: var(--c-texto-suave);
+}
+
+.rec-lugar {
+  font-family: var(--f-mono);
+  color: var(--c-texto-suave);
+  width: 18px;
+  flex: none;
+}
+
+.rec-acierto {
+  color: #3cc79a;
+  font-weight: 700;
+}
+
+.rec-barras {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rec-barras div {
+  height: 6px;
+  border-radius: 3px;
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform var(--llenar);
+}
+
+.rec-predicha {
+  background: var(--c-texto-suave);
+}
+
+.rec-real {
+  background: #f2b33d;
+}
+
+.recomendaciones.llena .rec-barras div {
+  transform: scaleX(1);
+}
+
+.rec-valor {
+  font-family: var(--f-mono);
+  text-align: right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barra-relleno,
+  .divergente-relleno,
+  .regla-barra div,
+  .rec-barras div {
+    transform: scaleX(1);
+  }
+
+  .trazo {
+    stroke-dashoffset: 0;
+  }
+
+  .banda {
+    opacity: 1;
+  }
+}
+
+/* Recomendaciones en un solo renglón por nodo */
+.rec-nombre > span:nth-child(2) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.rec-nombre small {
+  font-size: 0.72rem;
+}
+
+/* Celular: gráficas más compactas */
+@media (max-width: 760px) {
+  .contador strong {
+    font-size: 1.5rem;
+  }
+
+  .barra-fila {
+    grid-template-columns: 80px 1fr 52px;
+    font-size: 0.74rem;
+  }
+
+  .barra-pista {
+    height: 9px;
+  }
+
+  .divergente-fila {
+    grid-template-columns: 1fr 76px 1fr;
+    font-size: 0.72rem;
+    margin: 3px 0;
+  }
+
+  .divergente-lado {
+    height: 9px;
+  }
+
+  .reglas p {
+    font-size: 0.78rem;
+  }
+
+  .recomendaciones li {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 46px;
+    font-size: 0.72rem;
+  }
+
+  .rec-nombre small {
+    display: none;
+  }
+
+  .leyenda {
+    font-size: 0.68rem;
+  }
+}
