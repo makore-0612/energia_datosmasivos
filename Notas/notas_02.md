@@ -14,7 +14,7 @@ Estas notas se concatenarán con las de los demás notebooks en `Notas/notas_pro
 | Enlace completo | Agrupamiento jerárquico que solo une grupos si todos sus pares superan el umbral. No encadena, pero fragmenta: con 0.999 da 697 clases en vez de 414. |
 | Canasta de co-congestión | Conjunto de ítems de una hora. Hay una por hora (2,208). |
 | Ítem | Pareja (clase, signo), escrita `c012+` o `c012-`, según el signo de la congestión del representante. |
-| Percentil propio | Percentil de $\lvert C \rvert$ calculado con las 2,208 horas de cada representante. Un ítem entra a la canasta si $\lvert C \rvert$ es mayor o igual que su percentil 90 propio y que 10 $/MWh. |
+| Percentil propio | Percentil de $\lvert C \rvert$ calculado con las 2,208 horas de cada representante. Un ítem entra a la canasta si $\lvert C \rvert$ es mayor o igual que su percentil 90 propio y que 10 \$/MWh. |
 | Soporte | Fracción de canastas que contienen un ítem o un conjunto de ítems. |
 | Spread diario | Promedio del PML en las 4 horas más caras de un día menos el promedio en las 4 más baratas. Es lo que ganaría una batería de 4 horas con un ciclo diario y sin pérdidas. |
 | Perfil horario | Media de la componente nodal de un nodo en cada una de las 24 horas del día. |
@@ -37,7 +37,7 @@ Es la Fase 1 del plan. Lee los seis CSV de precios y el catálogo de octubre una
 |:--|:--|
 | `tiempo` | Fecha y hora de inicio (la hora 1 del CENACE es 00:00). |
 | `nodo` | Clave del NodoP, como categoría. |
-| `pml`, `energia`, `perdidas`, `congestion` | Precio y componentes en $/MWh, en `float32`. |
+| `pml`, `energia`, `perdidas`, `congestion` | Precio y componentes en \$/MWh, en `float32`. |
 | `nodal` | Pérdidas más congestión, en `float32`. |
 | `mes` | 8, 9 o 10. Al leer con pyarrow llega como categoría; `ue.leer_precios` lo devuelve como entero. |
 | `hora_dia` | Hora del CENACE, de 1 a 24. |
@@ -86,24 +86,24 @@ Una fila por nodo con precio (2,459).
 | `cvegeo`, `lat`, `lon`, `precision` | Clave INEGI del municipio y centroide municipal; vacíos en las 7 interconexiones con precio. |
 | `clase`, `representante`, `es_representante` | Clase de gemelos; vacíos en los 2 nodos incompletos. |
 | `horas` | Horas con precio. |
-| `pml_medio`, `nodal_media` | Medias en $/MWh. |
+| `pml_medio`, `nodal_media` | Medias en \$/MWh. |
 | `frecuencia_congestion` | Fracción de horas con $\lvert C \rvert \geq 10$. |
 | `spread_medio`, `dias_spread` | Spread diario medio y número de días completos con que se calculó. |
 | `perfil_h01` … `perfil_h24` | Perfil horario de la componente nodal. |
 
 ### Qué se encontró
 
-El Parquet ocupa 88 MB contra 347 MB de los CSV y se lee en 1.4 segundos contra 4.4; leer solo octubre con tres columnas toma 0.4 segundos. En memoria la tabla pasa de 282 a 174 MB, y el `float32` introduce un error máximo de 0.0203 $/MWh, el mismo del redondeo original (Sección 1).
+El Parquet ocupa 88 MB contra 347 MB de los CSV y se lee en 1.4 segundos contra 4.4; leer solo octubre con tres columnas toma 0.4 segundos. En memoria la tabla pasa de 282 a 174 MB, y el `float32` introduce un error máximo de 0.0203 \$/MWh, el mismo del redondeo original (Sección 1).
 
 El catálogo marca 9 nodos sin centro de control, que son interconexiones internacionales, y 2 que rompen la jerarquía: Xicotepec (`02XIP-85`), único nodo de Oriental en la zona Centro Oriente, y Puerto Peñasco a 400 kV (`07CFP-400`), de Baja California pero en la región de transmisión Hermosillo y sin precio (Sección 2).
 
 Con correlación de 0.999 y componentes conexas, los 2,457 nodos completos forman 414 clases, 234 de ellas de un solo nodo. La clase mayor tiene 175 nodos (Juárez y Chihuahua, con las interconexiones de El Paso) y el peor par dentro de una clase tiene una correlación de 0.899 (Monterrey). Con 0.99 la clase mayor tendría 1,111 nodos y un par con correlación de 0.087, por el encadenamiento. El enlace completo con 0.999 da 697 clases, con un ARI de 0.327 frente a las componentes; conservamos las componentes porque no juntan nodos distintos y porque son las del contrato. Las diez clases mayores reúnen el 38.2 % de los nodos y solo 7 clases cruzan centros de control (Sección 4).
 
-Las canastas tienen una mediana de 1 ítem, una media de 41.4 y un máximo de 392, y el 47 % de las horas no tiene ninguno. Sin colapsar gemelos la media sería de 246 y el máximo de 2,308, y con todos los nodos congestionados la mediana sería de 826. La media sube de 5.1 en agosto a 43.6 en septiembre y 75.6 en octubre. Todas las clases tienen un percentil 90 de $\lvert C \rvert$ mayor que 10 $/MWh, así que cada una aparece exactamente en 221 horas (10 %): el soporte de un ítem suelto no informa nada y la información está en los pares. De las 414 clases, 333 aparecen con ambos signos; las de Peninsular y Oriental aparecen solo con signo positivo (Sección 5).
+Las canastas tienen una mediana de 1 ítem, una media de 41.4 y un máximo de 392, y el 47 % de las horas no tiene ninguno. Sin colapsar gemelos la media sería de 246 y el máximo de 2,308, y con todos los nodos congestionados la mediana sería de 826. La media sube de 5.1 en agosto a 43.6 en septiembre y 75.6 en octubre. Todas las clases tienen un percentil 90 de $\lvert C \rvert$ mayor que 10 \$/MWh, así que cada una aparece exactamente en 221 horas (10 %): el soporte de un ítem suelto no informa nada y la información está en los pares. De las 414 clases, 333 aparecen con ambos signos; las de Peninsular y Oriental aparecen solo con signo positivo (Sección 5).
 
 Tienen coordenadas 2,452 de los 2,459 nodos con precio, en 806 municipios, con hasta 57 nodos en San Luis Potosí. De los 18 nombres de municipio que difieren de INEGI, 14 son variantes del mismo municipio y 4 son errores del catálogo (Valle de Santiago con el nombre de Coacalco) (Sección 6).
 
-El spread diario medio va de 1,001 a 7,184 $/MWh, con media de 2,016. Peninsular tiene una mediana de 4,026, casi el triple que Noroeste (1,477); los valores más altos son los tres nodos de Cozumel (Sección 7). Los ocho archivos cumplen el contrato y el más grande pesa 88 MB (Sección 8).
+El spread diario medio va de 1,001 a 7,184 \$/MWh, con media de 2,016. Peninsular tiene una mediana de 4,026, casi el triple que Noroeste (1,477); los valores más altos son los tres nodos de Cozumel (Sección 7). Los ocho archivos cumplen el contrato y el más grande pesa 88 MB (Sección 8).
 
 ### Qué sigue
 

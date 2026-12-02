@@ -11,12 +11,12 @@ Este archivo registra, notebook por notebook, qué se está haciendo y qué se e
 | MDA | Mercado del Día en Adelanto. Un día antes se decide, para cada hora del día siguiente, cuánto genera cada central y a qué precio. Nuestros precios son de este mercado. |
 | SIN, BCA, BCS | Sistema Interconectado Nacional y los sistemas aislados de Baja California y Baja California Sur. Son redes separadas con precios propios; nuestros reportes de precios solo cubren el SIN. |
 | NodoP | Nodo de precio: un punto de la red, por lo general una subestación a cierto nivel de tensión, en el que el mercado calcula un precio. Se identifica por su clave, por ejemplo `07RIN-161`. |
-| PML | Precio marginal local: lo que cuesta abastecer un megawatt-hora adicional en un nodo y una hora, en $/MWh. Cumple $PML = E + L + C$. |
+| PML | Precio marginal local: lo que cuesta abastecer un megawatt-hora adicional en un nodo y una hora, en \$/MWh. Cumple $PML = E + L + C$. |
 | Componente de energía ($E$) | El precio del nodo de referencia del sistema en una hora. Es el mismo para todos los nodos del SIN en esa hora, así que no distingue un nodo de otro. |
 | Componente de pérdidas ($L$) | Lo que agrega o resta al precio el hecho de que llevar energía hasta el nodo disipa parte de ella en las líneas. Puede ser negativa. |
 | Componente de congestión ($C$) | Lo que agrega o resta al precio el que alguna línea de transmisión esté en su límite. Del lado caro de la restricción es positiva y del lado barato, negativa. |
 | Componente nodal | La suma $L + C$, es decir, el PML menos la componente de energía. Es la parte del precio que depende de dónde está el nodo dentro de la red, y por eso es la que usamos para comparar nodos entre sí y construir grafos. |
-| Hora congestionada | Una observación nodo-hora con $\lvert C \rvert \geq 10$ $/MWh. El umbral deja fuera valores de centavos que no reflejan una restricción real (01, Sección 8.1). |
+| Hora congestionada | Una observación nodo-hora con $\lvert C \rvert \geq 10$ \$/MWh. El umbral deja fuera valores de centavos que no reflejan una restricción real (01, Sección 8.1). |
 | Precio negativo | Un PML menor que cero. Es válido en un mercado nodal: significa que inyectar energía en ese nodo empeora una congestión, así que el sistema paga por que se consuma ahí. |
 | CCR | Centro de control regional, la división operativa del sistema: Central, Oriental, Occidental, Noroeste, Norte, Noreste, Peninsular, Baja California y Baja California Sur. |
 | Zona de carga | Agrupación de nodos que el mercado usa para liquidar el consumo. Hay 108 en el catálogo. |
@@ -53,10 +53,10 @@ Seis reportes quincenales del CENACE (por ejemplo, `Ago01` es la primera quincen
 | Fecha | `fecha` | Día, de 2026-08-01 a 2026-10-31. |
 | Hora | `hora` | Hora del día, de 1 a 24; la hora 1 va de las 00:00 a las 01:00. |
 | Clave del nodo | `nodo` | Clave del NodoP; une con la columna `clave` del catálogo. |
-| Precio marginal local ($/MWh) | `pml` | PML del nodo en esa hora. |
-| Componente de energia ($/MWh) | `energia` | Componente de energía, común a todos los nodos en la hora. |
-| Componente de perdidas ($/MWh) | `perdidas` | Componente de pérdidas. |
-| Componente de congestion ($/MWh) | `congestion` | Componente de congestión. |
+| Precio marginal local (\$/MWh) | `pml` | PML del nodo en esa hora. |
+| Componente de energia (\$/MWh) | `energia` | Componente de energía, común a todos los nodos en la hora. |
+| Componente de perdidas (\$/MWh) | `perdidas` | Componente de pérdidas. |
+| Componente de congestion (\$/MWh) | `congestion` | Componente de congestión. |
 | (calculado) | `nodal` | Componente nodal, `perdidas + congestion`. |
 | (calculado) | `tiempo` | Fecha y hora juntas, para series de tiempo. |
 | (calculado) | `archivo` | Quincena de origen (`Ago01`, …, `Oct02`). |
@@ -107,13 +107,13 @@ JSON compacto pensado para dibujar un mapa, sin documentación. Las listas no ti
 
 ### Qué se encontró
 
-Los precios y el catálogo están limpios. Los seis reportes suman 5,426,784 filas de 2,459 nodos en 2,208 horas, sin nulos ni duplicados, y la diferencia máxima entre el PML y la suma de sus componentes es de 0.02 $/MWh, que es redondeo. Solo dos nodos no tienen todas las horas, `03TLJ-230` y `03MPK-115`, porque se dieron de alta en septiembre y octubre; son las únicas altas entre versiones del catálogo. Todos los nodos con precio están en el catálogo, y los 152 del catálogo sin precio son los de Baja California y Baja California Sur (Secciones 3 y 4).
+Los precios y el catálogo están limpios. Los seis reportes suman 5,426,784 filas de 2,459 nodos en 2,208 horas, sin nulos ni duplicados, y la diferencia máxima entre el PML y la suma de sus componentes es de 0.02 \$/MWh, que es redondeo. Solo dos nodos no tienen todas las horas, `03TLJ-230` y `03MPK-115`, porque se dieron de alta en septiembre y octubre; son las únicas altas entre versiones del catálogo. Todos los nodos con precio están en el catálogo, y los 152 del catálogo sin precio son los de Baja California y Baja California Sur (Secciones 3 y 4).
 
 El hallazgo central es que la componente de energía es idéntica en todos los nodos en cada hora. Por eso la correlación entre PML es alta para casi cualquier par (mediana de 0.85) y no sirve para construir un grafo, mientras que la componente nodal sí tiene estructura: su correlación es bimodal, con mediana de 0.37 (Secciones 4.4 y 9.2).
 
-Los precios tienen colas largas. El PML medio es de 1,178 $/MWh y la mediana de 670, con un máximo de 20,088. La congestión es la componente más extrema (hasta 18,879 $/MWh). Hay 5,204 precios negativos (0.1 %), concentrados en el norte y en episodios breves (Sección 5). En el tiempo, el precio sube entre las 19 y las 23 horas y es mayor entre semana; septiembre fue el mes más caro por energía y octubre el más congestionado, con 72 % de observaciones congestionadas contra 26 % en agosto, así que el periodo no es estacionario (Sección 6).
+Los precios tienen colas largas. El PML medio es de 1,178 \$/MWh y la mediana de 670, con un máximo de 20,088. La congestión es la componente más extrema (hasta 18,879 \$/MWh). Hay 5,204 precios negativos (0.1 %), concentrados en el norte y en episodios breves (Sección 5). En el tiempo, el precio sube entre las 19 y las 23 horas y es mayor entre semana; septiembre fue el mes más caro por energía y octubre el más congestionado, con 72 % de observaciones congestionadas contra 26 % en agosto, así que el periodo no es estacionario (Sección 6).
 
-En el espacio hay un gradiente claro: Noroeste, Norte y Noreste quedan por debajo de la referencia porque exportan energía, y Occidental, Central, Oriental y sobre todo Peninsular por encima. La península paga en promedio 2,176 $/MWh contra 765 en Noroeste. La región de transmisión explica el 95 % de la variación de la componente nodal entre nodos, más que la zona de carga (89 %) con menos de la mitad de grupos (Sección 7).
+En el espacio hay un gradiente claro: Noroeste, Norte y Noreste quedan por debajo de la referencia porque exportan energía, y Occidental, Central, Oriental y sobre todo Peninsular por encima. La península paga en promedio 2,176 \$/MWh contra 765 en Noroeste. La región de transmisión explica el 95 % de la variación de la componente nodal entre nodos, más que la zona de carga (89 %) con menos de la mitad de grupos (Sección 7).
 
 La congestión es la regla. El SIN nunca tuvo menos de dos centros de control congestionados a la vez. El norte se congestiona entre las 13 y las 18 horas, cuando no puede sacar su generación solar, y la península de noche, cuando depende de importar energía. Las restricciones cambian de lugar según la hora (Sección 8).
 
@@ -125,4 +125,4 @@ El atlas es la fuente débil. No tiene coordenadas de centrales ni subestaciones
 
 Los grafos más sólidos con estos datos son el de similitud de la componente nodal y el de co-congestión, con la jerarquía del catálogo como referencia para evaluar comunidades. La red física del atlas es posible pero exige unir los trazos con tolerancia y no se puede ligar a los nodos de precio. Para recomendación, como no hay usuarios ni interacciones, lo viable es una recomendación ítem-ítem de nodos parecidos o una basada en contenido donde el usuario es un perfil horario de generación o de consumo y la utilidad es el precio que capturaría en cada nodo, evaluada con una partición temporal (Sección 14).
 
-Decisiones abiertas para el siguiente notebook: guardar los precios en Parquet con la versión de octubre del catálogo; trabajar con la componente nodal; colapsar los nodos gemelos; mantener el umbral de congestión de 10 $/MWh y medir la sensibilidad a otros valores; revisar los dos nodos que rompen la jerarquía (uno de la zona Centro Oriente y uno de la región Hermosillo) y los nueve sin centro de control; y averiguar el origen de `atlas.json`.
+Decisiones abiertas para el siguiente notebook: guardar los precios en Parquet con la versión de octubre del catálogo; trabajar con la componente nodal; colapsar los nodos gemelos; mantener el umbral de congestión de 10 \$/MWh y medir la sensibilidad a otros valores; revisar los dos nodos que rompen la jerarquía (uno de la zona Centro Oriente y uno de la región Hermosillo) y los nueve sin centro de control; y averiguar el origen de `atlas.json`.

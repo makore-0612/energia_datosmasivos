@@ -7,7 +7,7 @@ Estas notas se concatenarán con las de los demás notebooks en `Notas/notas_pro
 | Concepto | Qué es |
 |:--|:--|
 | Perfil horario (usuario) | Vector de 24 pesos que describe cuándo genera o consume un proyecto. Se definieron cuatro: `bateria_4h`, `solar`, `eolica_nocturna` y `carga_industrial_plana`. |
-| Utilidad | Lo que un perfil obtendría en un nodo, en $/MWh: el precio capturado para un generador, menos el precio pagado para una carga y el spread diario para la batería. Como la componente de energía es común, el orden de los nodos lo decide la componente nodal ponderada por el perfil. |
+| Utilidad | Lo que un perfil obtendría en un nodo, en \$/MWh: el precio capturado para un generador, menos el precio pagado para una carga y el spread diario para la batería. Como la componente de energía es común, el orden de los nodos lo decide la componente nodal ponderada por el perfil. |
 | Precio capturado | Promedio del PML ponderado por los pesos del perfil. |
 | Partición temporal | Entrenar con atributos de agosto y utilidad de septiembre, y predecir octubre con atributos de septiembre. Octubre solo se usa para evaluar. |
 | Embedding | Vector de cinco números por nodo y mes: utilidad del mes, tres componentes de la SVD de su perfil horario de componente nodal y PageRank en el grafo de similitud del mes. |
@@ -42,7 +42,7 @@ No usa las comunidades de `sim_nodos.csv` ni los atributos de co-congestión de 
 
 ### Qué se encontró
 
-La utilidad cambia mucho de nivel entre meses (la batería vale 1,512 $/MWh en agosto, 2,607 en septiembre y 1,554 en octubre), pero el orden de los nodos se conserva: el Spearman entre septiembre y octubre va de 0.79 (batería) a 0.92 (solar) (Sección 2).
+La utilidad cambia mucho de nivel entre meses (la batería vale 1,512 \$/MWh en agosto, 2,607 en septiembre y 1,554 en octubre), pero el orden de los nodos se conserva: el Spearman entre septiembre y octubre va de 0.79 (batería) a 0.92 (solar) (Sección 2).
 
 La SVD de los perfiles horarios es muy concentrada: un componente casi plano explica el 90.3 % y uno nocturno el 8.6 %. Los grafos de agosto y septiembre dan 12 y 11 comunidades (Sección 3).
 
@@ -50,9 +50,9 @@ En octubre, la popularidad y la persistencia son las más difíciles de superar 
 
 El diagnóstico de la Sección 5.2 muestra por qué el k-NN original falla: al estandarizar con las medias de agosto, los atributos de septiembre de un nodo caen cerca de nodos de agosto más extremos, y con k = 1 el Spearman de la batería es de solo 0.21. Estandarizar cada mes con sus propias medias lo corrige: el Spearman queda entre 0.79 y 0.85 para cualquier k, y la variante supera a la persistencia en la batería (0.82 contra 0.79) aunque no en el solar (0.82 contra 0.93 de la popularidad). Esta corrección se decidió después de ver octubre, así que su resultado es optimista; es la que se usa en las secciones siguientes y en `rec_ranking.csv`.
 
-Diversificar cuesta calidad: para la batería el NDCG@10 baja de 0.88 a 0.63 y la utilidad real media de la lista de 4,098 a 2,751 $/MWh, a cambio de pasar de 3 a 10 comunidades. Para la carga industrial la pérdida es pequeña (0.96 a 0.93) (Sección 6).
+Diversificar cuesta calidad: para la batería el NDCG@10 baja de 0.88 a 0.63 y la utilidad real media de la lista de 4,098 a 2,751 \$/MWh, a cambio de pasar de 3 a 10 comunidades. Para la carga industrial la pérdida es pequeña (0.96 a 0.93) (Sección 6).
 
-La lista para la batería tiene seis nodos de la península, dos de Oaxaca, uno de Guerrero y la interconexión con Belice, y 8 de sus 10 nodos están en el top 10 real de octubre. Chankanaab, en Cozumel, fue el mejor nodo real con un spread de 8,871 $/MWh. Belice ocupa el primer lugar de la lista, pero es una interconexión internacional y un sistema en uso debería excluirla (Sección 7).
+La lista para la batería tiene seis nodos de la península, dos de Oaxaca, uno de Guerrero y la interconexión con Belice, y 8 de sus 10 nodos están en el top 10 real de octubre. Chankanaab, en Cozumel, fue el mejor nodo real con un spread de 8,871 \$/MWh. Belice ocupa el primer lugar de la lista, pero es una interconexión internacional y un sistema en uso debería excluirla (Sección 7).
 
 La recomendación ítem-ítem es la parte más estable: los vecinos elegidos con agosto y septiembre tienen una correlación media de 0.948 en octubre, contra 0.429 al azar y 0.969 como máximo posible, y se recupera el 66 % de los vecinos exactos de octubre (Sección 8).
 

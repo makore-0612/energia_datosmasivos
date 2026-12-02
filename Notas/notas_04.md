@@ -6,7 +6,7 @@ Notebook: [`notebooks/04_co_congestion.ipynb`](../notebooks/04_co_congestion.ipy
 
 ### Qué se hace
 
-Responde la pregunta de la Fase 2b: qué nodos se congestionan juntos. Cada hora es una canasta, y sus ítems son pares (clase de gemelos, signo) cuyo representante tuvo una congestión de al menos su percentil 90 y 10 $/MWh. Sobre esas canastas se aplican A-Priori, PCY y SON, implementados a mano y validados contra `mlxtend`, además de FP-Growth. Con los itemsets se generan reglas de asociación, y con los pares frecuentes se construye un grafo de co-congestión con PageRank y comunidades de Louvain, que se comparan con la jerarquía del CENACE y entre meses.
+Responde la pregunta de la Fase 2b: qué nodos se congestionan juntos. Cada hora es una canasta, y sus ítems son pares (clase de gemelos, signo) cuyo representante tuvo una congestión de al menos su percentil 90 y 10 \$/MWh. Sobre esas canastas se aplican A-Priori, PCY y SON, implementados a mano y validados contra `mlxtend`, además de FP-Growth. Con los itemsets se generan reglas de asociación, y con los pares frecuentes se construye un grafo de co-congestión con PageRank y comunidades de Louvain, que se comparan con la jerarquía del CENACE y entre meses.
 
 ### Glosario de conceptos nuevos
 
