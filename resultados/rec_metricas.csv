@@ -1,0 +1,25 @@
+perfil,modelo,NDCG@10,Precision@10,Spearman
+bateria_4h,azar,0.1999,0.1075,-0.0117
+bateria_4h,media del CCR,0.7852,0.8,0.5734
+bateria_4h,popularidad,0.902,1.0,0.7377
+bateria_4h,último mes,0.8987,1.0,0.7928
+bateria_4h,k-NN,0.8836,1.0,0.456
+bateria_4h,k-NN por mes,0.8793,1.0,0.8179
+solar,azar,0.2403,0.094,-0.0051
+solar,media del CCR,0.7428,0.9,0.7679
+solar,popularidad,0.9936,1.0,0.9312
+solar,último mes,0.987,1.0,0.9224
+solar,k-NN,0.9241,0.9,0.8093
+solar,k-NN por mes,0.9451,1.0,0.8191
+eolica_nocturna,azar,0.2597,0.113,-0.0007
+eolica_nocturna,media del CCR,0.7771,0.9,0.5925
+eolica_nocturna,popularidad,0.9975,1.0,0.8615
+eolica_nocturna,último mes,0.997,1.0,0.8822
+eolica_nocturna,k-NN,0.9329,0.9,0.7035
+eolica_nocturna,k-NN por mes,0.9606,1.0,0.825
+carga_industrial_plana,azar,0.8878,0.108,0.0036
+carga_industrial_plana,media del CCR,0.9336,0.4,0.5734
+carga_industrial_plana,popularidad,0.9869,0.9,0.8838
+carga_industrial_plana,último mes,0.9962,1.0,0.893
+carga_industrial_plana,k-NN,0.9716,0.9,0.7047
+carga_industrial_plana,k-NN por mes,0.9582,0.9,0.8264
