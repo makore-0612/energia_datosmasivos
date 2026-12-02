@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Precios nodales del SEN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: exposición académica, clara, de noche
+   IDEA: la red eléctrica vista desde arriba de noche; cada diapositiva es una ciudad que se prende
+   PICTURE: subestaciones animadas, estelas de luz entre diapositivas, figuras sobre papel cálido
+   COLOUR and TYPE: noche #070B15 y #0E1626, luz de sodio #E9B872, azul eléctrico suave #8DB4E2; Space Grotesk + Inter
+   LAYOUT: escenario fijo 1920×1080 escalado; encabezado arriba, idea a la izquierda, figura a la derecha */
+:root{color-scheme:dark;--n0:#070B15;--n1:#0E1626;--n2:#131C2E;--ln:#23304A;--ink:#EDEFF4;--mist:#AEB8CC;--dim:#7D88A0;--am:#E9B872;--bl:#8DB4E2;--co:#E58A6B}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--n0);overflow:hidden}
+body{font-family:Inter,system-ui,sans-serif;color:var(--mist)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;z-index:1}
+.slide{position:absolute;inset:0;padding:110px 128px 140px;display:none;flex-direction:column}
+.slide.active,.slide.out{display:flex}
+.slide.out{animation:out .42s ease-in forwards;pointer-events:none}
+@keyframes out{to{opacity:0;transform:translateX(calc(var(--dir,1)*-60px));filter:blur(8px) brightness(1.6)}}
+.slide.active .r{animation:rise .85s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*130ms + 280ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px);filter:blur(6px)}}
+.slide.active .fig{animation:lit 1.3s ease-out both;animation-delay:calc(var(--d,2)*130ms + 280ms)}
+@keyframes lit{from{opacity:0;filter:brightness(.25) blur(4px);transform:scale(.985)}60%{filter:brightness(1.12)}}
+.eb{font-size:24px;font-weight:600;color:var(--am);letter-spacing:.06em;margin-bottom:14px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:var(--ink);margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:54px;line-height:1.08;max-width:1560px}
+h3{font-size:32px;line-height:1.15;margin-bottom:10px}
+p{margin:0;font-size:27px;line-height:1.42}
+b{color:var(--ink);font-weight:600}.am{color:var(--am)}.bl{color:var(--bl)}.co{color:var(--co)}
+.hd{margin-bottom:48px}
+.split{flex:1;display:grid;grid-template-columns:620px minmax(0,1fr);gap:64px;align-items:center}
+.split.wide-l{grid-template-columns:760px minmax(0,1fr)}
+.pts{display:flex;flex-direction:column;gap:30px}
+.pt{padding-left:26px;position:relative}
+.pt::before{content:"";position:absolute;left:0;top:12px;width:9px;height:9px;border-radius:50%;background:var(--am);box-shadow:0 0 14px 3px rgba(233,184,114,.5)}
+.pt.b::before{background:var(--bl);box-shadow:0 0 14px 3px rgba(141,180,226,.5)}
+.fig{width:100%;max-height:100%;object-fit:contain;border-radius:14px;background:#F4F2ED;box-shadow:0 0 0 1px rgba(237,239,244,.1),0 30px 90px rgba(0,0,0,.55),0 0 120px rgba(233,184,114,.07)}
+.figbox{display:flex;align-items:center;justify-content:center;height:100%;max-height:760px}
+.figbox .fig{max-height:740px}
+.cards{display:grid;gap:28px}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:linear-gradient(180deg,rgba(19,28,46,.92),rgba(14,22,38,.92));border:1px solid var(--ln);border-radius:20px;padding:36px 34px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(233,184,114,.55),transparent)}
+.card p{font-size:25px}
+.card .k{font-family:'Space Grotesk',system-ui,sans-serif;font-size:58px;font-weight:600;color:var(--am);line-height:1;margin-bottom:14px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.st .k{font-family:'Space Grotesk',system-ui,sans-serif;font-size:48px;font-weight:600;color:var(--am);line-height:1.05}
+.st p{font-size:24px;margin-top:6px}
+.note{font-size:24px;color:var(--dim)}
+.scene{display:block;width:100%;height:100%}
+/* portada */
+.cover{padding:0}.cover .scene{position:absolute;inset:0}
+.cover .txt{position:absolute;left:128px;top:250px;width:980px}
+.cover h1{font-size:104px;line-height:1;letter-spacing:-.01em}
+.cover .sub{font-size:32px;margin-top:34px;color:var(--mist);max-width:860px}
+.cover .who{position:absolute;left:128px;bottom:110px;font-size:26px;color:var(--mist);line-height:1.6}
+.cover .who b{font-size:28px}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,11,21,.92) 0%,rgba(7,11,21,.6) 45%,rgba(7,11,21,0) 75%)}
+/* separadores */
+.div{justify-content:center}
+.div .num{font-family:'Space Grotesk',system-ui,sans-serif;font-size:40px;color:var(--am);font-weight:500;margin-bottom:22px}
+.div h2{font-size:92px;max-width:1400px;line-height:1.02}
+.div .sub{font-size:32px;margin-top:30px;max-width:1200px}
+.wire{position:relative;height:2px;margin-top:80px;width:1664px;background:linear-gradient(90deg,rgba(233,184,114,.0),rgba(233,184,114,.7) 20%,rgba(141,180,226,.6) 80%,rgba(141,180,226,0));transform-origin:0 50%}
+.slide.active .wire{animation:draw 1.6s .3s cubic-bezier(.3,.6,.2,1) both}
+@keyframes draw{from{transform:scaleX(0)}}
+.lamps{position:absolute;left:0;top:-7px;width:100%;height:16px}
+.lamps i{position:absolute;top:0;width:16px;height:16px;border-radius:50%;background:#FFE7BD;box-shadow:0 0 18px 6px rgba(233,184,114,.55),0 0 60px 10px rgba(233,184,114,.18)}
+.lamps i.b{background:#DDEBFA;box-shadow:0 0 18px 6px rgba(141,180,226,.55),0 0 60px 10px rgba(141,180,226,.18)}
+.slide.active .lamps i{animation:on .9s both}
+@keyframes on{0%{opacity:0;transform:scale(.3)}55%{opacity:1;transform:scale(1.35)}100%{opacity:1}}
+/* fórmula */
+.formula{font-family:'Space Grotesk',system-ui,sans-serif;font-size:150px;font-weight:600;color:var(--ink);display:flex;gap:42px;align-items:baseline;margin:6px 0 42px}
+.formula span{display:inline-block}
+.slide.active .formula .t{animation:glow 1s both}
+@keyframes glow{from{opacity:0;filter:blur(10px)}50%{text-shadow:0 0 50px rgba(233,184,114,.9)}to{text-shadow:0 0 30px rgba(233,184,114,.25)}}
+.formula .op{color:var(--dim);font-weight:400}
+.band{margin-top:34px;border:1px solid rgba(233,184,114,.45);border-radius:20px;padding:30px 36px;background:rgba(233,184,114,.07);display:flex;gap:40px;align-items:center}
+.band .k{flex:none;font-family:'Space Grotesk',system-ui,sans-serif;font-size:44px;color:var(--am);font-weight:600;white-space:nowrap}
+/* frase */
+.state{background:var(--am);justify-content:center}
+.state h2{color:#0A0F1C;font-size:84px;line-height:1.08;max-width:1550px}
+.state p{color:#2A2416;font-size:34px;margin-top:40px;max-width:1300px}
+/* tabla */
+table{width:100%;border-collapse:collapse;font-size:25px}
+th{text-align:left;font-family:'Space Grotesk',system-ui,sans-serif;font-weight:600;color:var(--am);font-size:24px;padding:0 18px 14px;border-bottom:1px solid var(--ln)}
+td{padding:13px 18px;border-bottom:1px solid rgba(35,48,74,.7);vertical-align:top;line-height:1.35}
+td:first-child{color:var(--ink);font-weight:500}
+tr.grp td{color:var(--bl);font-family:'Space Grotesk',system-ui,sans-serif;font-weight:600;font-size:24px;padding-top:20px;border-bottom:none}
+.num-r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mini td,.mini th{padding:8px 16px}.mini{font-size:24px}.mini tr.grp td{padding-top:12px}
+/* navegación */
+#ui{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:5;opacity:.25;transition:opacity .3s}
+#ui:hover,#ui:focus-within{opacity:1}
+#ui button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:rgba(14,22,38,.8);color:var(--ink);font-size:20px;cursor:pointer}
+#ui button:focus-visible{outline:2px solid var(--am)}
+#dots{display:flex;gap:7px;align-items:center}
+#dots i{width:7px;height:7px;border-radius:50%;background:#2A3550;cursor:pointer;transition:all .4s}
+#dots i.v{background:#6B5A3C}
+#dots i.c{background:#FFE7BD;box-shadow:0 0 10px 3px rgba(233,184,114,.7);transform:scale(1.4)}
+#cnt{font-size:15px;color:var(--mist);min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
+#notes{position:fixed;left:24px;right:24px;bottom:64px;max-height:30vh;overflow:auto;background:rgba(14,22,38,.95);border:1px solid var(--ln);border-radius:14px;padding:18px 22px;font-size:17px;line-height:1.5;color:var(--ink);display:none;z-index:6}
+#notes.show{display:block}
+aside{display:none}
+@media (prefers-reduced-motion:reduce){.slide *{animation:none!important}.slide.out{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="stage">
+
+<section class="slide cover">
+<canvas class="scene" data-s="net" data-w="1920" data-h="1080"></canvas>
+<div class="shade"></div>
+<div class="txt">
+<div class="eb r" style="--d:0">Datos Masivos II · Proyecto final</div>
+<h1 class="r" style="--d:1">Dónde vale más la electricidad</h1>
+<p class="sub r" style="--d:2">Grafos y recomendación sobre los precios nodales del Sistema Eléctrico Nacional, de agosto a octubre de 2026</p>
+</div>
+<div class="who r" style="--d:4"><b>Karen A. Castrillo · Nadia Ramos · Ángel J. Zamora</b><br>IIMAS, UNAM · Diciembre de 2026</div>
+<aside>Presentamos el proyecto final: usamos los precios del mercado eléctrico para encontrar estructura de red y para recomendar dónde ubicar un proyecto.</aside>
+</section>
+
+<section class="slide div">
+<div class="num r" style="--d:0">Parte 1</div>
+<h2 class="r" style="--d:1">Qué es un nodo y cómo se pone precio a su energía</h2>
+<div class="wire"><div class="lamps"></div></div>
+<aside>Antes de los datos, el vocabulario: nodo, PML y congestión.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">El nodo</div><h2 class="r" style="--d:1">Un nodo es una subestación donde el mercado calcula un precio, hora por hora</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>NodoP: nodo de precio</h3><p>Un punto de la red, casi siempre una subestación a cierto nivel de tensión. El CENACE publica su precio para cada hora.</p></div>
+<div class="pt b r" style="--d:3"><h3>La clave dice dónde está</h3><p><b>07</b> RIN <b>161</b>: región del centro de control, subestación (Río Nuevo) y tensión en kV.</p></div>
+<div class="pt r" style="--d:4"><h3>2,459 nodos × 2,208 horas</h3><p>Cada nodo del SIN tiene un precio en cada hora del 1 de agosto al 31 de octubre de 2026.</p></div>
+</div>
+<div class="r" style="--d:2;height:660px"><canvas class="scene" data-s="nodo" data-w="992" data-h="652"></canvas></div>
+</div>
+<aside>Cada luz es una subestación; las líneas con torres son la red de transmisión y los pulsos son energía que viaja. Un nodo no es la subestación completa sino un punto de precio: una misma subestación puede tener nodos a varias tensiones.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">El precio</div><h2 class="r" style="--d:1">El precio de cada nodo se arma con tres piezas</h2></div>
+<div class="formula"><span class="t" style="animation-delay:.35s">PML</span><span class="op r" style="--d:1">=</span><span class="t" style="animation-delay:.75s">E</span><span class="op r" style="--d:2">+</span><span class="t bl" style="animation-delay:1.05s">L</span><span class="op r" style="--d:3">+</span><span class="t co" style="animation-delay:1.35s">C</span></div>
+<div class="cards c3">
+<div class="card r" style="--d:4"><h3>E · energía</h3><p>Precio del nodo de referencia. <b>Es igual para todos los nodos</b> en la misma hora: no distingue un nodo de otro.</p></div>
+<div class="card r" style="--d:5"><h3 class="bl">L · pérdidas</h3><p>Lo que cuesta la energía que se disipa en las líneas para llegar al nodo. Puede ser negativa.</p></div>
+<div class="card r" style="--d:6"><h3 class="co">C · congestión</h3><p>Aparece cuando alguna línea llega a su límite. Encarece un lado de la red y abarata el otro.</p></div>
+</div>
+<div class="band r" style="--d:7"><div class="k">L + C</div><p><b>Componente nodal:</b> la parte del precio que depende de dónde está el nodo. Con ella comparamos nodos en todo el proyecto. La identidad se cumple en las 5.4 millones de filas, con error máximo de 0.02 $/MWh.</p></div>
+<aside>PML es precio marginal local: lo que cuesta abastecer un megawatt-hora más en ese nodo y esa hora. Como E es común, si comparamos PML todos los nodos se parecen; por eso trabajamos con L + C.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">La congestión</div><h2 class="r" style="--d:1">Cuando una línea se llena, los precios se separan</h2></div>
+<div class="r" style="--d:2;flex:1;min-height:0"><canvas class="scene" data-s="cong" data-w="1664" data-h="600"></canvas></div>
+<p class="note r" style="--d:4;margin-top:8px">Lo que se satura no es la subestación sino la línea que llega a ella. En los datos, una hora está congestionada en un nodo si |C| ≥ 10 $/MWh.</p>
+<aside>La energía solar barata del norte no puede llegar a la península porque la línea va al 100 %. La península prende una planta local más cara: su C sube. En el norte sobra energía que no puede salir: su C baja, incluso a precios negativos.</aside>
+</section>
+
+<section class="slide state">
+<h2 class="r" style="--d:0">Si la red no tuviera límites ni pérdidas, todos los nodos tendrían el mismo precio.</h2>
+<p class="r" style="--d:2">Las diferencias entre nodos son una huella de la red. Por eso podemos construir grafos con precios aunque no tengamos los cables.</p>
+<aside>Esta es la idea que conecta el mercado con los grafos.</aside>
+</section>
+
+<section class="slide div">
+<div class="num r" style="--d:0">Parte 2</div>
+<h2 class="r" style="--d:1">Con qué datos contamos y qué nos dijeron</h2>
+<div class="wire"><div class="lamps"></div></div>
+<aside>Inventario de fuentes y hallazgos del análisis exploratorio.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Fuentes</div><h2 class="r" style="--d:1">Dos fuentes oficiales del CENACE y un archivo sin documentación</h2></div>
+<div class="cards c3" style="flex:1;align-content:center">
+<div class="card r" style="--d:2"><div class="k">5.4 M</div><h3>Precios marginales locales</h3><p>Mercado del Día en Adelanto, solo SIN. 6 CSV quincenales, 347 MB, del 1 de agosto al 31 de octubre de 2026. 5,426,784 filas nodo-hora, <b>sin nulos ni duplicados</b>.</p></div>
+<div class="card r" style="--d:3"><div class="k">2,611</div><h3>Catálogo de NodosP</h3><p>3 versiones; usamos la del 23 de octubre. 19 columnas: jerarquía, tensión, tipo de modelado, municipio. Trae el historial de cambios desde 2018.</p></div>
+<div class="card r" style="--d:4"><div class="k bl">42 %</div><h3>atlas.json</h3><p>Centrales, subestaciones y líneas, sin coordenadas ni documentación. Solo 42 % se une por nombre, así que lo usamos agregado por región y división.</p></div>
+</div>
+<aside>Baja California y Baja California Sur no vienen en los precios: 152 nodos del catálogo sin precio son exactamente esos. Los dos nodos incompletos son altas recientes del catálogo.</aside>
+</section>
+
+<section class="slide">
+<div class="hd" style="margin-bottom:28px"><div class="eb r" style="--d:0">Tipos de datos</div><h2 class="r" style="--d:1">Qué tipo de variable trae cada fuente</h2></div>
+<table class="r mini" style="--d:2">
+<tr><th style="width:34%">Variable</th><th style="width:24%">Tipo</th><th>Qué contiene</th></tr>
+<tr class="grp"><td colspan="3">Precios</td></tr>
+<tr><td>Fecha y hora</td><td>Temporal</td><td>92 días × 24 horas, numeradas del 1 al 24</td></tr>
+<tr><td>Clave del nodo</td><td>Categórica, identificador</td><td>2,459 claves, como 07RIN-161</td></tr>
+<tr><td>PML, E, L, C</td><td>Numérica continua, $/MWh</td><td>Mediana del PML: 670; máximo: 20,088. L y C pueden ser negativas</td></tr>
+<tr class="grp"><td colspan="3">Catálogo</td></tr>
+<tr><td>Sistema, centro de control, zona de carga, región de transmisión</td><td>Categórica jerárquica</td><td>3 sistemas, 7 centros de control en el SIN, 108 zonas de carga, 52 regiones</td></tr>
+<tr><td>Tensión</td><td>Ordinal, kV</td><td>De 34 a 400 kV; 115 kV es la más común</td></tr>
+<tr><td>Modelado de carga y generación</td><td>Categórica</td><td>Directa, indirecta o sin carga o generación</td></tr>
+<tr><td>Municipio y entidad</td><td>Categórica geográfica</td><td>Para ubicar cada nodo en el centroide de su municipio</td></tr>
+<tr class="grp"><td colspan="3">atlas.json</td></tr>
+<tr><td>Capacidad, MVA, tecnología</td><td>Numérica y categórica</td><td>Solo como atributos agregados por región y división</td></tr>
+</table>
+<aside>Directa: el elemento está en el modelo de la red con nombre propio. Indirecta: se asigna al nodo como un total agregado, como el consumo de una ciudad.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Catálogo</div><h2 class="r" style="--d:1">Casi todos los nodos son puntos de consumo a 115 kV</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>1,945 de 2,611 nodos a 115 kV</h3><p>Es la subtransmisión, donde se conectan las cargas. La red troncal de 230 y 400 kV suma 312 nodos.</p></div>
+<div class="pt b r" style="--d:3"><h3>2,094 nodos sin generación</h3><p>Y 2,162 con carga solo indirecta: consumo urbano agregado. Solo unos cientos tienen plantas o grandes consumidores con nombre propio.</p></div>
+<div class="pt r" style="--d:4"><h3>Occidental tiene más nodos</h3><p>733 nodos; en el SIN, Peninsular es la que menos tiene, con 115.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/eda31.png" alt="Barras de nodos por centro de control y nivel de tensión"></div>
+</div>
+<aside>Para recomendar ubicaciones, estos campos distinguen los nodos donde ya hay generación de los que solo consumen.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Catálogo</div><h2 class="r" style="--d:1">La lista de nodos cambia despacio: 164 cambios desde 2018</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Es el historial, no los precios</h3><p>El catálogo trae una hoja con cada alta, baja o corrección desde 2018. Los precios siguen siendo de agosto a octubre de 2026.</p></div>
+<div class="pt b r" style="--d:3"><h3>Antes más, ahora menos</h3><p>De 50 a 65 nodos por año entre 2018 y 2021; desde 2022, de 20 a 35, casi todo altas.</p></div>
+<div class="pt r" style="--d:4"><h3>Dos altas en nuestro periodo</h3><p>03TLJ-230 y 03MPK-115 no tienen todas las horas. Basta con la versión del 23 de octubre.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/eda32.png" alt="Nodos mencionados en el historial de cambios por año y tipo"></div>
+</div>
+<aside>El conteo es aproximado: se buscaron claves dentro de un texto libre.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Distribución</div><h2 class="r" style="--d:1">Los precios tienen colas largas, y la congestión es la pieza más extrema</h2></div>
+<img class="fig" style="--d:2;max-height:440px" src="figs/eda51.png" alt="Histogramas en escala logarítmica de PML, pérdidas y congestión">
+<div class="strip">
+<div class="st r" style="--d:4"><div class="k">1,178 vs 670</div><p>PML medio contra mediano, en $/MWh: la cola derecha jala la media</p></div>
+<div class="st r" style="--d:5"><div class="k">20,088</div><p>PML máximo, $/MWh; el percentil 99 es 5,048</p></div>
+<div class="st r" style="--d:6"><div class="k co">−5,782 a 18,879</div><p>Rango de la congestión: mediana cero, pero cuando aparece domina</p></div>
+<div class="st r" style="--d:7"><div class="k bl">0.1 %</div><p>Precios negativos, casi todos en el Norte y en pocas horas</p></div>
+</div>
+<aside>El eje vertical es logarítmico para que se vean las colas. No eliminamos los extremos: son el fenómeno que estudiamos.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Geografía</div><h2 class="r" style="--d:1">La ubicación pesa tanto como la hora: de +2,128 en Riviera Maya a −368 en Caborca</h2></div>
+<div class="split wide-l">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Sureste caro, norte barato</h3><p>Las 12 zonas más caras son de Peninsular y Oriental; las 12 más baratas, de Noroeste y Norte.</p></div>
+<div class="pt b r" style="--d:3"><h3>El norte exporta, el sureste importa</h3><p>Con las líneas saturadas, el norte se queda con energía barata y el sureste paga la congestión.</p></div>
+<div class="pt r" style="--d:4"><h3>La región de transmisión explica el 95 %</h3><p>De la variación de la componente nodal en cada hora. La zona de carga explica 89 % y el centro de control 71 %.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2;max-height:640px" src="figs/eda72.png" alt="Zonas de carga con la componente nodal media más baja y más alta"></div>
+</div>
+<aside>La región de transmisión se definió alrededor de los enlaces que se saturan; los precios confirman que la partición eléctrica describe mejor la red que la comercial.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Congestión</div><h2 class="r" style="--d:1">Ningún nodo se libra de la congestión, y un bloque la vive casi siempre</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Fracción de horas congestionadas</h3><p>Horas del nodo con |C| ≥ 10 $/MWh, entre las 2,208 horas del periodo.</p></div>
+<div class="pt b r" style="--d:3"><h3>Dos grupos</h3><p>La mitad de los nodos está congestionada del 43 % al 52 % del tiempo; el 10 %, más del 83 %. El mínimo es 23 %.</p></div>
+<div class="pt r" style="--d:4"><h3>Cambia con la hora y el mes</h3><p>Norte y Noroeste, de 13 a 18 h, cuando la solar no puede salir; Peninsular, de noche. Octubre: 72 % congestionado, contra 26 % en agosto.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/eda81.png" alt="Histograma de la fracción de horas congestionadas por nodo"></div>
+</div>
+<aside>El bloque de la derecha son nodos con una relación casi permanente con alguna restricción: candidatos a formar grupos propios en un grafo.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Similitud</div><h2 class="r" style="--d:1">Centro-sur y norte se mueven al revés: cuando uno se encarece, el otro se abarata</h2></div>
+<div class="split wide-l">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Dos bloques</h3><p>Central, Oriental y Occidental se parecen entre sí (0.59 a 0.84). Noroeste y Norte forman otro (0.60); Noreste queda en medio.</p></div>
+<div class="pt b r" style="--d:3"><h3>Entre bloques, cero o negativa</h3><p>La congestión que abarata el norte es la misma que encarece el centro.</p></div>
+<div class="pt r" style="--d:4"><h3>Peninsular, la más homogénea</h3><p>0.90 por dentro, ligada sobre todo a Oriental (0.50), su vecino eléctrico. Con el PML completo todo correlaciona (mediana 0.85) por la E común.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2;max-height:640px" src="figs/eda92.png" alt="Mapa de calor de la correlación media de la componente nodal entre centros de control"></div>
+</div>
+<aside>Cada celda es la correlación media de la componente nodal entre los nodos de dos centros de control.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Lo que nos dejó el EDA</div><h2 class="r" style="--d:1">Cuatro decisiones que salieron del análisis exploratorio</h2></div>
+<div class="cards c4" style="flex:1;align-content:center">
+<div class="card r" style="--d:2"><h3>Comparar con L + C</h3><p>La E es idéntica en todos los nodos cada hora; toda la información espacial está en pérdidas y congestión.</p></div>
+<div class="card r" style="--d:3"><h3>La red ya se ve</h3><p>El <b>98 %</b> de las aristas con correlación ≥ 0.99 une nodos del mismo centro de control.</p></div>
+<div class="card r" style="--d:4"><h3>Octubre es otro régimen</h3><p>El periodo no es estacionario: hay que leer cada resultado sabiendo que octubre está más restringido.</p></div>
+<div class="card r" style="--d:5"><h3>Muchos nodos son gemelos</h3><p>Con correlación ≥ 0.999, unos 2,200 nodos tienen un gemelo. Agruparlos reduce el problema.</p></div>
+</div>
+<aside>Estas cuatro decisiones son el puente entre el EDA y el resto de los notebooks.</aside>
+</section>
+
+<section class="slide div">
+<div class="num r" style="--d:0">Parte 3</div>
+<h2 class="r" style="--d:1">Del precio al grafo</h2>
+<p class="sub r" style="--d:2">Preparación, grafo de similitud y grafo de co-congestión</p>
+<div class="wire"><div class="lamps"></div></div>
+<aside>Notebooks 02, 03 y 04.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Preparación · clases de gemelos</div><h2 class="r" style="--d:1">Los nodos con precios casi idénticos se juntan en una clase</h2></div>
+<div class="r" style="--d:2;flex:1;min-height:0"><canvas class="scene" data-s="gem" data-w="1664" data-h="620"></canvas></div>
+<aside>Unimos con una arista cada par de nodos cuya componente nodal tiene correlación de al menos 0.999. Una clase es una componente conexa de ese grafo: A y C pueden no llegar a 0.999 entre sí, pero si los dos se parecen tanto a B, quedan juntos. De cada clase usamos un representante: el nodo de mayor tensión, y si hay empate, el primero por clave.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Preparación</div><h2 class="r" style="--d:1">2,457 nodos se reducen a 414 representantes</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>347 MB → 88 MB</h3><p>Los CSV pasan a Parquet particionado por mes; ningún archivo procesado pasa los 100 MB de GitHub.</p></div>
+<div class="pt b r" style="--d:3"><h3>414 clases de gemelos</h3><p>Correlación ≥ 0.999 con componentes conexas: 234 clases de un solo nodo; la mayor tiene 175, con un par mínimo de 0.90.</p></div>
+<div class="pt r" style="--d:4"><h3>Por qué no un umbral más bajo</h3><p>Con 0.99 se encadenan nodos distintos: una clase de 1,111 nodos con un par a 0.09.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/prep41.png" alt="Tamaño de las clases de gemelos"></div>
+</div>
+<aside>Encadenamiento: A se parece a B y B a C, pero A no se parece a C. El enlace completo daría 697 clases; se conservaron las componentes conexas por ser las del contrato de datos.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Preparación · canastas</div><h2 class="r" style="--d:1">Una canasta por hora: entran las clases cuyo representante se congestionó más de lo usual</h2></div>
+<div class="r" style="--d:2;flex:1;min-height:0"><canvas class="scene" data-s="cesta" data-w="1664" data-h="620"></canvas></div>
+<aside>Cada barra es el |C| del representante de una clase en esa hora. La línea punteada es su propio percentil 90 de |C| en todo el periodo. Si la barra la rebasa y además pasa de 10 $/MWh, la clase entra a la canasta de esa hora con su signo: c012+ si la congestión lo encarece, c012− si lo abarata. Así cada nodo aporta solo sus horas de congestión inusual.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Preparación</div><h2 class="r" style="--d:1">Canastas manejables y el spread que usará la batería</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>41.4 ítems por canasta</h3><p>Ítem = clase de gemelos con su signo, si |C| supera su propio percentil 90 y 10 $/MWh. Hay 1,047 horas vacías.</p></div>
+<div class="pt b r" style="--d:3"><h3>Sin filtrar sería inviable</h3><p>Con todos los nodos congestionados, la mediana sería de 826 ítems por hora.</p></div>
+<div class="pt r" style="--d:4"><h3>Spread diario: 1,001 a 7,184 $/MWh</h3><p>Media de 2,016: diferencia entre las 4 horas más caras y las 4 más baratas, base de la recomendación para baterías.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/prep71.png" alt="Spread diario medio por centro de control"></div>
+</div>
+<aside>La media de ítems sube de 5.1 en agosto a 75.6 en octubre: otra señal de que octubre es otro régimen.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Grafo de similitud</div><h2 class="r" style="--d:1">Encontrar vecinos parecidos sin comparar todos los pares</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Punto de partida</h3><p>Cargamos la matriz de componente nodal, las clases de gemelos y los atributos, y mostramos que la similitud coseno entre series estandarizadas es la correlación de Pearson.</p></div>
+<div class="pt b r" style="--d:3"><h3>LSH con hiperplanos aleatorios</h3><p>Implementado a mano. Con 24 filas y 16 bandas revisa el 9.6 % de los pares y recupera el 98 % de los vecinos exactos.</p></div>
+<div class="pt r" style="--d:4"><h3>Hoy cabe el exacto; mañana no</h3><p>Con 100,000 nodos la matriz exacta ocuparía 80 GB y haría 19 veces más operaciones que LSH.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/sim21.png" alt="Curva S observada y teórica de LSH"></div>
+</div>
+<aside>La curva S observada sigue a la teórica: LSH se comporta como predice la teoría.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Grafo de similitud</div><h2 class="r" style="--d:1">Sin ver el mapa, el grafo redibuja la geografía</h2></div>
+<img class="fig" style="--d:2;max-height:470px" src="figs/sim51.png" alt="Comunidades de Louvain frente a centros de control en el mapa">
+<div class="strip">
+<div class="st r" style="--d:4"><div class="k">2,664</div><p>Aristas del grafo kNN entre los 414 representantes</p></div>
+<div class="st r" style="--d:5"><div class="k">13 · 0.82</div><p>Comunidades de Louvain y su modularidad</p></div>
+<div class="st r" style="--d:6"><div class="k">ARI 0.45</div><p>De Louvain con los centros de control</p></div>
+<div class="st r" style="--d:7"><div class="k bl">ARI 0.44</div><p>De propagación de etiquetas con las regiones de transmisión</p></div>
+</div>
+<aside>PageRank propio por iteración de potencia, validado contra networkx. Las comunidades se parecen más a la partición eléctrica que a la comercial.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Grafo de similitud</div><h2 class="r" style="--d:1">El sureste se encarece de noche y el norte se abarata a media tarde</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Comunidad del sureste</h3><p>548 nodos de Oriental y Peninsular, con componente nodal media de +659 $/MWh.</p></div>
+<div class="pt b r" style="--d:3"><h3>Comunidad del norte</h3><p>Noroeste y Norte juntos, con −238 $/MWh.</p></div>
+<div class="pt r" style="--d:4"><h3>Cambian entre meses</h3><p>ARI de 0.47 a 0.60 entre las comunidades de dos meses: la estructura gruesa se queda, los bloques intermedios se reacomodan.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/sim53.png" alt="Perfil horario de la componente nodal por comunidad"></div>
+</div>
+<aside>Cada línea es el perfil horario medio de una comunidad.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Co-congestión</div><h2 class="r" style="--d:1">Qué nodos se congestionan juntos</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Horas sistémicas fuera</h3><p>314 horas con más de 100 ítems dominan los conteos: 107,388 pares frecuentes con todas las horas, 1,745 con solo las locales.</p></div>
+<div class="pt b r" style="--d:3"><h3>A-Priori, PCY y SON a mano</h3><p>Validados con mlxtend. PCY elimina el 76 % de los pares; SON da el resultado global en 4 de 4 configuraciones.</p></div>
+<div class="pt r" style="--d:4"><h3>FP-Growth</h3><p>Pasa de 1,763 a 20,698 itemsets al bajar el soporte de 3 % a 1.5 %.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/cong12.png" alt="Horas sistémicas según el tamaño de la canasta"></div>
+</div>
+<aside>Una hora sistémica es una hora en la que casi todo el sistema está congestionado; no dice nada de qué nodos van juntos.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Co-congestión</div><h2 class="r" style="--d:1">La congestión separa a los nodos que se encarecen de los que se abaratan</h2></div>
+<img class="fig" style="--d:2;max-height:440px" src="figs/cong62.png" alt="Comunidades de co-congestión positivas y negativas en el mapa">
+<div class="strip">
+<div class="st r" style="--d:4"><div class="k">lift 49.8</div><p>Máximo entre 59,986 reglas: el corredor Golfo–península</p></div>
+<div class="st r" style="--d:5"><div class="k">9 de 10</div><p>Comunidades de un solo signo en el grafo de 184 ítems</p></div>
+<div class="st r" style="--d:6"><div class="k">ARI 0.51</div><p>De esas comunidades con los centros de control</p></div>
+<div class="st r" style="--d:7"><div class="k co">794 → 4,082</div><p>Pares frecuentes de agosto a octubre; nuevo corredor Central–Querétaro</p></div>
+</div>
+<aside>Las reglas con signos mezclados, que serían la huella de una restricción entre dos zonas, se reducen a 3 pares de regiones, todos con interconexiones internacionales.</aside>
+</section>
+
+<section class="slide div">
+<div class="num r" style="--d:0">Parte 4</div>
+<h2 class="r" style="--d:1">Recomendar dónde ubicar un proyecto</h2>
+<div class="wire"><div class="lamps"></div></div>
+<aside>Notebook 05: recomendación basada en contenido.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Planteamiento</div><h2 class="r" style="--d:1">El usuario es un perfil horario; el ítem, un nodo; la utilidad, el precio que captura</h2></div>
+<div class="cards c4">
+<div class="card r" style="--d:2"><h3>Batería de 4 horas</h3><p>Compra barato y vende caro: vale el spread diario.</p></div>
+<div class="card r" style="--d:3"><h3>Solar</h3><p>Produce de día y captura el precio de esas horas.</p></div>
+<div class="card r" style="--d:4"><h3>Eólica nocturna</h3><p>Produce de noche, cuando la energía es más cara.</p></div>
+<div class="card r" style="--d:5"><h3>Carga industrial plana</h3><p>Consume parejo y paga el precio: busca el nodo barato.</p></div>
+</div>
+<div class="band r" style="--d:6"><div class="k">k-NN</div><p>Regresión sobre un embedding de cada nodo (utilidad, tres componentes SVD del perfil horario y PageRank) con agosto y septiembre. Se evalúa en octubre con NDCG@10, Precision@10 y Spearman, frente a cuatro líneas base.</p></div>
+<p class="note r" style="--d:7;margin-top:26px">El orden de los nodos se conserva entre septiembre y octubre: Spearman de 0.79 a 0.92 según el perfil.</p>
+<aside>Los ítems son los 414 representantes de las clases de gemelos. No usamos las comunidades calculadas con los tres meses porque filtrarían octubre al modelo.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Perfiles</div><h2 class="r" style="--d:1">Cada perfil pesa las horas del día de forma distinta</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Solar</h3><p>Campana de las 7 a las 19 h, con el máximo a las 13 h.</p></div>
+<div class="pt b r" style="--d:3"><h3>Eólica nocturna</h3><p>Peso completo de las 20 a las 7 h y 0.35 durante el día.</p></div>
+<div class="pt r" style="--d:4"><h3>Carga industrial plana</h3><p>El mismo peso en las 24 horas; para ella, un precio bajo es mejor.</p></div>
+<div class="pt b r" style="--d:5"><h3>Batería de 4 horas</h3><p>No tiene perfil fijo: cada día carga en sus 4 horas más baratas y descarga en las 4 más caras.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/rec11.png" alt="Perfiles horarios de generación y consumo"></div>
+</div>
+<aside>La utilidad de un nodo para un perfil es su componente nodal ponderada por estos pesos: el precio capturado para un generador, menos el precio pagado para una carga, y el spread diario para la batería.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Embedding</div><h2 class="r" style="--d:1">Tres patrones horarios resumen el perfil de precios de cada nodo</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Componente 1 · 90.3 %</h3><p>Casi pareja en las 24 horas: qué tan caro es el nodo en general.</p></div>
+<div class="pt b r" style="--d:3"><h3>Componente 2 · 8.6 %</h3><p>Sube de noche, con el máximo a las 23 h: separa a los nodos que se encarecen de noche.</p></div>
+<div class="pt r" style="--d:4"><h3>Componente 3 · 0.6 %</h3><p>Pico de 20 a 21 h y caída a las 23 h: afina la hora del pico.</p></div>
+<div class="pt b r" style="--d:5"><h3>El embedding de cada nodo</h3><p>Utilidad del mes, sus cargas en estas tres componentes y su PageRank en el grafo de similitud del mes.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/rec31.png" alt="Pesos horarios de las tres componentes de la SVD, agosto"></div>
+</div>
+<aside>La SVD se calcula sobre los perfiles horarios de la componente nodal de cada mes; la figura es la de agosto. Cada curva dice cuánto pesa cada hora en esa componente.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Evaluación</div><h2 class="r" style="--d:1">En octubre, repetir el pasado gana por poco al k-NN</h2></div>
+<div class="split">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>Popularidad y último mes: 0.90 a 1.00</h3><p>NDCG@10 en los cuatro perfiles: los buenos nodos siguen siendo buenos.</p></div>
+<div class="pt b r" style="--d:3"><h3>k-NN: 0.88 a 0.97</h3><p>Muy cerca en la lista de 10, aunque ordena peor la lista completa.</p></div>
+<div class="pt r" style="--d:4"><h3>Azar: 0.20 a 0.26</h3><p>Salvo en la carga industrial (0.89), donde unos pocos nodos muy caros estiran la escala; ahí sirve más Precision@10.</p></div>
+</div>
+<div class="figbox"><img class="fig" style="--d:2" src="figs/rec51.png" alt="NDCG@10 en octubre por perfil y modelo"></div>
+</div>
+<aside>Último mes es la persistencia: recomendar los nodos con mayor utilidad en septiembre. Media del CCR asigna a cada nodo la utilidad media de su centro de control.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Resultados</div><h2 class="r" style="--d:1">Repetir el pasado es difícil de superar, pero la lista acierta</h2></div>
+<img class="fig" style="--d:2;max-height:300px" src="figs/rec71.png" alt="Listas recomendadas para la batería en el mapa">
+<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:30px;align-items:start">
+<table class="r mini" style="--d:4">
+<tr><th>Batería · octubre</th><th class="num-r">NDCG@10</th></tr>
+<tr><td>Azar</td><td class="num-r">0.20</td></tr>
+<tr><td>Popularidad</td><td class="num-r">0.90</td></tr>
+<tr><td>k-NN por mes</td><td class="num-r">0.88</td></tr>
+<tr><td>Lista diversificada (10 comunidades)</td><td class="num-r">0.63</td></tr>
+</table>
+<div class="pts">
+<div class="pt r" style="--d:5"><h3>8 de 10 aciertos</h3><p>De los 10 nodos recomendados para la batería, 8 están en el top 10 real de octubre: península y Oaxaca.</p></div>
+<div class="pt b r" style="--d:6"><h3>Estandarizar cada mes</h3><p>Sube el Spearman del k-NN de 0.46 a 0.82, sobre la persistencia (0.79). Se decidió tras ver octubre: es optimista.</p></div>
+</div>
+</div>
+<aside>Popularidad: los nodos con mayor utilidad media de agosto y septiembre. Persistencia: los de mayor utilidad en septiembre. Belice aparece primero en la lista, pero es una interconexión internacional y habría que excluirla.</aside>
+</section>
+
+<section class="slide div">
+<div class="num r" style="--d:0">Parte 5</div>
+<h2 class="r" style="--d:1">Lo que respondimos y lo que falta</h2>
+<div class="wire"><div class="lamps"></div></div>
+<aside>Conclusiones y limitaciones.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Conclusiones</div><h2 class="r" style="--d:1">Respuestas a las cuatro preguntas del proyecto</h2></div>
+<div class="cards c2" style="flex:1;align-content:center">
+<div class="card r" style="--d:2"><h3>¿Los precios tienen estructura de red?</h3><p><b>Sí.</b> Forman comunidades geográficas continuas, más parecidas a las regiones de transmisión que a las zonas de carga.</p></div>
+<div class="card r" style="--d:3"><h3>¿Escalan los métodos?</h3><p>Los algoritmos hechos a mano reproducen sus referencias. Hoy cabe el cálculo exacto; con cien veces más nodos, solo LSH.</p></div>
+<div class="card r" style="--d:4"><h3>¿Sirve recomendar dónde ubicar?</h3><p><b>Sí, para ordenar y explicar opciones.</b> Los buenos lugares son estables, así que un modelo con dos meses apenas iguala a la persistencia.</p></div>
+<div class="card r" style="--d:5"><h3>¿Es estable en el tiempo?</h3><p>Menos de lo que parece: octubre tuvo 15 veces más ítems por canasta. Se mantienen el sureste caro y el norte barato.</p></div>
+</div>
+<aside>Cualquier conclusión sobre un nodo concreto debe leerse para el periodo analizado.</aside>
+</section>
+
+<section class="slide">
+<div class="hd"><div class="eb r" style="--d:0">Limitaciones</div><h2 class="r" style="--d:1">Lo que el proyecto todavía no puede afirmar</h2></div>
+<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start">
+<div class="pts">
+<div class="pt r" style="--d:2"><h3>No tenemos la red física</h3><p>Nuestros grafos son de similitud y co-ocurrencia: sabemos que dos nodos se mueven juntos, no qué línea los separa.</p></div>
+<div class="pt b r" style="--d:3"><h3>Tres meses, un mercado, solo el SIN</h3><p>No alcanza para separar lo estacional de lo estructural.</p></div>
+<div class="pt r" style="--d:4"><h3>Un atlas sin documentación</h3><p>Separa los extremos (Golfo Centro 2.28, Valle de México Norte casi 0), pero no valida la co-congestión estadísticamente.</p></div>
+</div>
+<div class="pts">
+<div class="pt b r" style="--d:5"><h3>Decisiones de método</h3><p>Umbrales justificados pero no optimizados; PageRank casi igual al grado; batería sin pérdidas; interconexiones incluidas.</p></div>
+<div class="pt r" style="--d:6"><h3>Trabajo futuro</h3><p>La red física con OpenStreetMap, un año de datos y una capa social: pobreza energética con CONAPO e INEGI por municipio.</p></div>
+</div>
+</div>
+<aside>Las coordenadas municipales ya permiten unir los nodos con datos sociales por municipio.</aside>
+</section>
+
+<section class="slide cover">
+<canvas class="scene" data-s="net" data-w="1920" data-h="1080"></canvas>
+<div class="shade"></div>
+<div class="txt" style="top:320px">
+<h1 class="r" style="--d:0">Gracias</h1>
+<p class="sub r" style="--d:1">¿Preguntas?</p>
+</div>
+<div class="who r" style="--d:3"><b>github.com/makore-0612/energia_datosmasivos</b><br>Datos: CENACE, precios marginales locales del MDA y catálogo de NodosP, 2026</div>
+<aside>Cierre.</aside>
+</section>
+
+</div>
+<nav id="ui" aria-label="Navegación"><button id="prev" aria-label="Anterior">‹</button><div id="dots"></div><span id="cnt"></span><button id="next" aria-label="Siguiente">›</button></nav>
+<div id="notes"></div>
+<script>
+{
+const stage=document.getElementById('stage'),S=[...document.querySelectorAll('.slide')];
+let cur=0,busy=false,scale=1;
+function fit(){scale=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+scale+') translate(-50%,-50%)';stage.style.transformOrigin='0 0';stage.style.left='50%';stage.style.top='50%';stage.style.transform='translate(-50%,-50%) scale('+scale+')';stage.style.transformOrigin='50% 50%';}
+fit();addEventListener('resize',()=>{fit();bgR();});
+// lámparas de los separadores
+document.querySelectorAll('.lamps').forEach(l=>{let h='';for(let i=0;i<14;i++)h+='<i class="'+(i%3==2?'b':'')+'" style="left:'+(i*(1648/13))+'px;animation-delay:'+(0.5+i*0.11).toFixed(2)+'s"></i>';l.innerHTML=h;});
+// puntos de avance
+const dots=document.getElementById('dots');dots.innerHTML=S.map((_,i)=>'<i data-i="'+i+'"></i>').join('');
+dots.addEventListener('click',e=>{if(e.target.dataset.i)go(+e.target.dataset.i);});
+const notes=document.getElementById('notes');
+function ui(){[...dots.children].forEach((d,i)=>d.className=i==cur?'c':i<cur?'v':'');document.getElementById('cnt').textContent=(cur+1)+' / '+S.length;const a=S[cur].querySelector('aside');notes.textContent=a?a.textContent:'';try{history.replaceState(null,'','#s'+(cur+1));}catch(e){}}
+// fondo: luces que flotan y estelas en cada transición
+const bg=document.getElementById('bg'),b=bg.getContext('2d');let BW,BH,BD;
+function bgR(){BD=devicePixelRatio||1;BW=innerWidth;BH=innerHeight;bg.width=BW*BD;bg.height=BH*BD;}bgR();
+const M=[];for(let i=0;i<130;i++)M.push({x:Math.random(),y:Math.random(),z:.3+Math.random()*1.2,p:Math.random()*6.3,c:Math.random()<.7});
+const ST=[];let warp=0,wdir=1;
+function burst(dir){wdir=dir;warp=1;for(let i=0;i<70;i++){const L=150+Math.random()*650;ST.push({x:dir>0?-L-Math.random()*BW*.6:BW+Math.random()*BW*.6,y:Math.random()*BH,L,v:(1800+Math.random()*2600)*dir,w:.6+Math.random()*2.2,c:Math.random()<.68,a:.25+Math.random()*.6});}}
+let lt=performance.now();
+function bgDraw(now){const dt=Math.min(.05,(now-lt)/1000);lt=now;b.setTransform(BD,0,0,BD,0,0);b.clearRect(0,0,BW,BH);
+ const gr=b.createRadialGradient(BW*.7,BH*1.1,0,BW*.7,BH*1.1,BH*1.1);gr.addColorStop(0,'rgba(233,184,114,.06)');gr.addColorStop(1,'rgba(7,11,21,0)');b.fillStyle=gr;b.fillRect(0,0,BW,BH);
+ warp*=Math.pow(.15,dt);
+ for(const m of M){m.x+=(.004+warp*.6*m.z)*dt*wdir;if(m.x>1.02)m.x-=1.04;if(m.x<-.02)m.x+=1.04;const a=(.18+.16*Math.sin(now/1300*m.z+m.p))*(1+warp*2);const x=m.x*BW,y=m.y*BH,s=m.z*1.6;b.fillStyle=m.c?'rgba(233,184,114,'+a+')':'rgba(141,180,226,'+a+')';if(warp>.05){b.fillRect(x-warp*60*m.z*wdir,y,warp*60*m.z,s*.8);}b.fillRect(x,y,s,s);}
+ for(let i=ST.length-1;i>=0;i--){const s=ST[i];s.x+=s.v*dt;s.a*=Math.pow(.35,dt);if(s.a<.02||(s.v>0&&s.x>BW+s.L)||(s.v<0&&s.x<-s.L*2)){ST.splice(i,1);continue;}const x2=s.x+(s.v>0?s.L:-s.L);const g2=b.createLinearGradient(s.x,0,x2,0);const col=s.c?'233,184,114':'141,180,226';g2.addColorStop(0,'rgba('+col+',0)');g2.addColorStop(1,'rgba('+col+','+s.a+')');b.strokeStyle=g2;b.lineWidth=s.w;b.beginPath();b.moveTo(s.x,s.y);b.lineTo(x2,s.y);b.stroke();}
+}
+// escenas animadas
+const F='Inter,system-ui,sans-serif',AM='233,184,114',BL='141,180,226',CO='229,138,107';
+const lerp=(a,b2,u)=>a+(b2-a)*u,sm=u=>{u=Math.max(0,Math.min(1,u));return u*u*(3-2*u)};
+function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
+function halo(g,x,y,R,col,a){if(a<=0)return;const gr=g.createRadialGradient(x,y,0,x,y,R);gr.addColorStop(0,'rgba('+col+','+a+')');gr.addColorStop(1,'rgba('+col+',0)');g.fillStyle=gr;g.beginPath();g.arc(x,y,R,0,6.3);g.fill();}
+function tower(g,x,y,v){g.strokeStyle='rgba(174,184,204,'+(.5*v)+')';g.lineWidth=1.4;g.beginPath();g.moveTo(x-7,y+18);g.lineTo(x,y-16);g.lineTo(x+7,y+18);g.moveTo(x-11,y-8);g.lineTo(x+11,y-8);g.moveTo(x-8,y-1);g.lineTo(x+8,y-1);g.moveTo(x-5,y+8);g.lineTo(x+5,y+14);g.moveTo(x+5,y+8);g.lineTo(x-5,y+14);g.stroke();}
+function sub(g,x,y,v,s){s=s||1;halo(g,x,y,110*s,AM,.26*v);g.setLineDash([5,5]);g.strokeStyle='rgba(174,184,204,.45)';g.lineWidth=1.3;rr(g,x-62*s,y-44*s,124*s,92*s,6);g.stroke();g.setLineDash([]);g.strokeStyle='#6E7E9C';g.lineWidth=3;g.beginPath();g.moveTo(x-48*s,y-28*s);g.lineTo(x+48*s,y-28*s);g.stroke();
+ for(const d of[-24,24]){const dx=d*s;g.strokeStyle='#6E7E9C';g.lineWidth=2;g.beginPath();g.moveTo(x+dx-6*s,y-28*s);g.lineTo(x+dx-6*s,y-10*s);g.moveTo(x+dx+6*s,y-28*s);g.lineTo(x+dx+6*s,y-10*s);g.stroke();g.fillStyle='#172036';g.strokeStyle='rgba('+(v>.5?AM:'110,126,156')+','+(.5+.5*v)+')';rr(g,x+dx-17*s,y-10*s,34*s,40*s,4);g.fill();g.stroke();g.strokeStyle='rgba(110,126,156,.9)';g.lineWidth=1.2;g.beginPath();for(let i=-1;i<=1;i++){g.moveTo(x+dx+i*9*s,y-4*s);g.lineTo(x+dx+i*9*s,y+24*s);}g.stroke();}
+ for(const p of[[-62,-44],[62,-44],[-62,48],[62,48]]){g.fillStyle='rgba(255,236,200,'+v+')';g.beginPath();g.arc(x+p[0]*s,y+p[1]*s,3,0,6.3);g.fill();}}
+const SC={
+ net:{init(st){let s=7;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};st.N=[];for(let i=0;i<80;i++){const t=r();const x=560+t*1300+(r()-.5)*170,y=150+t*650+(r()-.5)*260;st.N.push({x,y,on:.3+(x-520)/1400*2.4+r()*.4,a:r()<.7?AM:BL,z:2+r()*3});}st.E=[];st.N.forEach((n,i)=>{const d=st.N.map((m,j)=>[Math.hypot(m.x-n.x,m.y-n.y),j]).sort((p,q)=>p[0]-q[0]);for(let q=1;q<=2;q++){const j=d[q][1];if(!st.E.some(e=>(e[0]==i&&e[1]==j)||(e[0]==j&&e[1]==i)))st.E.push([i,j]);}});st.P=[];st.l=0;},
+  draw(g,t,now,st){g.lineWidth=1.2;for(const e of st.E){const A=st.N[e[0]],B=st.N[e[1]];const v=sm(t-Math.max(A.on,B.on));if(v<=0)continue;g.strokeStyle='rgba('+BL+','+(.22*v)+')';g.beginPath();g.moveTo(A.x,A.y);g.lineTo(B.x,B.y);g.stroke();}
+  if(t>2&&now-st.l>110){st.l=now;const e=st.E[Math.floor(Math.random()*st.E.length)];const d=Math.random()<.5;st.P.push({a:d?e[0]:e[1],b:d?e[1]:e[0],u:0,c:Math.random()<.75?AM:BL});}
+  for(let i=st.P.length-1;i>=0;i--){const p=st.P[i],A=st.N[p.a],B=st.N[p.b];p.u+=2.3/Math.hypot(B.x-A.x,B.y-A.y);if(p.u>=1){st.P.splice(i,1);continue;}halo(g,A.x+(B.x-A.x)*p.u,A.y+(B.y-A.y)*p.u,14,p.c,.9);}
+  for(const n of st.N){const v=sm((t-n.on)/.9);if(v<=0)continue;halo(g,n.x,n.y,n.z*7,n.a,.55*v);g.fillStyle='rgba(250,240,220,'+(.95*v)+')';g.beginPath();g.arc(n.x,n.y,n.z*.7,0,6.3);g.fill();}}},
+ nodo:{init(st){st.N=[[130,140],[470,100],[840,150],[230,450],[560,330],[860,500]];st.E=[[0,1],[1,2],[0,3],[1,4],[2,4],[3,4],[4,5],[2,5],[3,5]];st.P=[];st.l=0;},
+  draw(g,t,now,st){const N=st.N,bz=(A,B,u)=>{const mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2+22,a=(1-u)*(1-u),c=2*u*(1-u),q=u*u;return[a*A[0]+c*mx+q*B[0],a*A[1]+c*my+q*B[1]]};
+  for(const e of st.E){const A=N[e[0]],B=N[e[1]];const v=sm((t-.2-Math.min(e[0],e[1])*.25)/.8);g.strokeStyle='rgba('+BL+','+(.4*v)+')';g.lineWidth=2;g.beginPath();g.moveTo(A[0],A[1]);g.quadraticCurveTo((A[0]+B[0])/2,(A[1]+B[1])/2+44,B[0],B[1]);g.stroke();const n=Math.floor(Math.hypot(B[0]-A[0],B[1]-A[1])/110);for(let i=1;i<n;i++){const p=bz(A,B,i/n);tower(g,p[0],p[1]-6,v);}}
+  if(t>2.2&&now-st.l>230){st.l=now;const e=st.E[Math.floor(Math.random()*st.E.length)];const d=Math.random()<.5;st.P.push({a:d?e[0]:e[1],b:d?e[1]:e[0],u:0});}
+  for(let i=st.P.length-1;i>=0;i--){const p=st.P[i],A=N[p.a],B=N[p.b];p.u+=3.3/Math.hypot(B[0]-A[0],B[1]-A[1]);if(p.u>=1){st.P.splice(i,1);continue;}const q=bz(A,B,p.u);halo(g,q[0],q[1]-6,16,'255,226,170',.95);}
+  N.forEach((n,i)=>sub(g,n[0],n[1],sm((t-.6-i*.3)/.7)));
+  const v=sm((t-2.6)/.8);if(v>0){const x=N[4][0],y=N[4][1]+70;g.globalAlpha=v;g.fillStyle='rgba(16,24,41,.94)';g.strokeStyle='rgba('+AM+',.8)';g.lineWidth=1.5;rr(g,x-130,y,260,88,10);g.fill();g.stroke();g.textAlign='center';g.fillStyle='#EDEFF4';g.font='600 30px '+F;g.fillText('07RIN-161',x,y+38);g.fillStyle='#AEB8CC';g.font='24px '+F;g.fillText('Río Nuevo · 161 kV',x,y+72);g.globalAlpha=1;}}},
+ gem:{init(st){},
+  draw(g,t,now,st){const tt=t%16;const A=[300,300],B=[832,250],C=[1364,300];const nodes=[[A,'Nodo A','115 kV'],[B,'Nodo B','230 kV'],[C,'Nodo C','115 kV']];
+  const f=x=>Math.sin(x*1.3)*.5+Math.sin(x*3.1+1)*.25+Math.sin(x*.6)*.3;
+  const ser=[x=>f(x),x=>f(x)+.02*Math.sin(x*9),x=>f(x)+.02*Math.sin(x*9)+(x>4.2?.1*Math.sin((x-4.2)*3):0)];
+  const enc=sm((tt-7.5)/1.2);
+  if(enc>0){g.globalAlpha=enc;halo(g,832,280,700,AM,.07);g.setLineDash([]);g.strokeStyle='rgba('+AM+',.75)';g.lineWidth=2;rr(g,110,32,1444,488,28);g.stroke();g.globalAlpha=1;}
+  const link=(P,Q,v,lab,ok,dy,cy)=>{if(v<=0)return;g.globalAlpha=v;g.setLineDash(ok?[]:[10,10]);g.strokeStyle=ok?'rgba('+AM+',.9)':'rgba('+CO+',.9)';g.lineWidth=ok?4:3;const mx=(P[0]+Q[0])/2;g.beginPath();g.moveTo(P[0],P[1]+dy);if(cy)g.quadraticCurveTo(mx,cy,Q[0],Q[1]+dy);else g.lineTo(Q[0],Q[1]+dy);g.stroke();g.setLineDash([]);const my=cy?(P[1]+dy+cy)/2:(P[1]+Q[1])/2+dy;if(ok){halo(g,mx,my,40,AM,.5);}g.fillStyle='rgba(14,22,38,.95)';rr(g,mx-150,my-24,300,48,24);g.fill();g.strokeStyle=ok?'rgba('+AM+',.7)':'rgba('+CO+',.7)';g.lineWidth=1.5;g.stroke();g.fillStyle=ok?'#FFE7BD':'rgb('+CO+')';g.font='600 26px '+F;g.textAlign='center';g.fillText(lab,mx,my+9);g.globalAlpha=1;};
+  link(A,B,sm((tt-1.6)/.8),'ρ = 0.9995 ≥ 0.999',1,40);
+  link(B,C,sm((tt-3.4)/.8),'ρ = 0.9992 ≥ 0.999',1,40);
+  link(A,C,sm((tt-5.2)/.8),'ρ = 0.9986 < 0.999',0,40,600);
+  nodes.forEach((n,i)=>{const [P,nm,kv]=n;const v=sm((t%16)/0.8-i*.3);sub(g,P[0],P[1]+40,v,.85);
+   const cw=300,ch=96,cx=P[0]-cw/2,cy=P[1]-150;g.fillStyle='rgba(14,22,38,.92)';g.strokeStyle='rgba(174,184,204,.3)';g.lineWidth=1.2;rr(g,cx,cy,cw,ch,12);g.fill();g.stroke();
+   const dr=Math.min(1,(t%16)/1.6);g.strokeStyle=i==1?'rgba('+AM+',.95)':'rgba('+BL+',.95)';g.lineWidth=2.5;g.beginPath();for(let k=0;k<=60*dr;k++){const x=k/60*6,px=cx+14+k/60*(cw-28),py=cy+ch/2-ser[i](x)*34;k?g.lineTo(px,py):g.moveTo(px,py);}g.stroke();
+   g.fillStyle='#EDEFF4';g.font='600 28px '+F;g.textAlign='center';g.fillText(nm,P[0],P[1]+132);
+   const kvv=sm((tt-9.6)/.6);if(kvv>0){g.globalAlpha=kvv;g.fillStyle=i==1?'#FFE7BD':'#AEB8CC';g.font=(i==1?'600 ':'')+'26px '+F;g.fillText(kv,P[0],P[1]+166);g.globalAlpha=1;}});
+  const rv=sm((tt-10.6)/.8);if(rv>0){halo(g,B[0],B[1]+40,160,AM,.35*rv);g.globalAlpha=rv;g.fillStyle='rgba(233,184,114,.95)';rr(g,B[0]-200,B[1]-244,400,52,26);g.fill();g.fillStyle='#0A0F1C';g.font='600 26px '+F;g.textAlign='center';g.fillText('Representante: mayor tensión',B[0],B[1]-209);g.globalAlpha=1;}
+  g.textAlign='center';g.font='600 30px '+F;const msg=tt<1.6?['Tres subestaciones con su componente nodal hora por hora','']:tt<5.2?['A y B se mueven casi igual; B y C también','Cada par con correlación ≥ 0.999 se une']:tt<7.5?['A y C no llegan a 0.999 entre sí…','']:tt<10.6?['…pero quedan en la misma clase a través de B','Componentes conexas del grafo con umbral 0.999']:['Cada clase se queda con un nodo: el de mayor tensión','Si hay empate, el primero por clave'];g.fillStyle='#EDEFF4';g.fillText(msg[0],832,572);g.fillStyle='#AEB8CC';g.font='26px '+F;g.fillText(msg[1],832,610);
+  g.textAlign='left';g.fillStyle='rgba(174,184,204,.75)';g.font='24px '+F;g.fillText('Correlaciones ilustrativas',20,610);}},
+ cesta:{init(st){},
+  draw(g,t,now,st){const R=[['c003',320,[120,340,410,200,90,60]],['c012',85,[-20,-95,-110,-60,30,15]],['c027',1150,[600,900,1300,1500,1200,700]],['c041',40,[5,8,12,50,44,9]]];const H=[18,19,20,21,22,23];
+  const x0=330,cw=210,ry=r=>40+r*86,bh=62;const cur=Math.min(6,Math.max(0,(t%15-1)/1.5));
+  g.textAlign='left';
+  R.forEach((r,i)=>{const y=ry(i);g.fillStyle='#EDEFF4';g.font='600 28px '+F;g.fillText('Repr. '+r[0],20,y+38);g.fillStyle='#AEB8CC';g.font='24px '+F;g.fillText('p90 = '+r[1].toLocaleString('en-US'),20,y+68);
+   const mx=Math.max(...r[2].map(Math.abs),r[1])*1.1,th=y+bh-r[1]/mx*bh;g.strokeStyle='rgba(174,184,204,.18)';g.lineWidth=1;g.beginPath();g.moveTo(x0-20,y+bh);g.lineTo(x0+cw*6,y+bh);g.stroke();
+   g.setLineDash([8,7]);g.strokeStyle='rgba('+AM+',.55)';g.beginPath();g.moveTo(x0-20,th);g.lineTo(x0+cw*6,th);g.stroke();g.setLineDash([]);
+   r[2].forEach((v,h)=>{const vis=sm(cur-h);if(vis<=0)return;const a=Math.abs(v),hit=a>=r[1]&&a>=10,hh=a/mx*bh*vis,bx=x0+h*cw+cw/2-26;const col=hit?(v>0?AM:BL):'110,126,156';if(hit)halo(g,bx+26,y+bh-hh,50,col,.35*vis);g.fillStyle='rgba('+col+','+(hit?.95:.55)+')';rr(g,bx,y+bh-hh,52,Math.max(2,hh),4);g.fill();});});
+  H.forEach((h,i)=>{const x=x0+i*cw+cw/2;g.fillStyle='#AEB8CC';g.font='24px '+F;g.textAlign='center';g.fillText(h+' h',x,30);
+   const by=410,bw=180,bH=160;const on=sm(cur-i);g.fillStyle='rgba(14,22,38,.9)';g.strokeStyle='rgba('+(on>0?AM:'110,126,156')+','+(.3+.5*on)+')';g.lineWidth=1.5;g.beginPath();g.moveTo(x-bw/2,by);g.lineTo(x-bw/2+14,by+bH);g.lineTo(x+bw/2-14,by+bH);g.lineTo(x+bw/2,by);g.stroke();
+   let n=0;R.forEach((r,ri)=>{const v=r[2][i],a=Math.abs(v);if(!(a>=r[1]&&a>=10))return;const u=sm((cur-i)*1.6-.25);if(u<=0)return;const sy=ry(ri)+30,ty=by+28+n*40;const yy=lerp(sy,ty,u);const lab=r[0]+(v>0?'+':'−');const col=v>0?AM:BL;g.fillStyle='rgba('+col+',.92)';rr(g,x-70,yy-17,140,34,17);g.fill();g.fillStyle='#0A0F1C';g.font='600 24px '+F;g.fillText(lab,x,yy+8);n++;});
+   if(on>.9&&n==0){g.fillStyle='rgba(174,184,204,.6)';g.font='24px '+F;g.fillText('vacía',x,by+90);}});
+  g.textAlign='left';g.fillStyle='#AEB8CC';g.font='26px '+F;g.fillText('Canasta',20,470);g.fillText('de cada hora',20,502);
+  g.fillStyle='rgba(174,184,204,.75)';g.font='24px '+F;g.fillText('Valores ilustrativos',20,600);
+  g.textAlign='right';g.fillStyle='#AEB8CC';g.font='24px '+F;g.fillText('Línea punteada: percentil 90 propio de |C|',1650,600);}},
+ cong:{init(st){st.P=[];st.l=0;},
+  draw(g,t,now,st){const HN=[560,330],HP=[1110,330],N1=[400,220],N2=[400,440],P1=[1270,220],P2=[1270,440];const tt=t%16;
+  const dem=tt<4?lerp(.45,.75,sm(tt/4)):tt<7?lerp(.75,1.35,sm((tt-4)/3)):tt<12?1.35:lerp(1.35,.45,sm((tt-12)/3));const flow=Math.min(1,dem),cg=sm((dem-1)/.3);
+  const cq=u=>[(1-u)*(1-u)*HN[0]+2*u*(1-u)*835+u*u*HP[0],(1-u)*(1-u)*HN[1]+2*u*(1-u)*372+u*u*HP[1]];
+  halo(g,150,330,150,'240,200,110',.16);
+  for(let r=0;r<4;r++)for(let q=0;q<3;q++){const x=80+q*50,y=270+r*34;g.fillStyle='#1E2C48';g.strokeStyle='rgba('+BL+',.7)';g.lineWidth=1.2;g.beginPath();g.moveTo(x,y+22);g.lineTo(x+16,y);g.lineTo(x+56,y);g.lineTo(x+40,y+22);g.closePath();g.fill();g.stroke();}
+  g.strokeStyle='rgba('+BL+',.4)';g.lineWidth=2;for(const s of[[N1,HN],[N2,HN],[[230,330],N1],[[230,330],N2],[HP,P1],[HP,P2]]){g.beginPath();g.moveTo(s[0][0],s[0][1]);g.lineTo(s[1][0],s[1][1]);g.stroke();}
+  g.strokeStyle=cg>0?'rgba('+CO+','+(.4+.5*cg)+')':'rgba('+BL+',.5)';g.lineWidth=3+3*cg;g.beginPath();g.moveTo(HN[0],HN[1]);g.quadraticCurveTo(835,372,HP[0],HP[1]);g.stroke();
+  for(let i=1;i<6;i++){const p=cq(i/6);tower(g,p[0],p[1]-4,1);}
+  for(let k=0;k<7;k++){const x=1420+k*30,h=60+((k*37)%70);g.fillStyle='#131C2E';g.strokeStyle='rgba(174,184,204,.35)';g.fillRect(x,380-h,24,h);g.strokeRect(x,380-h,24,h);for(let w=0;w<Math.floor(h/16);w++)for(let z=0;z<2;z++){const on=((k*7+w*3+z)%5)!=0;g.fillStyle='rgba(255,220,160,'+(on?.75:.12)+')';g.fillRect(x+5+z*9,380-h+6+w*16,5,6);}}
+  halo(g,1520,330,170,AM,.12+.1*flow);
+  const px=1500,py=500;halo(g,px,py,80,CO,.55*cg);g.fillStyle='#172036';g.strokeStyle='rgba('+(cg>.1?CO:'110,126,156')+',.95)';g.lineWidth=2;rr(g,px-40,py-20,80,44,5);g.fill();g.stroke();g.fillRect(px+10,py-60,16,40);g.strokeRect(px+10,py-60,16,40);
+  g.fillStyle='#AEB8CC';g.font='24px '+F;g.textAlign='center';g.fillText('Planta local cara',px,py+56);g.fillText('Paneles solares',150,440);
+  for(const s of[N1,N2,P1,P2])sub(g,s[0],s[1],1,.8);
+  if(now-st.l>1000/(4+18*flow)){st.l=now;st.P.push({u:0,a:Math.random()<.5?N1:N2});}
+  for(let i=st.P.length-1;i>=0;i--){const p=st.P[i];p.u+=.009;if(p.u>=1.5){st.P.splice(i,1);continue;}let x,y;if(p.u<.5){const u=p.u/.5;x=lerp(p.a[0],HN[0],u);y=lerp(p.a[1],HN[1],u);}else if(p.u<1.3){[x,y]=cq((p.u-.5)/.8);}else{const u=(p.u-1.3)/.2;x=lerp(HP[0],1400,u);y=HP[1];}halo(g,x,y,16,cg>.5&&p.u>.5&&p.u<1.3?CO:AM,.95);}
+  const q=Math.floor(cg*9);for(let i=0;i<q;i++)halo(g,HN[0]-24-i*18,HN[1]+(i%2?10:-10),12,AM,.55);
+  const bx=700,by=150,bw=270;g.fillStyle='#AEB8CC';g.font='24px '+F;g.textAlign='center';g.fillText('Capacidad de la línea',835,by-16);g.strokeStyle='rgba(174,184,204,.6)';g.lineWidth=1.5;rr(g,bx,by,bw,22,11);g.stroke();g.fillStyle=cg>0?'rgba('+CO+',.95)':'rgba('+BL+',.9)';rr(g,bx+3,by+3,(bw-6)*flow,16,8);g.fill();g.fillStyle='#EDEFF4';g.font='600 28px '+F;g.fillText(Math.round(flow*100)+' %',835,by+58);
+  const E=900,cn=-450*cg,cp=1200*cg,$=v=>'$'+Math.round(v).toLocaleString('en-US');
+  g.textAlign='left';g.fillStyle='#AEB8CC';g.font='26px '+F;g.fillText('Norte · sobra energía solar',40,50);g.fillStyle='#EDEFF4';g.font='600 46px Space Grotesk,'+F;g.fillText($(E+cn)+' /MWh',40,104);g.fillStyle=cg>.05?'rgb('+BL+')':'#AEB8CC';g.font='26px '+F;g.fillText('C = '+(cg>.05?'−'+Math.round(-cn):'0'),40,142);
+  g.textAlign='right';g.fillStyle='#AEB8CC';g.font='26px '+F;g.fillText('Península · importa energía',1624,50);g.fillStyle='#EDEFF4';g.font='600 46px Space Grotesk,'+F;g.fillText($(E+cp)+' /MWh',1624,104);g.fillStyle=cg>.05?'rgb('+CO+')':'#AEB8CC';g.font='26px '+F;g.fillText('C = '+(cg>.05?'+'+Math.round(cp):'0'),1624,142);
+  g.textAlign='center';g.font='600 30px '+F;const msg=cg>.5?['Línea al límite: la energía barata ya no cabe','La península prende una planta local más cara']:dem>.8?['La demanda sube y la línea se llena','']:['Sin congestión: todos pagan casi lo mismo',''];g.fillStyle=cg>.5?'rgb('+CO+')':'#EDEFF4';g.fillText(msg[0],832,545);g.fillStyle='#AEB8CC';g.font='26px '+F;g.fillText(msg[1],832,585);
+  g.textAlign='left';g.fillStyle='rgba(174,184,204,.75)';g.font='24px '+F;g.fillText('Valores ilustrativos',40,585);}}
+};
+const scenes=[...document.querySelectorAll('canvas.scene')].map(c=>({c,g:c.getContext('2d'),k:c.dataset.s,LW:+c.dataset.w,LH:+c.dataset.h,sl:c.closest('.slide'),st:{},t0:0}));
+function startScenes(sl){for(const s of scenes)if(s.sl==sl){s.st={};SC[s.k].init(s.st);s.t0=performance.now();}}
+function drawScenes(now){for(const s of scenes){if(!s.sl.classList.contains('active'))continue;const D=devicePixelRatio||1,cw=s.c.clientWidth,ch=s.c.clientHeight;if(!cw||!ch)continue;const px=Math.round(cw*scale*D),py=Math.round(ch*scale*D);if(s.c.width!=px||s.c.height!=py){s.c.width=px;s.c.height=py;}const cover=s.k=='net';const k=(cover?Math.max:Math.min)(cw/s.LW,ch/s.LH),ox=(cw-s.LW*k)/2,oy=(ch-s.LH*k)/2,m=scale*D;s.g.setTransform(1,0,0,1,0,0);s.g.clearRect(0,0,px,py);s.g.setTransform(m*k,0,0,m*k,m*ox,m*oy);SC[s.k].draw(s.g,(now-s.t0)/1000,now,s.st);}}
+function loop(now){bgDraw(now);drawScenes(now);requestAnimationFrame(loop);}
+function go(n){if(n<0||n>=S.length||n==cur||busy)return;busy=true;const dir=n>cur?1:-1;const old=S[cur];old.style.setProperty('--dir',dir);old.classList.remove('active');old.classList.add('out');burst(dir);cur=n;ui();
+ setTimeout(()=>{old.classList.remove('out');const s=S[cur];s.classList.add('active');startScenes(s);busy=false;},380);}
+document.getElementById('prev').onclick=()=>go(cur-1);document.getElementById('next').onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(cur+1);}else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(cur-1);}else if(e.key=='Home')go(0);else if(e.key=='End')go(S.length-1);else if(e.key=='n'||e.key=='N')notes.classList.toggle('show');else if(e.key=='f'||e.key=='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}catch(x){}}});
+stage.addEventListener('click',e=>{if(e.target.closest('#ui'))return;const x=e.clientX/innerWidth;go(x<.25?cur-1:cur+1);});
+let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)go(d<0?cur+1:cur-1);tx=null;});
+const h=/^#s(\d+)$/.exec(location.hash);cur=h?Math.min(S.length-1,Math.max(0,+h[1]-1)):0;
+S[cur].classList.add('active');startScenes(S[cur]);ui();burst(1);requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
