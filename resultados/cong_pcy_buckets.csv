@@ -1,0 +1,6 @@
+buckets,buckets frecuentes (%),pares contados A-Priori,pares contados PCY,pares eliminados por el bitmap (%),segundos
+101,100.0,12488,12488,0.0,0.16
+1009,100.0,12488,12488,0.0,0.16
+10007,54.48,12488,9359,25.06,0.16
+50021,5.24,12488,2963,76.27,0.15
+200003,1.11,12488,2344,81.23,0.16

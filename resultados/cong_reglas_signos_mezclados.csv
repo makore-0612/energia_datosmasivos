@@ -1,0 +1,4 @@
+antecedente,consecuente,lado +,lado −,soporte,confianza,lift
+"('c384-', 'c412+')","('c403-',)",No Aplica (+),No Aplica (-),0.031,0.908,11.163
+"('c287-', 'c412+')","('c384-',)",No Aplica (+),MANZANILLO (-) | No Aplica (-),0.02,0.809,8.555
+"('c384-', 'c412+')","('c287-',)",No Aplica (+),No Aplica (-) | MANZANILLO (-),0.02,0.585,6.67

@@ -1,0 +1,5 @@
+k máximo,fragmentos,candidatos (fase 1),falsos positivos,itemsets frecuentes,idéntico a A-Priori global,segundos SON,segundos A-Priori global
+3,3 (mes),24252,22409,1843,True,0.7,0.1
+3,14 (semana),305633,303790,1843,True,4.3,0.1
+4,3 (mes),209237,202603,6634,True,8.7,0.3
+4,14 (semana),4840821,4834187,6634,True,86.2,0.3

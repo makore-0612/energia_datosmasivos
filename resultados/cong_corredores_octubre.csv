@@ -1,0 +1,110 @@
+región A,región B,misma región,signos mezclados,pares exclusivos de octubre
+CENTRAL (+),QUERETARO (+),False,False,507
+QUERETARO (+),QUERETARO (+),True,False,471
+CENTRAL (+),CENTRAL (+),True,False,317
+POZA RICA (+),QUERETARO (+),False,False,278
+CENTRAL (+),POZA RICA (+),False,False,157
+POZA RICA (+),PUEBLA (+),False,False,102
+POZA RICA (+),TEMASCAL (+),False,False,96
+POZA RICA (+),VERACRUZ (+),False,False,84
+POZA RICA (+),POZA RICA (+),True,False,77
+PUEBLA (+),QUERETARO (+),False,False,50
+POZA RICA (+),TABASCO (+),False,False,48
+HUASTECA (+),QUERETARO (+),False,False,47
+HUASTECA (-),QUERETARO (+),False,True,44
+CENTRAL (+),HUASTECA (-),False,True,44
+GUEMEZ (-),HUASTECA (-),False,False,40
+HUASTECA (-),VALLES (-),False,False,32
+HUASTECA (+),POZA RICA (+),False,False,28
+HUASTECA (-),HUASTECA (-),True,False,27
+CENTRAL (+),HUASTECA (+),False,False,26
+CANCUN (+),POZA RICA (+),False,False,24
+GRIJALVA (+),POZA RICA (+),False,False,24
+LERMA (+),POZA RICA (+),False,False,24
+CENTRAL (+),PUEBLA (+),False,False,23
+CANCUN (+),QUERETARO (+),False,False,20
+GUEMEZ (-),VALLES (-),False,False,20
+LERMA (+),QUERETARO (+),False,False,20
+PUEBLA (+),VERACRUZ (+),False,False,19
+CENTRAL (+),GUEMEZ (-),False,True,17
+HUASTECA (+),PUEBLA (+),False,False,17
+PUEBLA (+),TEMASCAL (+),False,False,16
+HUASTECA (-),MONTERREY (-),False,False,16
+HUASTECA (+),TEMASCAL (+),False,False,16
+HUASTECA (+),VERACRUZ (+),False,False,14
+MERIDA (+),POZA RICA (+),False,False,12
+No Aplica (+),POZA RICA (+),False,False,12
+GUEMEZ (-),MONTERREY (-),False,False,12
+CHETUMAL (+),POZA RICA (+),False,False,12
+PUEBLA (+),PUEBLA (+),True,False,12
+ACAPULCO (+),POZA RICA (+),False,False,11
+MERIDA (+),QUERETARO (+),False,False,10
+QUERETARO (+),TAMAZUNCHALE (-),False,True,10
+CHETUMAL (+),QUERETARO (+),False,False,10
+ACAPULCO (+),PUEBLA (+),False,False,9
+MONTERREY (-),VALLES (-),False,False,8
+CENTRAL (+),VALLES (-),False,True,8
+HUASTECA (-),POZA RICA (+),False,True,8
+HUASTECA (-),SALTILLO (-),False,False,8
+ACAPULCO (+),TEMASCAL (+),False,False,8
+PUEBLA (+),TABASCO (+),False,False,8
+HUASTECA (+),TABASCO (+),False,False,8
+CENTRAL (+),TAMAZUNCHALE (-),False,True,8
+ACAPULCO (+),VERACRUZ (+),False,False,7
+VALLES (-),VALLES (-),True,False,6
+CENTRAL (+),LERMA (+),False,False,6
+CANCUN (+),CENTRAL (+),False,False,6
+GUEMEZ (-),QUERETARO (+),False,True,6
+HUASTECA (-),TAMAZUNCHALE (-),False,False,6
+VERACRUZ (+),VERACRUZ (+),True,False,5
+GUEMEZ (-),TAMAZUNCHALE (-),False,False,5
+GUEMEZ (-),SALTILLO (-),False,False,5
+SALTILLO (-),VALLES (-),False,False,4
+ACAPULCO (+),TABASCO (+),False,False,4
+TAMAZUNCHALE (-),VALLES (-),False,False,4
+GUEMEZ (-),GUEMEZ (-),True,False,4
+CANCUN (+),PUEBLA (+),False,False,4
+GRIJALVA (+),PUEBLA (+),False,False,4
+LERMA (+),PUEBLA (+),False,False,4
+MONTERREY (-),TAMAZUNCHALE (-),False,False,4
+GRIJALVA (+),HUASTECA (+),False,False,4
+CANCUN (+),HUASTECA (+),False,False,4
+HUASTECA (+),LERMA (+),False,False,4
+REYNOSA (-),TAMAZUNCHALE (-),False,False,3
+TEMASCAL (+),VERACRUZ (+),False,False,3
+GUEMEZ (-),REYNOSA (-),False,False,3
+CENTRAL (+),CHETUMAL (+),False,False,3
+HUASTECA (-),REYNOSA (-),False,False,3
+RIO ESCONDIDO (-),SALTILLO (-),False,False,3
+CENTRAL (+),MERIDA (+),False,False,3
+HUASTECA (+),No Aplica (+),False,False,2
+CHETUMAL (+),PUEBLA (+),False,False,2
+ACAPULCO (+),CANCUN (+),False,False,2
+HUASTECA (+),HUASTECA (+),True,False,2
+CHETUMAL (+),HUASTECA (+),False,False,2
+HUASTECA (-),RIO ESCONDIDO (-),False,False,2
+HUASTECA (-),NUEVO LAREDO (-),False,False,2
+GUEMEZ (-),RIO ESCONDIDO (-),False,False,2
+MERIDA (+),PUEBLA (+),False,False,2
+NUEVO LAREDO (-),TAMAZUNCHALE (-),False,False,2
+HUASTECA (+),MERIDA (+),False,False,2
+RIO ESCONDIDO (-),TAMAZUNCHALE (-),False,False,2
+ACAPULCO (+),GRIJALVA (+),False,False,2
+LERMA (+),VERACRUZ (+),False,False,2
+CANCUN (+),VERACRUZ (+),False,False,2
+ACAPULCO (+),LERMA (+),False,False,2
+GUEMEZ (-),NUEVO LAREDO (-),False,False,2
+POZA RICA (+),TAMAZUNCHALE (-),False,True,2
+No Aplica (+),PUEBLA (+),False,False,2
+TABASCO (+),VERACRUZ (+),False,False,2
+ACAPULCO (+),HUASTECA (+),False,False,1
+LOS MOCHIS (-),TAMAZUNCHALE (-),False,False,1
+ACAPULCO (+),MERIDA (+),False,False,1
+SALTILLO (-),TAMAZUNCHALE (-),False,False,1
+ACAPULCO (+),CHETUMAL (+),False,False,1
+CHETUMAL (+),VERACRUZ (+),False,False,1
+NUEVO LAREDO (-),SALTILLO (-),False,False,1
+GUEMEZ (-),POZA RICA (+),False,True,1
+No Aplica (+),VERACRUZ (+),False,False,1
+ACAPULCO (+),No Aplica (+),False,False,1
+MERIDA (+),VERACRUZ (+),False,False,1

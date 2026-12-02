@@ -1,0 +1,15 @@
+,valor
+canastas (horas locales),1894
+soporte mínimo (canastas),19
+ítems frecuentes,186
+buckets,50021
+buckets frecuentes,2622
+memoria del bitmap (bytes),6253
+pares candidatos posibles A-Priori,17205
+pares candidatos posibles PCY,3144
+"pares contados en la pasada 2, A-Priori",12488
+"pares contados en la pasada 2, PCY",2963
+pares frecuentes,1745
+segundos PCY,0.15
+segundos A-Priori (k ≤ 2),0.06
+resultado idéntico a A-Priori,True
