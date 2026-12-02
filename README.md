@@ -68,7 +68,7 @@ donde $E_t$ es la componente de energía, $L_{i,t}$ la de pérdidas y $C_{i,t}$ 
 
 <p align="center"><em><b>Figura 1.</b> Serie horaria del periodo: componente de energía común, banda del PML entre nodos y fracción de nodos congestionados.</em></p>
 
-El PML medio fue de 1,178 \$/MWh, con una mediana de 670 y picos de hasta 20,088. La congestión es la componente más extrema (hasta 18,879 \$/MWh). La región de transmisión explica el 95 % de la variación de la componente nodal entre nodos. El periodo no es estacionario: el 26 % de las horas-nodo de agosto tuvo congestión ($\lvert C \rvert \geq 10$ \$/MWh), contra el 72 % de octubre.
+El PML medio fue de 1,178 <span>$</span>/MWh, con una mediana de 670 y picos de hasta 20,088. La congestión es la componente más extrema (hasta 18,879 <span>$</span>/MWh). La región de transmisión explica el 95 % de la variación de la componente nodal entre nodos. El periodo no es estacionario: el 26 % de las horas-nodo de agosto tuvo congestión ($\lvert C \rvert \geq 10$ <span>$</span>/MWh), contra el 72 % de octubre.
 
 ### 2.3 El signo de la congestión
 
@@ -104,7 +104,7 @@ flowchart LR
 
 Los seis CSV (347 MB) se convirtieron a Parquet particionado por mes (88 MB) y a matrices hora × nodo. Los nodos cuya componente nodal tiene una correlación de al menos 0.999 se agrupan, por componentes conexas, en clases de gemelos con un representante: 2,457 nodos completos quedan en 414 clases. Umbrales más bajos encadenan nodos distintos: con 0.99, la clase mayor tendría 1,111 nodos y un par interno con correlación de 0.087.
 
-Cada hora se convirtió en una canasta de compras cuyos ítems son las clases con congestión inusual, con su signo: el representante debe superar su propio percentil 90 de $\lvert C \rvert$ y 10 \$/MWh. Así la mediana es de 1 ítem por canasta; tomar todos los nodos con $\lvert C \rvert \geq 10$ daba una mediana de 826, imposible para los algoritmos de itemsets frecuentes.
+Cada hora se convirtió en una canasta de compras cuyos ítems son las clases con congestión inusual, con su signo: el representante debe superar su propio percentil 90 de $\lvert C \rvert$ y 10 <span>$</span>/MWh. Así la mediana es de 1 ítem por canasta; tomar todos los nodos con $\lvert C \rvert \geq 10$ daba una mediana de 826, imposible para los algoritmos de itemsets frecuentes.
 
 ### 3.2 Similitud y LSH
 
@@ -180,7 +180,7 @@ Con los datos del proyecto la matriz exacta pesa 48 MB y cabe sin problema. La e
 
 <p align="center"><em><b>Figura 4.</b> Comunidades de Louvain sobre el mapa. Son regiones geográficas continuas.</em></p>
 
-La comunidad mayor reúne 548 nodos de Oriental y Peninsular, con una componente nodal media de 659 \$/MWh; la del norte, de Noroeste y Norte, tiene −238. Las comunidades cambian entre meses (ARI de 0.47 a 0.60 entre pares de meses).
+La comunidad mayor reúne 548 nodos de Oriental y Peninsular, con una componente nodal media de 659 <span>$</span>/MWh; la del norte, de Noroeste y Norte, tiene −238. Las comunidades cambian entre meses (ARI de 0.47 a 0.60 entre pares de meses).
 
 ### 5.3 Co-congestión
 
@@ -217,7 +217,7 @@ Las reglas de mayor lift forman un corredor del Golfo a la península. Solo 3 pa
 
 <p align="center"><em><b>Figura 6.</b> Las diez recomendaciones para una batería y su utilidad real en octubre.</em></p>
 
-El k-NN por mes es el que mejor ordena la lista completa para la batería (Spearman de 0.82 contra 0.79 del último mes), pero las líneas base que repiten el pasado son casi imposibles de superar en los primeros lugares. De las diez recomendaciones para la batería, 8 estuvieron entre los diez mejores nodos reales de octubre; el mejor fue Chankanaab, en Cozumel, con un spread de 8,871 \$/MWh.
+El k-NN por mes es el que mejor ordena la lista completa para la batería (Spearman de 0.82 contra 0.79 del último mes), pero las líneas base que repiten el pasado son casi imposibles de superar en los primeros lugares. De las diez recomendaciones para la batería, 8 estuvieron entre los diez mejores nodos reales de octubre; el mejor fue Chankanaab, en Cozumel, con un spread de 8,871 <span>$</span>/MWh.
 
 ---
 
