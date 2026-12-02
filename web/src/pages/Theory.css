@@ -399,8 +399,15 @@
 }
 
 @media (max-width: 900px) {
+  /* minmax(0, 1fr): la columna se ajusta a la pantalla; el código, las tablas y las fórmulas anchas se desplazan por dentro */
   .theory {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .documento,
+  .seccion,
+  .demo {
+    min-width: 0;
   }
 
   .indice {
@@ -408,12 +415,29 @@
   }
 
   .seccion {
-    padding: 20px 18px;
+    padding: 20px 16px;
+  }
+
+  .demo {
+    padding: 14px 12px;
   }
 
   .demo-comparacion,
   .demo-deslizadores,
   .dos-columnas {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ndcg-lista li {
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+  }
+
+  .ndcg-lista li > .mono:nth-child(3) {
+    display: none;
+  }
+
+  .codigo summary {
+    flex-direction: column;
+    gap: 2px;
   }
 }
