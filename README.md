@@ -304,7 +304,7 @@ Los precios nodales del SEN sí tienen estructura de red: 2,457 nodos se reducen
 ├── web/                             # página (React y Vite)
 ├── Presentación/                    # diapositivas en HTML
 ├── reporte/
-│   ├── main.tex                             # documento principal (formato dos columnas, estilo ACL)
+│   ├── main.tex                             # documento principal
 │   ├── referencias.bib                      # bibliografía en formato BibTeX
 │   ├── escudo.png                           # logo UNAM
 │   ├── iimas.png                            # logo IIMAS
