@@ -303,7 +303,21 @@ Los precios nodales del SEN sí tienen estructura de red: 2,457 nodos se reducen
 ├── Notas/notas_proyecto.md          # bitácora por notebook con glosario
 ├── web/                             # página (React y Vite)
 ├── Presentación/                    # diapositivas en HTML
-├── reporte/                         # secciones del reporte en LaTeX
+├── reporte/
+│   ├── main.tex                             # documento principal (formato dos columnas, estilo ACL)
+│   ├── referencias.bib                      # bibliografía en formato BibTeX
+│   ├── escudo.png                           # logo UNAM
+│   ├── iimas.png                            # logo IIMAS
+│   ├── Reporte_SistemaEléctricoNacional.pdf # PDF compilado (entrega final)
+│   └── secciones/
+│       ├── introduccion.tex
+│       ├── objetivo.tex
+│       ├── datos.tex
+│       ├── metodologia.tex
+│       ├── resultados.tex
+│       ├── resultados_cong.tex              # co-congestión (integrado desde notebook 04)
+│       ├── conclusiones.tex
+│       └── limitaciones.tex
 └── requirements.txt
 ```
 
